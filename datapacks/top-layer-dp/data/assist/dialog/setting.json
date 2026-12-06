@@ -1,0 +1,212 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "translate": "assist.text.setting",
+    "fallback": "Map Options"
+  },
+  "body": {
+    "type": "minecraft:item",
+    "item": {
+      "id": "minecraft:flower_banner_pattern"
+    },
+    "show_decorations": false,
+    "show_tooltip": false
+  },
+  "actions": [
+    {
+      "label": {
+        "translate": "options.generic_value",
+        "with": [
+          {
+            "translate": "options.difficulty"
+          },
+          {
+            "translate": ""
+          }
+        ]
+      },
+      "tooltip": {
+        "translate": ""
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger assist.dialog.trigger set 11"
+      }
+    },
+    {
+      "label": {
+        "translate": "options.generic_value",
+        "with": [
+          {
+            "translate": "gamerule.minecraft.keep_inventory"
+          },
+          {
+            "translate": "options.off"
+          }
+        ]
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger assist.dialog.trigger set 12"
+      }
+    },
+    {
+      "label": {
+        "translate": "options.generic_value",
+        "with": [
+          {
+            "translate": "gamerule.minecraft.natural_health_regeneration"
+          },
+          {
+            "translate": "options.on"
+          }
+        ]
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger assist.dialog.trigger set 13"
+      }
+    },
+    {
+      "label": {
+        "translate": "options.generic_value",
+        "with": [
+          {
+            "translate": "gamerule.minecraft.immediate_respawn"
+          },
+          {
+            "translate": "options.off"
+          }
+        ]
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger assist.dialog.trigger set 14"
+      }
+    },
+    {
+      "label": {
+        "translate": "options.generic_value",
+        "with": [
+          {
+            "translate": "gamerule.minecraft.pvp"
+          },
+          {
+            "translate": "options.on"
+          }
+        ]
+      },
+      "tooltip": {
+        "translate": "gamerule.minecraft.pvp.description"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger assist.dialog.trigger set 15"
+      }
+    },
+    {
+      "label": {
+        "translate": "options.generic_value",
+        "with": [
+          {
+            "translate": "gamerule.minecraft.locator_bar"
+          },
+          {
+            "translate": "options.on"
+          }
+        ]
+      },
+      "tooltip": {
+        "translate": "gamerule.minecraft.locator_bar.description"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger assist.dialog.trigger set 16"
+      }
+    },
+    {
+      "label": {
+        "translate": "assist.text.thing",
+        "fallback": ":(",
+        "with": [
+          {
+            "translate": "options.generic_value",
+            "with": [
+              {
+                "translate": "stat.minecraft.deaths"
+              },
+              {
+                "translate": "assist.text.setting.none"
+              }
+            ]
+          }
+        ]
+      },
+      "tooltip": {
+        "translate": "assist.text.thing",
+        "fallback": ":(",
+        "with": [
+          {
+            "translate": "assist.text.setting.deaths.desc"
+          }
+        ]
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger assist.dialog.trigger set 17"
+      }
+    },
+    {
+      "label": {
+        "translate": "assist.text.thing",
+        "fallback": ":(",
+        "with": [
+          {
+            "translate": "options.generic_value",
+            "with": [
+              {
+                "translate": "assist.text.setting.health"
+              },
+              {
+                "translate": "assist.text.setting.none"
+              }
+            ]
+          }
+        ]
+      },
+      "tooltip": {
+        "translate": "assist.text.thing",
+        "fallback": ":(",
+        "with": [
+          {
+            "translate": "assist.text.setting.health.desc"
+          }
+        ]
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger assist.dialog.trigger set 18"
+      }
+    },
+    {
+      "label": {
+        "translate": "gui.done"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger assist.dialog.trigger set 10"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "assist:main"
+    }
+  },
+  "after_action": "none",
+  "pause": false
+}

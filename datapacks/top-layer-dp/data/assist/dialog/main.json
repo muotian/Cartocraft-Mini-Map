@@ -1,0 +1,83 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "translate": "assist.text.main",
+    "fallback": "Main Menu"
+  },
+  "external_title": {
+    "translate": "assist.text.thing",
+    "fallback": "Warning! Resource Pack Missing. 警告！資源包缺失。",
+    "color": "gold",
+    "with": [
+      {
+        "translate": "assist.text.main",
+        "color": "white"
+      }
+    ]
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:flow_banner_pattern"
+      },
+      "show_decorations": false,
+      "show_tooltip": false
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "translate": "assist.text.rule",
+        "fallback": "Rules"
+      },
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "assist:rule"
+      }
+    },
+    {
+      "label": {
+        "translate": "assist.text.intro",
+        "fallback": "Introduction"
+      },
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "assist:intro"
+      }
+    },
+    {
+      "label": {
+        "translate": "assist.text.music",
+        "fallback": "About Music"
+      },
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "assist:music"
+      }
+    },
+    {
+      "label": {
+        "translate": "assist.text.setting",
+        "fallback": "Map Options",
+        "extra": ["..."]
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger assist.dialog.trigger set 1"
+      }
+    },
+    {
+      "label": {
+        "translate": "assist.text.credit",
+        "fallback": "Credits"
+      },
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "assist:credit"
+      }
+    }
+  ],
+  "after_action": "none",
+  "pause": false
+}

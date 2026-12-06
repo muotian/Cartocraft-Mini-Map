@@ -1,5 +1,7 @@
 #> assist:tick
 
+execute as @a unless score @s assist.dialog.trigger matches 0 at @s run function assist:dialog/trigger
+
 execute as @a[scores={assist.gateway.timer=1..}] at @s run function assist:gateway/player/tp_timer
 
 data remove storage assist:jump_pad data

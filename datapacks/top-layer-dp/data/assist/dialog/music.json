@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "translate": "assist.text.music",
+    "fallback": "About Music"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:piglin_banner_pattern"
+      },
+      "show_decorations": false,
+      "show_tooltip": false
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 300,
+      "contents": {
+        "translate": "assist.text.thing",
+        "fallback": ":(",
+        "with": [
+          {
+            "translate": "assist.text.music.body",
+            "with": [
+              {
+                "translate": "soundCategory.music",
+                "color": "#88FF88"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "translate": "assist.text.music.meow",
+        "fallback": ":("
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger assist.dialog.trigger set 20"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "assist:main"
+    }
+  },
+  "after_action": "none",
+  "pause": false
+}

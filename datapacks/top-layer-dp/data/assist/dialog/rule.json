@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "assist.text.rule",
+    "fallback": "Rules"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:globe_banner_pattern"
+      },
+      "show_decorations": false,
+      "show_tooltip": false
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 300,
+      "contents": {
+        "translate": "assist.text.thing",
+        "fallback": ":(",
+        "with": [
+          {
+            "translate": "assist.text.rule.body",
+            "with": [
+              {
+                "translate": "assist.text.rule.version",
+                "color": "#88FF88"
+              },
+              {
+                "text": "🛈",
+                "color": "aqua",
+                "hover_event": {
+                  "action": "show_text",
+                  "value": [
+                    {
+                      "translate": "assist.text.rule.vanilla.1",
+                      "color": "#88FFFF",
+                      "with": [
+                        {
+                          "translate": "assist.text.rule.vanilla.1.with.1",
+                          "underlined": true
+                        }
+                      ]
+                    },
+                    "\n",
+                    {
+                      "translate": "assist.text.rule.vanilla.2",
+                      "color": "gray"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "assist:main"
+    }
+  },
+  "pause": false
+}

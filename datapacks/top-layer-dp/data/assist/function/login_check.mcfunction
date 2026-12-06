@@ -3,6 +3,7 @@
 
 advancement revoke @s only assist:login
 scoreboard players set @s assist.leave_game 0
+scoreboard players enable @s assist.dialog.trigger
 
 execute as @s[scores={assist.booster.due_time=1..}] run function assist:booster/expire
 execute as @s[scores={assist.booster.reapply_time=1..}] run function assist:booster/unblock

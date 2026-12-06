@@ -1,6 +1,9 @@
 #> assist:load
 
 scoreboard objectives add assist.leave_game minecraft.custom:minecraft.leave_game
+scoreboard objectives add assist.death_count deathCount {translate:"stat.minecraft.deaths"}
+scoreboard objectives add assist.health health {translate:"assist.text.health",fallback:"HP"}
+scoreboard objectives modify assist.health rendertype hearts
 
 # booster
 scoreboard objectives add assist.booster dummy
@@ -60,3 +63,17 @@ data modify storage assist:gateway colors set value [\
   { index: 14, color: "red" },\
   { index: 15, color: "black" }\
 ]
+
+# dialog
+scoreboard objectives add assist.dialog.trigger trigger
+scoreboard objectives add assist.dialog.diff dummy
+scoreboard objectives add assist.dialog.keep dummy
+scoreboard objectives add assist.dialog.nreg dummy
+scoreboard objectives add assist.dialog.imrs dummy
+scoreboard objectives add assist.dialog.pvp dummy
+scoreboard objectives add assist.dialog.lbar dummy
+scoreboard objectives add assist.dialog.deaths dummy
+scoreboard objectives add assist.dialog.health dummy
+
+execute unless score $system assist.dialog.deaths matches 0.. run scoreboard players set $system assist.dialog.deaths 0
+execute unless score $system assist.dialog.health matches 0.. run scoreboard players set $system assist.dialog.health 0
