@@ -19,4 +19,4 @@ scoreboard players operation $dz assist.gateway -= $z assist.gateway
 
 scoreboard players operation $this assist.gateway.id = @s assist.gateway.id
 scoreboard players operation $this assist.gateway.dest_id = @s assist.gateway.dest_id
-execute as @a[tag=assist.gateway.pressor] run function assist:gateway/player/tp_ready
+execute as @a[tag=assist.button.pressor] run function assist:gateway/player/tp_ready

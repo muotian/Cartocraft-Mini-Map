@@ -1,5 +1,6 @@
 #> assist:load
 
+scoreboard objectives add assist.dummy dummy
 scoreboard objectives add assist.leave_game minecraft.custom:minecraft.leave_game
 scoreboard objectives add assist.death_count deathCount {translate:"stat.minecraft.deaths"}
 scoreboard objectives add assist.health health {translate:"assist.text.health",fallback:"HP"}
