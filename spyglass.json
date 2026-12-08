@@ -1,7 +1,8 @@
 {
   "env": {
     "exclude": [
-      "**/animated_java/**"
+      "**/animated_java/**",
+      "**/gu/**"
     ],
     "dependencies": [
       "@vanilla-datapack",
