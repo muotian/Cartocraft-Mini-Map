@@ -1,7 +1,7 @@
 #> assist:gateway/button/pressed
 
 execute as @s[tag=assist.gateway.core,tag=!assist.gateway.init] run return 0
-execute as @s[scores={assist.gateway.looked_at=0}] run return 0
+execute as @s[scores={assist.button.looked_at=0}] run return 0
 execute as @a[tag=assist.button.pressor,scores={assist.gateway.timer=1..}] run return 0
 
 execute as @a[tag=assist.button.pressor] store result score $sneaking assist.gateway if predicate {condition:"minecraft:entity_properties",entity:"this",predicate:{flags:{is_sneaking:true}}}

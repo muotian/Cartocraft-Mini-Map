@@ -6,6 +6,12 @@ scoreboard objectives add assist.death_count deathCount {translate:"stat.minecra
 scoreboard objectives add assist.health health {translate:"assist.text.health",fallback:"HP"}
 scoreboard objectives modify assist.health rendertype hearts
 
+# button
+scoreboard objectives add assist.button.looked_at dummy
+
+# info
+scoreboard objectives add assist.info.awake dummy
+
 # booster
 scoreboard objectives add assist.booster dummy
 scoreboard objectives add assist.booster.id dummy
@@ -34,7 +40,6 @@ scoreboard objectives add assist.gateway.dest_id dummy
 scoreboard objectives add assist.gateway.active dummy
 scoreboard objectives add assist.gateway.awake dummy
 scoreboard objectives add assist.gateway.timer dummy
-scoreboard objectives add assist.gateway.looked_at dummy
 scoreboard objectives add assist.gateway.dx dummy
 scoreboard objectives add assist.gateway.dy dummy
 scoreboard objectives add assist.gateway.dz dummy

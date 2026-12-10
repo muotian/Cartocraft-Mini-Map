@@ -1,7 +1,7 @@
 #> assist:gateway/menu/opened
 
 scoreboard players set @s assist.gateway.active 3
-scoreboard players reset @s assist.gateway.looked_at
+scoreboard players reset @s assist.button.looked_at
 
 execute as @s[scores={assist.gateway.awake=0}] run return run function assist:gateway/menu/close
 
