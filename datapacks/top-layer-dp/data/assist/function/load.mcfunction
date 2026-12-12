@@ -3,7 +3,7 @@
 scoreboard objectives add assist.dummy dummy
 scoreboard objectives add assist.leave_game minecraft.custom:minecraft.leave_game
 scoreboard objectives add assist.death_count deathCount {translate:"stat.minecraft.deaths"}
-scoreboard objectives add assist.health health {translate:"assist.text.health",fallback:"HP"}
+scoreboard objectives add assist.health health {translate:"cc_mini.",fallback:"HP"}
 scoreboard objectives modify assist.health rendertype hearts
 
 # button
@@ -11,6 +11,66 @@ scoreboard objectives add assist.button.looked_at dummy
 
 # info
 scoreboard objectives add assist.info.awake dummy
+
+data modify storage assist:info colors set value [\
+  { area:  0, color: "monument" },\
+  { area:  1, color: "white" },\
+  { area:  2, color: "orange" },\
+  { area:  3, color: "magenta" },\
+  { area:  4, color: "light_blue" },\
+  { area:  5, color: "yellow" },\
+  { area:  6, color: "lime" },\
+  { area:  7, color: "pink" },\
+  { area:  8, color: "gray" },\
+  { area:  9, color: "light_gray" },\
+  { area: 10, color: "cyan" },\
+  { area: 11, color: "purple" },\
+  { area: 12, color: "blue" },\
+  { area: 13, color: "brown" },\
+  { area: 14, color: "green" },\
+  { area: 15, color: "red" },\
+  { area: 16, color: "black" }\
+]
+
+data modify storage assist:info descs set value [\
+  { area:  0, text: {} },\
+  { area:  1, text: { translate: "cc_mini.white.level_info" } },\
+  { area:  2, text: { translate: "cc_mini.orange.level_info" } },\
+  { area:  3, text: { translate: "cc_mini.magenta.level_info" } },\
+  { area:  4, text: { translate: "cc_mini.light_blue.level_info" } },\
+  { area:  5, text: { translate: "cc_mini.yellow.level_info" } },\
+  { area:  6, text: { translate: "cc_mini.lime.level_info" } },\
+  { area:  7, text: { translate: "cc_mini.pink.level_info" } },\
+  { area:  8, text: { translate: "cc_mini.gray.level_info" } },\
+  { area:  9, text: { translate: "cc_mini.light_gray.level_info" } },\
+  { area: 10, text: { translate: "cc_mini.cyan.level_info" } },\
+  { area: 11, text: { translate: "cc_mini.purple.level_info" } },\
+  { area: 12, text: { translate: "cc_mini.blue.level_info" } },\
+  { area: 13, text: { translate: "cc_mini.brown.level_info" } },\
+  { area: 14, text: { translate: "cc_mini.green.level_info" } },\
+  { area: 15, text: { translate: "cc_mini.red.level_info" } },\
+  { area: 16, text: { translate: "cc_mini.black.level_info" } }\
+]
+
+data modify storage assist:info notes set value [\
+  { area:  0, text: {} },\
+  { area:  1, text: { translate: "cc_mini.white.author_words" } },\
+  { area:  2, text: { translate: "cc_mini.orange.author_words" } },\
+  { area:  3, text: { translate: "cc_mini.magenta.author_words" } },\
+  { area:  4, text: { translate: "cc_mini.light_blue.author_words", with: [ {text: "\uE000", font:"assist:image", hover_event: {action: "show_text", value: ":cringe:"} } ], extra: ["\n\n", { translate: "cc_mini.light_blue.author_words.2" } ] } },\
+  { area:  5, text: { translate: "cc_mini.yellow.author_words" } },\
+  { area:  6, text: { translate: "cc_mini.lime.author_words" } },\
+  { area:  7, text: { translate: "cc_mini.pink.author_words" } },\
+  { area:  8, text: { translate: "cc_mini.gray.author_words" } },\
+  { area:  9, text: { translate: "cc_mini.light_gray.author_words" } },\
+  { area: 10, text: { translate: "cc_mini.cyan.author_words" } },\
+  { area: 11, text: { translate: "cc_mini.purple.author_words" } },\
+  { area: 12, text: { translate: "cc_mini.blue.author_words" } },\
+  { area: 13, text: { translate: "cc_mini.brown.author_words" } },\
+  { area: 14, text: { translate: "cc_mini.green.author_words" } },\
+  { area: 15, text: { translate: "cc_mini.red.author_words" } },\
+  { area: 16, text: { translate: "cc_mini.black.author_words" } }\
+]
 
 # booster
 scoreboard objectives add assist.booster dummy
