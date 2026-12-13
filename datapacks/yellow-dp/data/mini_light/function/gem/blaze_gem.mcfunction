@@ -1,1 +1,0 @@
-particle flame ~ ~1 ~ 0 0 0 0.05 7 force
