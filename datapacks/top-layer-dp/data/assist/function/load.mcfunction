@@ -33,7 +33,7 @@ data modify storage assist:info colors set value [\
 ]
 
 data modify storage assist:info descs set value [\
-  { area:  0, text: {} },\
+  { area:  0, text: { translate: "cc_mini.monument.level_info" } },\
   { area:  1, text: { translate: "cc_mini.white.level_info" } },\
   { area:  2, text: { translate: "cc_mini.orange.level_info" } },\
   { area:  3, text: { translate: "cc_mini.magenta.level_info" } },\
@@ -53,7 +53,7 @@ data modify storage assist:info descs set value [\
 ]
 
 data modify storage assist:info notes set value [\
-  { area:  0, text: {} },\
+  { area:  0, text: { translate: "cc_mini.monument.author_words" } },\
   { area:  1, text: { translate: "cc_mini.white.author_words" } },\
   { area:  2, text: { translate: "cc_mini.orange.author_words" } },\
   { area:  3, text: { translate: "cc_mini.magenta.author_words" } },\
