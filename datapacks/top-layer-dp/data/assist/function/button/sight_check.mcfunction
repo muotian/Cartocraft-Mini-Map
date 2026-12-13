@@ -4,7 +4,8 @@ execute as @s[tag=assist.gateway.core,scores={assist.gateway.active=1..}] unless
 
 tag @s add assist.button.this
 
-execute as @a[distance=0..3] if predicate {condition:"minecraft:entity_properties",entity:"this",predicate:{type_specific:{type:"minecraft:player",looking_at:{nbt:"{Tags:[\"assist.button.this\"]}"}}}} unless score @s assist.gateway.timer matches 1.. run tag @s add assist.button.looking_at
+execute as @s[tag=assist.gateway] as @a[distance=0..3] if predicate {condition:"minecraft:entity_properties",entity:"this",predicate:{type_specific:{type:"minecraft:player",looking_at:{nbt:"{Tags:[\"assist.button.this\"]}"}}}} unless score @s assist.gateway.timer matches 1.. run tag @s add assist.button.looking_at
+execute as @s[tag=!assist.gateway] as @a[distance=0..5] if predicate {condition:"minecraft:entity_properties",entity:"this",predicate:{type_specific:{type:"minecraft:player",looking_at:{nbt:"{Tags:[\"assist.button.this\"]}"}}}} run tag @s add assist.button.looking_at
 execute store success score $this assist.button.looked_at if entity @a[tag=assist.button.looking_at]
 
 execute if score $this assist.button.looked_at matches 1 unless score @s assist.button.looked_at matches 1 run function assist:button/sight_check.on

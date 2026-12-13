@@ -23,6 +23,36 @@
       },
       "show_decorations": false,
       "show_tooltip": false
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 400,
+      "contents": {
+        "translate": "assist.text.thing",
+        "fallback": "Warning! Resource Pack Missing. 警告！資源包缺失。",
+        "color": "gold",
+        "with": [
+          {
+            "translate": "assist.text.main.body",
+            "color": "white",
+            "with": [
+              {
+                "translate": "menu.game",
+                "color": "#88FF88"
+              },
+              {
+                "keybind": "key.quickActions",
+                "color": "#88FF88"
+              },
+              {
+                "translate": "assist.text.main.body.with.3",
+                "color": "gold",
+                "underlined": true
+              }
+            ]
+          }
+        ]
+      }
     }
   ],
   "actions": [
@@ -69,12 +99,11 @@
     },
     {
       "label": {
-        "translate": "assist.text.credit",
-        "fallback": "Credits"
+        "translate": "gui.back"
       },
       "action": {
-        "type": "minecraft:show_dialog",
-        "dialog": "assist:credit"
+        "type": "minecraft:run_command",
+        "command": "/trigger assist.dialog.trigger set -1"
       }
     }
   ],

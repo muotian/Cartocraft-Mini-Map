@@ -36,7 +36,7 @@ $dialog show @s {\
         "translate": "options.generic_value",\
         "with": [\
           {\
-            "translate": "gamerule.minecraft.keep_inventory"\
+            "translate": "assist.text.setting.keep_inventory"\
           },\
           $(keep_inventory)\
         ]\
@@ -99,7 +99,7 @@ $dialog show @s {\
         "translate": "options.generic_value",\
         "with": [\
           {\
-            "translate": "gamerule.minecraft.locator_bar"\
+            "translate": "assist.text.setting.locator_bar"\
           },\
           $(locator_bar)\
         ]\
@@ -121,7 +121,7 @@ $dialog show @s {\
             "translate": "options.generic_value",\
             "with": [\
               {\
-                "translate": "stat.minecraft.deaths"\
+                "translate": "assist.text.setting.deaths"\
               },\
               $(deaths)\
             ]\

@@ -38,7 +38,7 @@
         "translate": "options.generic_value",
         "with": [
           {
-            "translate": "gamerule.minecraft.keep_inventory"
+            "translate": "assist.text.setting.keep_inventory"
           },
           {
             "translate": "options.off"
@@ -109,7 +109,7 @@
         "translate": "options.generic_value",
         "with": [
           {
-            "translate": "gamerule.minecraft.locator_bar"
+            "translate": "assist.text.setting.locator_bar"
           },
           {
             "translate": "options.on"
@@ -133,7 +133,7 @@
             "translate": "options.generic_value",
             "with": [
               {
-                "translate": "stat.minecraft.deaths"
+                "translate": "assist.text.setting.deaths"
               },
               {
                 "translate": "assist.text.setting.none"

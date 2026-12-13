@@ -15,7 +15,7 @@
     },
     {
       "type": "minecraft:plain_message",
-      "width": 300,
+      "width": 400,
       "contents": {
         "translate": "assist.text.thing",
         "fallback": ":(",
