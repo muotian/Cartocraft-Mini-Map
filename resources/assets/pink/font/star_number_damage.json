@@ -1,0 +1,11 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "pink:star_number/damage.png",
+            "ascent": 25,
+            "height": 25,
+            "chars": ["1234567890"]
+        }
+    ]
+}

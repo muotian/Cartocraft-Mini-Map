@@ -1,0 +1,269 @@
+{
+	"meta": {
+		"format": "animated-java:format/blueprint",
+		"format_version": "1.8.1",
+		"uuid": "bde31664-1159-e582-4a87-266d7f285f46",
+		"save_location": "C:\\Users\\User2\\AppData\\Roaming\\.minecraft\\resourcepacks\\cc_mini\\assets\\pink\\aj\\pink_star4.ajblueprint",
+		"last_used_export_namespace": "pink_star_skill1_3"
+	},
+	"resolution": {
+		"width": 16,
+		"height": 16
+	},
+	"blueprint_settings": {
+		"export_namespace": "pink_star_skill1_3",
+		"render_box": [48, 48],
+		"resource_pack": "C:\\Users\\User2\\AppData\\Roaming\\.minecraft\\resourcepacks\\cc_mini",
+		"data_pack": "C:\\Users\\User2\\AppData\\Roaming\\.minecraft\\saves\\1_21_11\\datapacks\\data",
+		"on_summon_function": "tag @s add pink.star2.3\ntag @s add new"
+	},
+	"elements": [
+		{
+			"name": "locator",
+			"position": [0, 0, 0],
+			"rotation": [0, 0, 0],
+			"ignore_inherited_scale": false,
+			"visibility": true,
+			"locked": false,
+			"config": null,
+			"uuid": "41c7cc90-a20c-62fc-1d77-263ec4ab0464",
+			"type": "locator"
+		},
+		{
+			"uuid": "283f6f0d-79ea-b3c5-6ca7-75e76503f707",
+			"type": "animated_java:text_display",
+			"name": "text_display",
+			"position": [0, 0, 0],
+			"rotation": [0, 0, 0],
+			"scale": [1, 1, 1],
+			"visibility": true,
+			"locked": false,
+			"export": true,
+			"text": "{\"text\":\"\\u1001\",\"font\":\"pink:animation/star\",\"shadow_color\":16777215}",
+			"lineWidth": 200,
+			"backgroundColor": "#00000000",
+			"align": "center",
+			"shadow": false,
+			"seeThrough": false,
+			"onSummonFunction": "tag @s add pink.star.skill_1.text",
+			"configs": {
+				"default": {
+					"on_apply_function": "",
+					"billboard": "fixed",
+					"override_brightness": false,
+					"brightness_override": 0,
+					"enchanted": false,
+					"glowing": false,
+					"override_glow_color": false,
+					"glow_color": "#ffffff",
+					"invisible": false,
+					"shadow_radius": 0,
+					"shadow_strength": 1
+				},
+				"variants": {}
+			}
+		}
+	],
+	"outliner": [
+		{
+			"name": "bone5",
+			"origin": [0, 0, 0],
+			"color": 0,
+			"onSummonFunction": "",
+			"configs": {
+				"default": {},
+				"variants": {}
+			},
+			"uuid": "5ee6f14a-8bec-a5f3-2d81-2e31b90b07b8",
+			"export": true,
+			"mirror_uv": false,
+			"isOpen": true,
+			"locked": false,
+			"visibility": true,
+			"autouv": 0,
+			"selected": false,
+			"children": ["283f6f0d-79ea-b3c5-6ca7-75e76503f707", "41c7cc90-a20c-62fc-1d77-263ec4ab0464"]
+		}
+	],
+	"textures": [],
+	"variants": {
+		"default": {
+			"name": "default",
+			"display_name": "Default",
+			"uuid": "ddb3d5c4-4a2c-8c05-60e4-9cd9ace44769",
+			"texture_map": {},
+			"excluded_nodes": [],
+			"is_default": true
+		},
+		"list": []
+	},
+	"animations": [
+		{
+			"uuid": "cc53071f-1e9f-2a98-d9c0-53f992c94964",
+			"name": "1",
+			"loop": "once",
+			"override": false,
+			"length": 1,
+			"snapping": 20,
+			"selected": true,
+			"saved": true,
+			"path": "",
+			"anim_time_update": "",
+			"blend_weight": "",
+			"start_delay": "",
+			"loop_delay": "0",
+			"excluded_nodes": [],
+			"animators": {
+				"41c7cc90-a20c-62fc-1d77-263ec4ab0464": {
+					"name": "locator",
+					"type": "locator",
+					"keyframes": [
+						{
+							"channel": "function",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "0",
+									"z": "0",
+									"function": "execute as @n[tag=pink.star2.3] run function animated_java:pink_star_skill1_3/remove/this",
+									"execute_condition": "",
+									"repeat": false,
+									"repeat_frequency": 1
+								}
+							],
+							"uuid": "d49df0ec-7790-b1ab-48c1-47890ba35c7e",
+							"time": 0.55,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						},
+						{
+							"channel": "function",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "0",
+									"z": "0",
+									"function": "execute as @n[tag=pink.star.skill_1.text] run data modify entity @s text.text set value \"\\u1002\"",
+									"execute_condition": "",
+									"repeat": false,
+									"repeat_frequency": 1
+								}
+							],
+							"uuid": "550a3366-fb34-8de4-c7f8-8930e2e9cfb7",
+							"time": 0.1,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						},
+						{
+							"channel": "function",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "0",
+									"z": "0",
+									"function": "execute as @n[tag=pink.star.skill_1.text] run data modify entity @s text.text set value \"\\u1003\"",
+									"execute_condition": "",
+									"repeat": false,
+									"repeat_frequency": 1
+								}
+							],
+							"uuid": "4ec2c8c3-b925-bcb9-fedf-b80f9f0daf78",
+							"time": 0.2,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						},
+						{
+							"channel": "function",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "0",
+									"z": "0",
+									"function": "execute as @n[tag=pink.star.skill_1.text] run data modify entity @s text.text set value \"\\u1004\"",
+									"execute_condition": "",
+									"repeat": false,
+									"repeat_frequency": 1
+								}
+							],
+							"uuid": "f773436c-4b5c-0658-ce9c-eea42a523033",
+							"time": 0.3,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						},
+						{
+							"channel": "function",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "0",
+									"z": "0",
+									"function": "execute as @n[tag=pink.star.skill_1.text] run data modify entity @s text.text set value \"\\u1005\"",
+									"execute_condition": "",
+									"repeat": false,
+									"repeat_frequency": 1
+								}
+							],
+							"uuid": "4b6752ab-ba7f-4a1f-fef5-c5d1fffb97e2",
+							"time": 0.4,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						},
+						{
+							"channel": "function",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "0",
+									"z": "0",
+									"function": "",
+									"execute_condition": "",
+									"repeat": false,
+									"repeat_frequency": 1
+								}
+							],
+							"uuid": "78e4cf87-7796-fafc-5990-c897f4b91511",
+							"time": 0,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				},
+				"5ee6f14a-8bec-a5f3-2d81-2e31b90b07b8": {
+					"name": "bone5",
+					"type": "bone",
+					"keyframes": [
+						{
+							"channel": "scale",
+							"data_points": [
+								{
+									"x": "1.8",
+									"y": "1.8",
+									"z": "1.8"
+								}
+							],
+							"uuid": "79d119b4-0ec8-f66d-cae5-8b2813570b9c",
+							"time": 0,
+							"color": -1,
+							"uniform": true,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				}
+			}
+		}
+	]
+}

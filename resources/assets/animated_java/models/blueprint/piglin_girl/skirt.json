@@ -1,0 +1,48 @@
+{
+	"textures": {
+		"1": "animated_java:blueprint/piglin_girl/spotswear",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [2.8, -0.48369, 4.67107],
+			"to": [13.2, 8.51631, 8.67107],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [5, 3.51631, 5.67107]
+			},
+			"faces": {
+				"north": {
+					"uv": [0, 0, 1.25, 1.125],
+					"texture": "#1"
+				},
+				"east": {
+					"uv": [0, 3.125, 0.5, 4.25],
+					"texture": "#1"
+				},
+				"south": {
+					"uv": [0, 1.125, 1.25, 2.25],
+					"texture": "#1"
+				},
+				"west": {
+					"uv": [0.5, 3.125, 1, 4.25],
+					"texture": "#1"
+				},
+				"up": {
+					"uv": [4.375, 1.5, 3.125, 1],
+					"texture": "#1"
+				},
+				"down": {
+					"uv": [4.5, 1.5, 3.25, 2],
+					"texture": "#1"
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,14 @@
+{
+    "archdemon_battle": {
+        "subtitle": "",
+        "category": "music",
+        "sounds": [
+            {
+                "name": "wool_purple:archdemon_battle",
+                "stream": true,
+                "pitch": 1.0,
+                "preload": true
+            }
+        ]
+    }
+}

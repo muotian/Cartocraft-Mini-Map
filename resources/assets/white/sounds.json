@@ -1,0 +1,18 @@
+{
+    "temptation":{"sounds":[{"name":"white:temptation","volume":1}]},
+    "muse_shoot":{"sounds":[{"name":"white:muse_shoot","volume":1}]},
+    "goodnight":{"sounds":[{"name":"white:goodnight","volume":1}]},
+    "cart":{"sounds":[{"name":"white:cart","volume":1}]},
+    "gugugu":{"sounds":[{"name":"white:gugugu","volume":1}]},
+    "ahh":{"sounds":[{"name":"white:ahh","volume":1}]},
+    "ahh_slow":{"sounds":[{"name":"white:ahh_slow","volume":1}]},
+    "pipe":{"sounds":[{"name":"white:pipe","volume":1}]},
+    "skidaddle":{"sounds":[{"name":"white:skidaddle","volume":1}]},
+    "kirby_fall":{"sounds":[{"name":"white:kirby_fall","volume":1}]},
+    "reverse_guitar":{"sounds":[{"name":"white:reverse_guitar","volume":1}]},
+    "sovereign_blade":{"sounds":[{"name":"white:sovereign_blade","volume":1}]},
+    "sovereign_blade_pull_up":{"sounds":[{"name":"white:sovereign_blade_pull_up","volume":1}]},
+    "chef_dead":{"sounds":[{"name":"white:chef_dead","volume":1}]},
+    
+    "no_comma":{}
+}

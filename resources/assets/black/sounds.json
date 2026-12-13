@@ -1,0 +1,33 @@
+{	
+	"boss1": {
+		"sounds": [
+			{
+				"name": "black:boss1",
+				"stream": true
+			}
+		]
+	},
+	"mount_area": {
+		"sounds": [
+			{
+				"name": "black:mount_area",
+				"stream": true,
+				"pitch":1
+			}
+		]
+	},
+	"interrupted": {
+		"sounds": [
+			{
+				"name": "black:interrupted"
+			}
+		]
+	},
+	"ring": {
+		"sounds": [
+			{
+				"name": "black:ring"
+			}
+		]
+	}
+}

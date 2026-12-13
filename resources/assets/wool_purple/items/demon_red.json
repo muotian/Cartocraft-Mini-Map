@@ -1,0 +1,19 @@
+{
+    "model": {
+        "type": "select",
+        "cases": [
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wool_purple:demon_red"
+                },
+                "when": "head"
+            }
+        ],
+        "fallback": {
+            "type": "model",
+            "model": "wool_purple:nomodel"
+        },
+        "property": "display_context"
+    }
+}

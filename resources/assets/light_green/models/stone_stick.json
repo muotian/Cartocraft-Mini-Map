@@ -1,0 +1,69 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"particle": "light_green:item/stone_stick",
+		"": "light_green:item/stone_stick"
+	},
+	"elements": [
+		{
+			"from": [5, 0, 5],
+			"to": [11, 1, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
+			"faces": {
+				"north": {"uv": [2, 9, 5, 9.5], "texture": "#"},
+				"east": {"uv": [9, 2, 12, 2.5], "texture": "#"},
+				"south": {"uv": [9, 2.5, 12, 3], "texture": "#"},
+				"west": {"uv": [9, 3, 12, 3.5], "texture": "#"},
+				"up": {"uv": [9, 3, 6, 0], "texture": "#"},
+				"down": {"uv": [5, 6, 2, 9], "texture": "#"}
+			}
+		},
+		{
+			"from": [6, 1, 6],
+			"to": [10, 13, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 1, 7]},
+			"faces": {
+				"north": {"uv": [0, 0, 2, 6], "texture": "#"},
+				"east": {"uv": [2, 0, 4, 6], "texture": "#"},
+				"south": {"uv": [4, 0, 6, 6], "texture": "#"},
+				"west": {"uv": [0, 6, 2, 12], "texture": "#"},
+				"up": {"uv": [9, 7, 7, 5], "texture": "#"},
+				"down": {"uv": [9, 7, 7, 9], "texture": "#"}
+			}
+		},
+		{
+			"from": [6, 14, 7],
+			"to": [10, 18, 9],
+			"rotation": {"angle": 45, "axis": "z", "origin": [8, 16, 8]},
+			"faces": {
+				"north": {"uv": [6, 3, 8, 5], "texture": "#"},
+				"east": {"uv": [8, 3, 9, 5], "texture": "#"},
+				"south": {"uv": [5, 6, 7, 8], "texture": "#"},
+				"west": {"uv": [5, 8, 6, 10], "texture": "#"},
+				"up": {"uv": [11, 1, 9, 0], "texture": "#"},
+				"down": {"uv": [11, 1, 9, 2], "texture": "#"}
+			}
+		},
+		{
+			"from": [7, 15, 9],
+			"to": [9, 17, 7],
+			"rotation": {"angle": 45, "axis": "z", "origin": [8, 16, 10]},
+			"faces": {
+				"north": {"uv": [15, 0, 16, 1], "texture": "#"},
+				"east": {"uv": [14.5, 4, 15, 5], "texture": "#"},
+				"south": {"uv": [15, 7, 16, 8], "texture": "#"},
+				"west": {"uv": [15.5, 4, 16, 5], "texture": "#"},
+				"up": {"uv": [16, 3, 15, 2.5], "texture": "#"},
+				"down": {"uv": [16, 5.5, 15, 6], "texture": "#"}
+			}
+		}
+	],
+	"display": {
+		"head": {
+			"translation": [0, -13.5, 0],
+			"scale": [4, 4, 4]
+		}
+	}
+}

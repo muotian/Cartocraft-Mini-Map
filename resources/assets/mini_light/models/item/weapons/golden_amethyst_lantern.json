@@ -1,0 +1,6 @@
+{
+  "parent": "mini_light:item/weapons/template_lantern",
+  "textures": {
+    "lantern": "mini_light:item/weapons/golden_amethyst_lantern"
+  }
+}

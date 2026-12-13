@@ -1,0 +1,105 @@
+{
+    "death.attack.true_explosion" : "%1$s is Burned by %2$s",
+    "death.attack.true_explosion.player" : "%1$s is Burned by %2$s",
+    
+    "red_wool.enchantment.enhance_by_xp" : "Experienced",
+    "red_wool.enchantment.explosion_for_reg" : "ExplosionForReg",
+    "red_wool.enchantment.speed" : "Speed",
+    "red_wool.enchantment.growth" : "Growth",
+    "red_wool.enchantment.tnt_axe" : "Blasting Axe",
+    "red_wool.enchantment.shard_sword" : "Shard Sword",
+    "red_wool.enchantment.magic_protection" : "Magic Protection",
+    "red_wool.enchantment.multishot" : "Multislot Plus (?",
+    "red_wool.enchantment.dealt_true_explosion" : "Extra \"BlastFire\" Damages",
+    "red_wool.enchantment.tnt_crossbow" : "shoot tnt",
+
+    "red_wool.weapon.passive" : "[ Passive ]",
+    "red_wool.weapon.active" : "[ Active (Right Click) ]",
+
+    "red_wool.weapon.xp_axe" : "Experienced Axe",
+    "red_wool.weapon.xp_axe.lore1" : "Attack Damage will change by XpLevel",
+    "red_wool.weapon.xp_axe.lore2" : "The higher XpLevel will have higher Attack Damage",
+    
+    "red_wool.weapon.tnt_axe" : "Blasting Axe",
+    "red_wool.weapon.tnt_axe.lore1" : "When attack, consume 1 gunpowder and summon a TNT",
+    "red_wool.weapon.tnt_axe.lore2" : "TNT explodes when hit target or passed 2 seconds",
+    "red_wool.weapon.tnt_axe.lore3" : "Inflict 24 \"BlastFire\" damage to 7-radius range of entity",
+    
+    "red_wool.weapon.crossbow" : "Blasting Crossbow",
+    "red_wool.weapon.crossbow.lore1" : "When shoot, consume 2 gunpowder and summon a TNT",
+    "red_wool.weapon.crossbow.lore2" : "TNT explodes in 2 seconds",
+    "red_wool.weapon.crossbow.lore3" : "Inflict 24 \"BlastFire\" damage to 7-radius range of enemy",
+    
+    "red_wool.weapon.shard_sword" : "Shard Sword",
+    "red_wool.weapon.shard_sword.lore1" : "Inflict 20 \"BlastFire\" damage to 5-radius of enemy",
+    "red_wool.weapon.shard_sword.lore2" : "Enhance next 3 normal attack",
+    "red_wool.weapon.shard_sword.lore3" : "Enhanced attack dealt extra 20 \"BlastFire\" damage to target entity",
+    
+    "red_wool.armor.new_year_cloth" : "New Year Cloth",
+    "red_wool.armor.new_year_cloth.lore1" : "When hurt or inflict \"BlastFire\" damages, gain Absorption III",
+    "red_wool.armor.new_year_cloth.lore2" : "15s Cooldown",
+    
+    "red_wool.armor.new_year_hat" : "New Year Hat",
+    "red_wool.armor.new_year_hat.lore1" : "When kill any entity",
+    "red_wool.armor.new_year_hat.lore2" : "Gain 1 gunpowder",
+
+    "red_wool.armor.new_year_leg" : "New Year Pants",
+    "red_wool.armor.new_year_leg.lore1" : "When squat",
+    "red_wool.armor.new_year_leg.lore2" : "Inflict 5 \"BlastFire\" damage to 5-radius range of enemy and player",
+    "red_wool.armor.new_year_leg.lore3" : "Cooldown 1s",
+
+    "red_wool.armor.new_year_feet" : "New Year Shoes",
+    "red_wool.armor.new_year_feet.lore1" : "When attacking 3 nearby enemy at the same time :",
+    "red_wool.armor.new_year_feet.lore2" : "Gain strength IV 10 sec",
+    
+    "red_wool.item.totem_of_peace": "Amulet of Peace",
+    "red_wool.item.totem_of_peace.lore1": "Functions as a Totem of Undying",
+    "red_wool.item.totem_of_peace.lore2": "When held in off-hand and triggered:",
+    "red_wool.item.totem_of_peace.lore3": "Consumes 16 Gunpowder to prevent item depletion",
+    
+    "red_wool.item.spawner_breaker" : "Spawner Killer",
+    "red_wool.item.spawner_breaker.lore1" : "When breaking Spawner: Break other Spawner in 5×5×5 area.",
+    "red_wool.item.spawner_breaker.lore2" : "And inflict 24 \"BlastFire\" damage to 5-radius range of enemy",
+
+    "red_wool.item.potion": "Absorption Potion",
+
+    "red_wool.wolf.name" : "Blasting Wolf",
+    "red_wool.wolf.lore.1" : "Human !",
+    "red_wool.wolf.lore.2" : "I will fight with you !",
+    "red_wool.wolf.lore.3" : "I will retaliate 40%% of the damage I receive as \"BlastFire\" damage against all enemies nearby.",
+    "red_wool.wolf.lore.4" : "And I have Infinite health, so hurt me as more as you can ❤",
+    
+    "red_wool.food.cod" : "blessing of fish",
+    "red_wool.food.apple" : "blessing of apple",
+
+    "red_wool.sign.1" : "⬅ Cave",
+    "red_wool.sign.2" : "Hilltop ⮕",
+
+    "red_wool.boss" : "Nian beast",
+    "red_wool.boss.lore.1" : "Taken damage multiply : ",
+    "red_wool.boss.creeper" : "「Super Creeper」will explode!",
+    "red_wool.boss.pet.creeper" : "「Super Creeper」",
+
+    "red_wool.villager.1" : "Village Head",
+    "red_wool.villager.2" : "Bazaar 1",
+    "red_wool.villager.3" : "Bazaar 2",
+
+    "red_wool.story.1": "Welcome to Nian Town!",
+    "red_wool.story.2": "Are you here to collect wool?",
+    "red_wool.story.3": "Then please pass the trials of Nian Town!",
+    "red_wool.story.4": "There is a cave in front of the village.",
+    "red_wool.story.5": "First, go to the left. You will come to a cave, where you will find the item to awaken the Nian beast.",
+    "red_wool.story.6": "Then go to the top of the mountain from the right, defeat the Nian beast, and the wool is yours!",
+    "red_wool.story.7": "Good luck!",
+    "red_wool.boss.init" : "Something awake on the hilltop !",
+    "red_wool.kill_boss" : "The path to wool is opened now !",
+
+    "red_wool.zombie" : "Zombie",
+    "red_wool.skeleton" : "Skeleton",
+    "red_wool.slime" : "Slime",
+    "red_wool.endermite" : "Not Endermite",
+    "red_wool.creeper" : "Creeper",
+    "red_wool.evoker" : "Evoker",
+
+    "red_wool.true_explosion.explain" : "[BlastFire]\nIn this area, weapons and enemy inflict \"BlastFire\" damage\n1.\"BlastFire\" Damages views as explosion damages\n2.\"BlastFire\" Damages ignore damage time."
+}

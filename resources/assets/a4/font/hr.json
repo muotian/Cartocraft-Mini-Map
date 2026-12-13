@@ -1,0 +1,1 @@
+{"providers":[{"filter":{"uniform":true},"type":"unihex","hex_file":"a4:font/hr_uniform.zip"},{"filter":{"uniform":false},"type":"bitmap","file":"a4:font/hr.png","height":7,"ascent":7,"chars":["()-u"]},{"type":"space","advances":{".":-1,"^":-1,"$":-2,"U":1,"u":1}}]}

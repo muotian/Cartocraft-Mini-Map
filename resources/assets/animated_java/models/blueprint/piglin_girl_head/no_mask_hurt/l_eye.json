@@ -1,0 +1,7 @@
+{
+	"parent": "animated_java:blueprint/piglin_girl_head/l_eye",
+	"textures": {
+		"0": "animated_java:blueprint/piglin_girl_head/texture_hurt",
+		"1": "animated_java:blueprint/piglin_girl_head/no_mask"
+	}
+}

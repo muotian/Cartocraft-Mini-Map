@@ -1,0 +1,10 @@
+{
+    "parent":"item/generated",
+    "textures":{
+        "layer0":"pink:item/skills/black_1"
+    },
+    "display": {
+		"ground": {
+			"scale": [0.35, 0.35, 0.35]
+	}}
+}

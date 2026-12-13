@@ -1,0 +1,48 @@
+{
+	"textures": {
+		"1": "icer:item/calamity_treant3",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [4, 8, 4],
+			"to": [12, 16, 12],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [4, 8, 4]
+			},
+			"faces": {
+				"north": {
+					"uv": [0, 0, 4, 4],
+					"texture": "#1"
+				},
+				"east": {
+					"uv": [0, 4, 4, 8],
+					"texture": "#1"
+				},
+				"south": {
+					"uv": [0, 8, 4, 12],
+					"texture": "#1"
+				},
+				"west": {
+					"uv": [8, 0, 13, 5],
+					"texture": "#1"
+				},
+				"up": {
+					"uv": [4, 4, 8, 8],
+					"texture": "#1"
+				},
+				"down": {
+					"uv": [4, 8, 8, 12],
+					"texture": "#1"
+				}
+			}
+		}
+	]
+}

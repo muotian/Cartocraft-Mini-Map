@@ -1,0 +1,48 @@
+{
+	"textures": {
+		"6": "pink:item/skill_particle/star3/13",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [7, 7, 7],
+			"to": [9, 9, 9],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [8, 7, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [0, 0, 1, 1],
+					"texture": "#6"
+				},
+				"east": {
+					"uv": [0, 0, 1, 1],
+					"texture": "#6"
+				},
+				"south": {
+					"uv": [0, 0, 1, 1],
+					"texture": "#6"
+				},
+				"west": {
+					"uv": [0, 0, 1, 1],
+					"texture": "#6"
+				},
+				"up": {
+					"uv": [0, 0, 1, 1],
+					"texture": "#6"
+				},
+				"down": {
+					"uv": [0, 0, 1, 1],
+					"texture": "#6"
+				}
+			}
+		}
+	]
+}

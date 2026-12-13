@@ -1,0 +1,14 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "mini_light:item/thunder_blade"
+    },
+    "gui_light": "front",
+    "display": {
+        "thirdperson_righthand": {
+            "rotation": [0.0, -90.0, 0.0],
+            "scale": [4.0, 4.0, 1.0],
+            "translation": [0.0, 15.0, 0.0]
+        }
+    }
+}

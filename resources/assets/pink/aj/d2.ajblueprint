@@ -1,0 +1,274 @@
+{
+	"meta": {
+		"format": "animated-java:format/blueprint",
+		"format_version": "1.8.1",
+		"uuid": "8105a076-1ac9-b717-7e9f-2ca7dc8d1356",
+		"save_location": "C:\\Users\\User2\\AppData\\Roaming\\.minecraft\\resourcepacks\\cc_mini\\assets\\pink\\aj\\d2.ajblueprint",
+		"last_used_export_namespace": "pink_skill3_d2"
+	},
+	"resolution": {
+		"width": 16,
+		"height": 16
+	},
+	"blueprint_settings": {
+		"export_namespace": "pink_skill3_d2",
+		"render_box": [48, 48],
+		"resource_pack": "C:\\Users\\User2\\AppData\\Roaming\\.minecraft\\resourcepacks\\cc_mini",
+		"data_pack": "C:\\Users\\User2\\AppData\\Roaming\\.minecraft\\saves\\1_21_11\\datapacks\\data",
+		"on_summon_function": "tag @s add pink.black3.d2\n\n"
+	},
+	"elements": [
+		{
+			"name": "cube",
+			"box_uv": false,
+			"rescale": false,
+			"locked": false,
+			"light_emission": 0,
+			"render_order": "default",
+			"allow_mirror_modeling": true,
+			"from": [-19, -24, 0],
+			"to": [17, 24, 0],
+			"autouv": 0,
+			"color": 7,
+			"origin": [-7, -24, 1],
+			"faces": {
+				"north": {
+					"uv": [0, 0, 16, 16],
+					"texture": 0
+				},
+				"east": {
+					"uv": [0, 0, 16, 16],
+					"texture": 0
+				},
+				"south": {
+					"uv": [0, 0, 16, 16],
+					"texture": 0
+				},
+				"west": {
+					"uv": [0, 0, 16, 16],
+					"texture": 0
+				},
+				"up": {
+					"uv": [0, 0, 16, 16],
+					"texture": 0
+				},
+				"down": {
+					"uv": [0, 0, 16, 16],
+					"texture": 0
+				}
+			},
+			"type": "cube",
+			"uuid": "59218ee0-8569-5886-8bfd-28c5af16a8e1"
+		},
+		{
+			"name": "locator",
+			"position": [0, -17, 14],
+			"rotation": [0, 0, 0],
+			"ignore_inherited_scale": false,
+			"visibility": true,
+			"locked": false,
+			"config": null,
+			"uuid": "77ff4524-3b16-2138-8b87-14de12c32aff",
+			"type": "locator"
+		}
+	],
+	"outliner": [
+		{
+			"name": "bone2",
+			"origin": [-1, 0, 0],
+			"rotation": [0, 0, -40],
+			"color": 0,
+			"onSummonFunction": "",
+			"configs": {
+				"default": {},
+				"variants": {}
+			},
+			"uuid": "adf29632-6ad3-8054-7939-44d427ebac8c",
+			"export": true,
+			"mirror_uv": false,
+			"isOpen": true,
+			"locked": false,
+			"visibility": true,
+			"autouv": 0,
+			"selected": true,
+			"children": ["59218ee0-8569-5886-8bfd-28c5af16a8e1", "77ff4524-3b16-2138-8b87-14de12c32aff"]
+		}
+	],
+	"textures": [
+		{
+			"path": "C:\\Users\\User2\\AppData\\Roaming\\.minecraft\\resourcepacks\\cc_mini\\assets\\pink\\textures\\item\\skill_particle\\black3\\1.png",
+			"name": "1.png",
+			"folder": "",
+			"namespace": "",
+			"id": "0",
+			"group": "",
+			"width": 32,
+			"height": 32,
+			"uv_width": 16,
+			"uv_height": 16,
+			"particle": false,
+			"use_as_default": false,
+			"layers_enabled": false,
+			"sync_to_project": "",
+			"render_mode": "default",
+			"render_sides": "auto",
+			"pbr_channel": "color",
+			"frame_time": 1,
+			"frame_order_type": "loop",
+			"frame_order": "",
+			"frame_interpolate": false,
+			"visible": true,
+			"internal": true,
+			"saved": true,
+			"uuid": "18393acb-d071-99ac-b815-01c8e512f058",
+			"relative_path": "../textures/item/skill_particle/black3/1.png",
+			"source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAOlJREFUWEftliEOwkAQRV8tkuARJCRoHAmSK3AENIIzoBCcgysgSXBoEhIEniCxJV9MUtuZpNPQVq3Z3Td///xOQeCbQPmEInBEbHMP0G0FVP0MuAMRI7odnA6wrihwCrSiW4EFlCvgDFyzAA7ALhNgCjwyACS/4tcAtPY+g8sDMuAXGAFvYAB4jRgCmAO3pgGq1Uv6cRCitgIGoOpfwAbYB1SoDaCqW+OBNBOqDYeAmfDTdBtaDlgUN54DulAQaUnYGoDUv6FacQscAzEsJV05oI2aiJbApbMjWfpMaM8QmYhDHugB/kaBH72nXiGB+NFLAAAAAElFTkSuQmCC"
+		}
+	],
+	"variants": {
+		"default": {
+			"name": "default",
+			"display_name": "Default",
+			"uuid": "64d0395d-dd74-c5a9-d25e-b982604d6716",
+			"texture_map": {},
+			"excluded_nodes": [],
+			"is_default": true
+		},
+		"list": []
+	},
+	"animations": [
+		{
+			"uuid": "ac8e681a-dbb5-f5df-2da1-fed88fd22902",
+			"name": "1",
+			"loop": "once",
+			"override": false,
+			"length": 1,
+			"snapping": 20,
+			"selected": true,
+			"saved": true,
+			"path": "",
+			"anim_time_update": "",
+			"blend_weight": "",
+			"start_delay": "",
+			"loop_delay": "0",
+			"excluded_nodes": [],
+			"animators": {
+				"adf29632-6ad3-8054-7939-44d427ebac8c": {
+					"name": "bone2",
+					"type": "bone",
+					"keyframes": [
+						{
+							"channel": "rotation",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "0",
+									"z": "-17.5"
+								}
+							],
+							"uuid": "ac024f4a-b687-0a2b-a545-1adf8a5daabb",
+							"time": 0,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						},
+						{
+							"channel": "rotation",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "0",
+									"z": "-15"
+								}
+							],
+							"uuid": "f7d54ab7-092f-ef61-94d1-6d50ebaa2cd4",
+							"time": 0.25,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": [1]
+						},
+						{
+							"channel": "scale",
+							"data_points": [
+								{
+									"x": "1.7",
+									"y": "2.5",
+									"z": "1.5"
+								}
+							],
+							"uuid": "0f1c1290-8c16-5360-d473-9458eeb89225",
+							"time": 0.25,
+							"color": -1,
+							"uniform": false,
+							"interpolation": "linear",
+							"easing": "easeOutBack",
+							"easingArgs": [1]
+						},
+						{
+							"channel": "scale",
+							"data_points": [
+								{
+									"x": "1.2",
+									"y": "0",
+									"z": "1.5"
+								}
+							],
+							"uuid": "fde5b8bc-d95d-4c99-08bb-368694bd8ab0",
+							"time": 0,
+							"color": -1,
+							"uniform": false,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						},
+						{
+							"channel": "scale",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "2",
+									"z": "1.5"
+								}
+							],
+							"uuid": "c9a2df1f-261f-de4e-5865-ead6aeec18ed",
+							"time": 0.55,
+							"color": -1,
+							"uniform": false,
+							"interpolation": "catmullrom",
+							"easing": "easeOutBack",
+							"easingArgs": [1]
+						}
+					]
+				},
+				"77ff4524-3b16-2138-8b87-14de12c32aff": {
+					"name": "locator",
+					"type": "locator",
+					"keyframes": [
+						{
+							"channel": "function",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "0",
+									"z": "0",
+									"function": "execute as @n[tag=pink.black3.d2] run function animated_java:pink_skill3_d2/remove/this",
+									"execute_condition": "",
+									"repeat": false,
+									"repeat_frequency": 1
+								}
+							],
+							"uuid": "3ed464f9-cb44-bc50-718c-9a37b5faf121",
+							"time": 0.55,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				}
+			}
+		}
+	]
+}

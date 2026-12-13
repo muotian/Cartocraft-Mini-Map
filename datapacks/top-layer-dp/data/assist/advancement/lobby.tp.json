@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "button_click": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "position": {
+                "x": -53.5,
+                "y": 46.5,
+                "z": -398.5
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "assist:lobby/tp"
+  }
+}

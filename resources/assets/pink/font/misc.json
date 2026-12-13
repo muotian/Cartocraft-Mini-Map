@@ -1,0 +1,40 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "pink:font_misc/star_hit.png",
+            "ascent": 0,
+            "height": 6,
+            "chars": ["\u9000"]
+        },
+                {
+            "type": "bitmap",
+            "file": "pink:font_misc/star_hit2.png",
+            "ascent": 0,
+            "height": 6,
+            "chars": ["\u9001"]
+        },
+                        {
+            "type": "bitmap",
+            "file": "pink:font_misc/black_kill.png",
+            "ascent": 0,
+            "height": 6,
+            "chars": ["\u8000"]
+        },
+                                {
+            "type": "bitmap",
+            "file": "pink:font_misc/black_kill2.png",
+            "ascent": 4,
+            "height": 13,
+            "chars": ["\u8001"]
+        },
+        {
+            "type": "bitmap",
+            "file": "pink:font_misc/g.png",
+            "ascent": 4,
+            "height": 8,
+            "chars": ["\uE000\uE001\uE002\uE003\uE004\uE005\uE006\uE007\uE008\uE009\uE010\uE011\uE012\uE013\uE014\uE015\uE016\uE017\uE018\uE019\uE020"]
+        }
+
+    ]
+}

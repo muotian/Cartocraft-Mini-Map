@@ -1,0 +1,18 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "pink:item/skill_particle/white1/1.png",
+            "ascent": 64,
+            "height": 128,
+            "chars": ["\u1001\u1002\u1003\u1004\u1005"]
+        },
+        {
+            "type": "bitmap",
+            "file": "pink:item/skill_particle/white2/2.png",
+            "ascent": 32,
+            "height": 64,
+            "chars": ["\u2000"]
+        }
+    ]
+}

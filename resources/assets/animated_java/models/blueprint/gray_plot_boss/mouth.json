@@ -1,0 +1,48 @@
+{
+	"textures": {
+		"1": "animated_java:blueprint/gray_plot_boss/gray_boss",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [7.3, 7.9, 8],
+			"to": [8.7, 8.1, 8],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [8, 6.9, 13.01]
+			},
+			"faces": {
+				"north": {
+					"uv": [0.75, 12.125, 0.92188, 12.15625],
+					"texture": "#1"
+				},
+				"east": {
+					"uv": [0, 0, 0, 0.03125],
+					"texture": "#1"
+				},
+				"south": {
+					"uv": [12.125, 0.75, 12.29688, 0.78125],
+					"texture": "#1"
+				},
+				"west": {
+					"uv": [0, 0, 0, 0.03125],
+					"texture": "#1"
+				},
+				"up": {
+					"uv": [0.17188, 0, 0, 0],
+					"texture": "#1"
+				},
+				"down": {
+					"uv": [0.17188, 0, 0, 0],
+					"texture": "#1"
+				}
+			}
+		}
+	]
+}

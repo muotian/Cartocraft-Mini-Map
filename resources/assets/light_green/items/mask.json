@@ -1,0 +1,44 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "cases": [
+            {
+                "model": {"type":"model","model":"light_green:black_stone/mask"},
+                "when": "firstperson_lefthand"
+            },
+            {
+                "model": {"type":"model","model":"light_green:black_stone/mask"},
+                "when": "firstperson_righthand"
+            },
+            {
+                "model": {"type":"model","model":"light_green:black_stone/mask"},
+                "when": "thirdperson_lefthand"
+            },
+            {
+                "model": {"type":"model","model":"light_green:black_stone/mask"},
+                "when": "thirdperson_righthand"
+            },
+            {
+                "model": {"type":"model","model":"light_green:mask"},
+                "when": "head"
+            },
+            {
+                "model": {"type":"model","model":"light_green:black_stone/mask"},
+                "when": "gui"
+            },
+            {
+                "model": {"type":"model","model":"light_green:black_stone/mask"},
+                "when": "ground"
+            },
+            {
+                "model": {"type":"model","model":"light_green:black_stone/mask"},
+                "when": "none"
+            }
+        ],
+		"fallback": {
+			"type": "model",
+			"model": "light_green:black_stone/mask"
+		},
+		"property": "display_context"
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "model": {
+        "type": "minecraft:model",
+        "model": "light_green:table_fill_increase2"
+    },
+    "oversized_in_gui": true
+}

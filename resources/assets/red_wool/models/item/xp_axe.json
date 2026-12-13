@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "red_wool:item/enhance_by_xp"
+  }
+}

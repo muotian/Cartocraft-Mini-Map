@@ -1,0 +1,45 @@
+{
+    "display": {
+        "title": {
+            "translate": "advancement.light_gray_wool.mechanism_root.title"
+        },
+        "description": {
+            "translate": "advancement.light_gray_wool.mechanism_root.description"
+        },
+        "icon": {
+            "id": "minecraft:crafter",
+            "count": 1
+        },
+        "announce_to_chat": false,
+        "show_toast": false
+    },
+    "parent": "light_gray_wool:root",
+    "criteria": {
+        "monster": {
+            "trigger": "location",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "location_check",
+                        "predicate": {
+                            "position": {
+                                "x": {
+                                    "min": 191,
+                                    "max": 400
+                                },
+                                "y": {
+                                    "min": 43,
+                                    "max": 123
+                                },
+                                "z": {
+                                    "min": 362,
+                                    "max": 548
+                                }
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "pink:star"
+      }
+    ],
+        "humanoid_leggings": [
+      {
+        "texture": "pink:star"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "assist.text.intro",
+    "fallback": "Introduction"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:creeper_banner_pattern"
+      },
+      "show_decorations": false,
+      "show_tooltip": false
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 400,
+      "contents": {
+        "translate": "assist.text.thing",
+        "fallback": ":(",
+        "with": [
+          {
+            "translate": "assist.text.intro.body",
+            "with": [
+              {
+                "translate": "assist.text.intro.body.with.1",
+                "color": "#8888FF",
+                "underlined": true,
+                "click_event": {
+                  "action": "open_url",
+                  "url": "https://discord.gg/UMYxwHyRNE"
+                },
+                "hover_event": {
+                  "action": "show_text",
+                  "value": "https://discord.gg/UMYxwHyRNE"
+                }
+              },
+              {
+                "translate": "assist.text.intro.body.with.2",
+                "color": "yellow",
+                "bold": true
+              },
+              {
+                "translate": "assist.text.intro.body.with.3",
+                "color": "#88FF88"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "assist:main"
+    }
+  },
+  "pause": false
+}

@@ -1,0 +1,87 @@
+{
+    "cc_mini.white.name":"迷你創作天地",
+    "cc_mini.white.author":"紙圓",
+    "cc_mini.white.level_info":"這座城市充滿各式才華橫溢的生物，\n他們擅長繪畫、音樂、自然之美§7（還有偷竊？）§r\n為這喧鬧的世代提供最純粹的藝術。",
+    "cc_mini.white.author_words":"主揪隨便拉我過來做，我就真隨便做了一個禮拜 :D\n希望他不會因為我的主題不是《獸控幻界》而傷心",
+
+    "cc_mini.orange.name":"烈風廢都空城",
+    "cc_mini.orange.author":"CookieOrange & 餅君",
+    "cc_mini.orange.level_info":"蘊風空城遺跡⋯\n原為陸地中最強盛帝國，\n統治者持有著控制天空的絕對力量，\n然而過於的興盛招搖，\n覬覦力量的各國聯合進攻此處，\n強盛引來諸國的持續攻勢，\n最終即將滅亡之際，\n帝王將式微的核心以及象徵的神木帶向高空，\n將蒼天之力沉眠於此，\n或許某天存在於此的靈魂與力量會再次征服大地",
+    "cc_mini.orange.author_words":"喜歡做很搞的敵人\n微自虐型玩家\n所以不喜歡做讓難度變簡單太多的道具\n只花短短幾個禮拜理解mcfunction東西\n又是第一次做地圖\n做不好原諒我ya :P",
+    
+    "cc_mini.magenta.name":"燉鍋鎮",
+    "cc_mini.magenta.author":"微風 & 米爾希亞",
+    "cc_mini.magenta.level_info":"本關卡有料理系統，你可以蒐集食材烹煮出許多特殊料理，善用料理的效果來通關吧！",
+    "cc_mini.magenta.author_words":"這次是我們第一次做CTM地圖，希望大家喜歡！",
+
+    "cc_mini.light_blue.name":"星火迴廊",
+    "cc_mini.light_blue.author":"璇 Merak",
+    "cc_mini.light_blue.level_info":"歡迎來到作者搞事環節的元素迴廊(part 2)…雖然這麼說，這次關卡還算簡單。\n\n本區生怪磚週期都在 2 分鐘以上，你可以放心的清完怪物再回頭挖磚。\n關卡內有其他機制說明，閱讀時請留意周圍的苦力怕！",
+    "cc_mini.light_blue.author_words":"§m喔不，迷宮路線接錯了§r %s",
+    "cc_mini.light_blue.author_words.2":"排除掉2024年那張擺明了來搗蛋的地圖，這是我第一次負責地圖的建築部分。\n希望路線設計不會拖垮這個區域的體驗。\n\n最怪的道具都藏在最怪的地方，走路的時候可以多注意周圍環境喔。",
+
+    "cc_mini.yellow.name":"小小光明勇者",
+    "cc_mini.yellow.author":"收音機 & TAGvillx",
+    "cc_mini.yellow.level_info":"本區域透過組合不同材料來獲得武器，所有組合高達42種，請多多嘗試不同組合，找出最稱手的武器吧！\n\n除此之外，本關卡也有寶石附魔，可以增強裝備，也可以附魔在其他關卡的裝備上。",
+    "cc_mini.yellow.author_words":"很感謝TAGvillx陪我一起製作。希望你會喜歡我們的作品。",
+
+    "cc_mini.lime.name":"豬靈堡壘",
+    "cc_mini.lime.author":"哞欸欸 & nn0983",
+    "cc_mini.lime.level_info":"地獄居民的漂浮堡壘，你或許可以混跡在他們之中，但被發現之後是潮海般的攻勢。\n本區域之boss戰音樂音量大小皆由”音階盒”調節，作者推薦調至10%%左右",
+    "cc_mini.lime.author_words":"這是第二次參與地圖製作(第一次是cc2黃區)，對於關卡的製作可能還是不盡人意。\n本區域boss的攻擊模式需要較多的摸索時間，都是可以在穿著鐵套和商店販售的盾牌下打贏的，雖然不簡單就是了",
+
+    "cc_mini.pink.name":"寰宇魔女",
+    "cc_mini.pink.author":"TAGvillx & WolfEn",
+    "cc_mini.pink.level_info":"獲得各種強大的法術對抗怪物，可以更有效的造成傷害",
+    "cc_mini.pink.author_words":"我覺得魔女NPC很可愛!",
+
+    "cc_mini.gray.name":"荒沙古墓",
+    "cc_mini.gray.author":"盧魚 & 麥喵",
+    "cc_mini.gray.level_info":"某種古老的力量將羊毛與女王鎖死在金字塔內，解開封印唯一辦法，找到四個「烽火台」並將其點燃。\n你將可解除其封印\n但是古老的魔法侵蝕了女王的意志，為了拿到羊毛，你與女王終有一戰。",
+    "cc_mini.gray.author_words":"(麥喵)\n這是我的第二個合作圖\n我們花費了大量的時間\n希望你喜歡 喵~\n(如有bug歡迎提出)\n\n(盧魚)你好，我是盧魚。也可以叫我鱸魚，但別叫我魚哥，因為我不想當 cosecant (餘割函數)",
+
+    "cc_mini.light_gray.name":"符咒島嶼",
+    "cc_mini.light_gray.author":"化碳",
+    "cc_mini.light_gray.level_info":"左鍵打人，右鍵互動。好了，你已經學會如何玩這個遊戲了。那麼接下來，請你找出藏在這座島上的所有的符籙吧。它們不需要你點燃和唸動咒語，只是吃你一點靈力。合理使用聚靈符補充靈力來驅動這些東方神秘的魔法進行戰斗吧。",
+    "cc_mini.light_gray.author_words":"你們好，我是化碳(kp06125)，做這座島的時候，修仙小說看多了，再加上不想跟別的作者撞題材，腦子一拍就做出來的玩兒。原本計劃做一套符籙的戰鬥體系，但自己屬實有點偏科了，比較適合輔助的定位，自己操刀一整座島，就好比拿著有限的激情去修修補補。但不論怎麼說，還是做出來了，我真棒，今天吃煤炭吧。",
+
+    "cc_mini.cyan.name":"即使不復存在，我仍依舊等待",
+    "cc_mini.cyan.author":"ccjerrycc",
+    "cc_mini.cyan.level_info":"小心苦力怕掉落！",
+    "cc_mini.cyan.author_words":"我是「苦力怕大教堂」與「別有洞天，水下遺跡」的作者，我想被噴。",
+
+    "cc_mini.purple.name":"裂衡之境",
+    "cc_mini.purple.author":"𝓟𝓻𝓲𝓷𝓽 & 𝓙𝓽𝓱𝓼𝓾 ",
+    "cc_mini.purple.level_info":"歡迎來到「裂衡之境」。\n這裡是格林姆斯比鎮，島嶼唯一的淨土。\n請千萬小心城鎮隱藏的危機，並與居民對話。\n拯救受惡魔支配的島嶼於水火之中，取得紫色羊毛。",
+    "cc_mini.purple.author_words":"這是我第一次製作地圖，從中學到了許多寶貴的經驗。\n我學會了繪製材質、撰寫指令、優化效能，也更深入了解原版機制。\n同時，這段過程讓我學會調整面對挫折的心態，並提升了溝通與合作能力。\n遇到困難時，也很感謝許多熱心開發者與專家的協助。\n希望未來能創作出更優秀、更吸引人的作品，感謝大家這次的遊玩與支持！",
+
+    "cc_mini.blue.name":"雲疫蒼域",
+    "cc_mini.blue.author":"剉冰",
+    "cc_mini.blue.level_info":"看看地上，小心老鼠\n看看天上，小心樹靈",
+    "cc_mini.blue.author_words":"嗨，有點難產，但我總算是把我的區域生出來了，祝玩的開心@@",
+
+    "cc_mini.brown.name":"萬霆聖山",
+    "cc_mini.brown.author":"沉默的社牛",
+    "cc_mini.brown.level_info":"這是一座被雷電覆蓋的聖山，掌控雷電的惡魔統治著這裡，而你需要擊敗惡魔和他的麾下，拯救這個地方",
+    "cc_mini.brown.author_words":"這是我第一次製作地圖，很多東西都是現學現做，遇到最大的問題就是想法有很多但是時間跟不上，如果有下次的話最想做的事就是找個隊友",
+
+    "cc_mini.green.name":"錯誤群生地",
+    "cc_mini.green.author":"一冰塊 & iamwryyy",
+    "cc_mini.green.level_info":"這是個被遺忘的高塔\n因為年久失修此處已然成為了\"錯誤\"物質的溫床，錯誤的力量讓此處的空間錯亂\n錯誤物質影響著機械的運作，令它們多出了一些不該存在的\"功能\"\n撿起扳手，拯救這個被遺忘的廢墟吧",
+    "cc_mini.green.author_words":"我地圖製作的經驗不多\n我應該是各位作者最菜的吧\n可能各方面略顯粗糙\n希望你們玩得開心",
+
+    "cc_mini.red.name":"新年希望",
+    "cc_mini.red.author":"遊戲亡",
+    "cc_mini.red.level_info":"歡迎來到紅區\n\n這區的作者只會堆怪 （惱\n請準備好範圍攻擊武器\n本區的大部分武器都有範圍攻擊性質",
+    "cc_mini.red.author_words":"這是我在退出地圖圈之前的收官之作\n下次再做地圖，可能是兩三年後了 ( 也可能沒有下次 )\n\n總之，希望玩得開心",
+
+    "cc_mini.black.name":"遺世機械城",
+    "cc_mini.black.author":"小冰鳥 & JaCkY99",
+    "cc_mini.black.level_info":"歡迎來到遺世機械城，CCmini的最後一個關卡~\n\n為了確保您的遊玩體驗，請打開音效 -> 音樂至合適的音量。(有BGM)\n\n區域內怪物有真實與虛無的屬性，簡言之就是紫剋黃，黃剋紫；身上有屬性的怪物會變得極度兇猛。\n\n另外，這裡所有有技能的小怪，施放技能之前都會進行一段讀條，可以通過「法術反制」中斷！\n\n最後，本區域的難度為動態調整。如果覺得這區太難攻克或太簡單，可以用\n\n/difficulty調整成和平以外的難度喔！",
+    "cc_mini.black.author_words":"喜歡挑戰高難度boss的，歡迎在打boss的時候將難度設成困難\n看看是Ewe比較難，還是Final Paradox征服者的怒火比較難。ewe -- 小冰鳥\n\n負責蓋建築的（還有一些其他東西，噢對，還有道具武器），總之希望看起來不錯。\n現在蠻多熱忱的，期待未來可以做一些大地圖（？雖然目前還在精進蓋城堡的能力.w. —— JaCkY99",
+
+    "cc_mini.monument.name":"紀念碑",
+    "cc_mini.monument.author":"雪央",
+    "cc_mini.monument.level_info":"收集16色羊毛，將玻璃替換成對應的羊毛。",
+    "cc_mini.monument.author_words":"這是我第一次嘗試效果稍微特殊一點的成就盃\n其實我不太會資料包QQ 搞很久\n希望你會喜歡!"
+}
