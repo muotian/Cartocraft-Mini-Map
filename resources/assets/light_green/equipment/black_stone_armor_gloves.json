@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "light_green:black_stone_armor_gloves"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "light_green:black_stone_armor_gloves"
+      }
+    ]
+  }
+}

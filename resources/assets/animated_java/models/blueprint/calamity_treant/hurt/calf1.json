@@ -1,0 +1,8 @@
+{
+	"parent": "animated_java:blueprint/calamity_treant/calf1",
+	"textures": {
+		"0": "animated_java:blueprint/calamity_treant/calamity_treant_hurt",
+		"1": "animated_java:blueprint/calamity_treant/calamity_treant3_hurt",
+		"2": "animated_java:blueprint/calamity_treant/calamity_treant2_hurt"
+	}
+}

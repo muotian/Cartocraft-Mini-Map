@@ -1,0 +1,6 @@
+{
+    "model": {
+        "type": "minecraft:model",
+        "model": "mini_light:item/gem/redstone_gem"
+    }
+}

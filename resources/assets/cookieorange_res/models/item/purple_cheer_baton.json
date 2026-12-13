@@ -1,0 +1,104 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "cookieorange_res:item/purple_cheer_baton",
+		"particle": "cookieorange_res:item/purple_cheer_baton"
+	},
+	"elements": [
+		{
+			"name": "New Piskel-1_0",
+			"from": [7.25, 0, 5.7],
+			"to": [8.75, 15, 6.875],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 6]},
+			"faces": {
+				"north": {"uv": [8.75, 1, 7.25, 16], "texture": "#0"},
+				"east": {"uv": [8.625, 1, 8.75, 16], "texture": "#0"},
+				"south": {"uv": [7.25, 1, 8.75, 16], "texture": "#0"},
+				"west": {"uv": [7.25, 1, 7.375, 16], "texture": "#0"},
+				"up": {"uv": [7.25, 1, 8.75, 1.125], "texture": "#0"},
+				"down": {"uv": [7.25, 15.875, 8.75, 16], "texture": "#0"}
+			}
+		},
+		{
+			"name": "New Piskel-1_1",
+			"from": [7, 0, 5.9],
+			"to": [7.25, 14.75, 6.575],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 6]},
+			"faces": {
+				"north": {"uv": [7.25, 1.25, 7, 16], "texture": "#0"},
+				"east": {"uv": [7.125, 1.25, 7.25, 16], "texture": "#0"},
+				"south": {"uv": [7, 1.25, 7.25, 16], "texture": "#0"},
+				"west": {"uv": [7, 1.25, 7.125, 16], "texture": "#0"},
+				"up": {"uv": [7, 1.25, 7.25, 1.375], "texture": "#0"},
+				"down": {"uv": [7, 15.875, 7.25, 16], "texture": "#0"}
+			}
+		},
+		{
+			"name": "New Piskel-1_2",
+			"from": [8.75, 0, 5.9],
+			"to": [9, 14.75, 6.575],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 6]},
+			"faces": {
+				"north": {"uv": [9, 1.25, 8.75, 16], "texture": "#0"},
+				"east": {"uv": [8.875, 1.25, 9, 16], "texture": "#0"},
+				"south": {"uv": [8.75, 1.25, 9, 16], "texture": "#0"},
+				"west": {"uv": [8.75, 1.25, 8.875, 16], "texture": "#0"},
+				"up": {"uv": [8.75, 1.25, 9, 1.375], "texture": "#0"},
+				"down": {"uv": [8.75, 15.875, 9, 16], "texture": "#0"}
+			}
+		},
+		{
+			"name": "New Piskel-1_3",
+			"from": [6.75, 0.5, 5.9],
+			"to": [7, 6, 6.575],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 6]},
+			"faces": {
+				"north": {"uv": [7, 10, 6.75, 15.5], "texture": "#0"},
+				"east": {"uv": [6.875, 10, 7, 15.5], "texture": "#0"},
+				"south": {"uv": [6.75, 10, 7, 15.5], "texture": "#0"},
+				"west": {"uv": [6.75, 10, 6.875, 15.5], "texture": "#0"},
+				"up": {"uv": [6.75, 10, 7, 10.125], "texture": "#0"},
+				"down": {"uv": [6.75, 15.375, 7, 15.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "New Piskel-1_4",
+			"from": [9, 0.5, 5.9],
+			"to": [9.25, 6, 6.575],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 6]},
+			"faces": {
+				"north": {"uv": [9.25, 10, 9, 15.5], "texture": "#0"},
+				"east": {"uv": [9.125, 10, 9.25, 15.5], "texture": "#0"},
+				"south": {"uv": [9, 10, 9.25, 15.5], "texture": "#0"},
+				"west": {"uv": [9, 10, 9.125, 15.5], "texture": "#0"},
+				"up": {"uv": [9, 10, 9.25, 10.125], "texture": "#0"},
+				"down": {"uv": [9, 15.375, 9.25, 15.5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 6, 2.5]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, 6, 2.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [-10, -26, -24],
+			"translation": [2.25, 4.75, -0.75]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-10, -26, -24],
+			"translation": [2.25, 4.75, -0.75]
+		}
+	},
+	"groups": [
+		{
+			"name": "New Piskel-1",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [0, 1, 2, 3, 4]
+		}
+	]
+}

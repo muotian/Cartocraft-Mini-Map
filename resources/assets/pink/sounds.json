@@ -1,0 +1,345 @@
+{
+
+    "x": {
+     "sounds": [
+      {
+       "name": "pink:x",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+
+
+    "star_attack1": {
+     "sounds": [
+      {
+       "name": "pink:star_attack1",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_attack2": {
+     "sounds": [
+      {
+       "name": "pink:star_attack2",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_attack3": {
+     "sounds": [
+      {
+       "name": "pink:star_attack3",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_skill1": {
+     "sounds": [
+      {
+       "name": "pink:star_skill1",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_skill1_shoot1": {
+     "sounds": [
+      {
+       "name": "pink:star_skill1_shoot1",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_skill1_shoot2": {
+     "sounds": [
+      {
+       "name": "pink:star_skill1_shoot2",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_skill1_shoot3": {
+     "sounds": [
+      {
+       "name": "pink:star_skill1_shoot3",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_skill1_shoot4": {
+     "sounds": [
+      {
+       "name": "pink:star_skill1_shoot4",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_skill1_shoot5": {
+     "sounds": [
+      {
+       "name": "pink:star_skill1_shoot5",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_skill1_shoot6": {
+     "sounds": [
+      {
+       "name": "pink:star_skill1_shoot6",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_skill1_shoot7": {
+     "sounds": [
+      {
+       "name": "pink:star_skill1_shoot7",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    }
+
+    ,
+    "black_attack1": {
+     "sounds": [
+      {
+       "name": "pink:black_attack1",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "black_attack2": {
+     "sounds": [
+      {
+       "name": "pink:black_attack2",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "black_attack3": {
+     "sounds": [
+      {
+       "name": "pink:black_attack3",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "black_attack4": {
+     "sounds": [
+      {
+       "name": "pink:black_attack4",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "black_skill2_1": {
+     "sounds": [
+      {
+       "name": "pink:black_skill2_1",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "black_ultimate_skill1": {
+     "sounds": [
+      {
+       "name": "pink:black_ultimate_skill1",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+        "black_ultimate_skill2": {
+     "sounds": [
+      {
+       "name": "pink:black_ultimate_skill2",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+        "black_ultimate_skill3": {
+     "sounds": [
+      {
+       "name": "pink:black_ultimate_skill3",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+
+    "regeneration": {
+     "sounds": [
+      {
+       "name": "pink:regeneration",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    
+    "white_attack1": {
+     "sounds": [
+      {
+       "name": "pink:white_attack1",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "white_attack2": {
+     "sounds": [
+      {
+       "name": "pink:white_attack2",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "white_skill1": {
+     "sounds": [
+      {
+       "name": "pink:white_skill1",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "white_skill2": {
+     "sounds": [
+      {
+       "name": "pink:white_skill2",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "white_skill3": {
+     "sounds": [
+      {
+       "name": "pink:white_skill3",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+
+    "bh1": {
+     "sounds": [
+      {
+       "name": "pink:bh1",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "bh2": {
+     "sounds": [
+      {
+       "name": "pink:bh2",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "bh3": {
+     "sounds": [
+      {
+       "name": "pink:bh3",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "bh4": {
+     "sounds": [
+      {
+       "name": "pink:bh4",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_skill3_1": {
+     "sounds": [
+      {
+       "name": "pink:star_skill3_1",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_skill3_2": {
+     "sounds": [
+      {
+       "name": "pink:star_skill3_2",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "star_skill3_3": {
+     "sounds": [
+      {
+       "name": "pink:star_skill3_3",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "white_u1": {
+     "sounds": [
+      {
+       "name": "pink:white_u1",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "white_u2": {
+     "sounds": [
+      {
+       "name": "pink:white_u2",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "white_u3": {
+     "sounds": [
+      {
+       "name": "pink:white_u3",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    },
+    "white_u4": {
+     "sounds": [
+      {
+       "name": "pink:white_u4",
+       "stream": true,
+       "pitch":1
+      }
+     ]
+    }
+}
+
+

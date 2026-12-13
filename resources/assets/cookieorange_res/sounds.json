@@ -1,0 +1,32 @@
+{
+  "custom.bury_the_light_active": {
+    "sounds": [
+      "cookieorange_res:custom/bury_the_light_active"
+    ]
+  },
+  "custom.bury_the_light_reload": {
+    "sounds": [
+      "cookieorange_res:custom/bury_the_light_reload"
+    ]
+  },
+  "custom.sky_claymore_hit": {
+    "sounds": [
+      "cookieorange_res:custom/sky_claymore_hit"
+    ]
+  },
+    "custom.orange_bgm_copyright_free": {
+    "sounds": [
+      "cookieorange_res:custom/orange_bgm_copyright_free"
+    ]
+  },
+    "custom.panic_button": {
+    "sounds": [
+      "cookieorange_res:custom/panic_button"
+    ]
+  },
+    "custom.purple_cheer_baton": {
+    "sounds": [
+      "cookieorange_res:custom/purple_cheer_baton"
+    ]
+  }
+}

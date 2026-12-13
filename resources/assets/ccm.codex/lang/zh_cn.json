@@ -1,0 +1,20 @@
+{
+  "catbook.enchantment.white.wither_smite.1": "攻击有%1$s的生物时：",
+  "catbook.enchantment.white.wither_smite.2": "%2$s 额外伤害",
+  "catbook.enchantment.yellow.coal.1": "%1$s %2$s",
+  "catbook.enchantment.yellow.blaze_gem.1": "受到攻击时：",
+  "catbook.enchantment.yellow.blaze_gem.2": "反击 %1$s 点伤害",
+  "catbook.enchantment.yellow.blaze_gem.3": "(伤害可叠加)",
+  "catbook.enchantment.yellow.blaze_gem.4": "点燃攻击者 (5 秒)",
+  "catbook.enchantment.yellow.amethyst.1": "%1$s %2$s",
+  "catbook.enchantment.yellow.redstone.1": "%1$s %2$s",
+  "catbook.enchantment.yellow.gunpowder_gem.1": "%1$s 爆炸伤害减免",
+  "catbook.enchantment.yellow.gunpowder_gem.2": "%2$s %3$s",
+  "catbook.enchantment.yellow.soul_gem.1": "持续获得%1$s (00:20)",
+  "catbook.enchantment.yellow.soul_gem.2": "盔甲获得束口袋能力",
+  "catbook.enchantment.yellow.soul_gem.3": "%2$s %3$s",
+  "catbook.enchantment.yellow.soul_gem.4": "踩到火把时：",
+  "catbook.enchantment.yellow.soul_gem.5": "获得%4$s (00:10)",
+  "catbook.enchantment.yellow.soul_gem.6": "(冷却时间 10 秒)",
+  "catbook.extras.yellow.soul_gem_effects": "「灵魂宝石」相关的效果"
+}

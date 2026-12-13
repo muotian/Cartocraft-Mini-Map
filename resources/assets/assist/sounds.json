@@ -1,0 +1,9 @@
+{
+  "music.lau_wu": {
+    "sounds": [
+      "assist:lau_wu"
+    ],
+    "subtitle": "subtitles.entity.cat.ambient",
+    "source": "https://files.catbox.moe/zmdshs.mp3"
+  }
+}

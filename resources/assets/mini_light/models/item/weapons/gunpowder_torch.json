@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "mini_light:item/weapons/stick",
+      "layer1": "mini_light:item/weapons/gunpowder"
+    }
+  }

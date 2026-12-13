@@ -1,0 +1,356 @@
+{
+    "light_green:big_hoglin_limit": "(這場戰鬥可能引起不適)","light_green:big_hoglin_limit2": "為了個人遊玩體驗或者是網路影音分級","light_green:big_hoglin_limit3": "是否要開啟和諧模式","light_green:big_hoglin_limit4": "或許你想體驗另一種呈現模式","light_green:big_hoglin_limit5": "下次戰鬥是否要再次提醒你和諧與否",
+
+    "light_green:yes": "是","light_green:no": "否",
+    
+    "light_green:big_hoglin":"札剋麟", "light_green:graud_golem":"守衛魔像", "light_green:piglin_girl":"赫蘿克","light_green:piglin_general":"<將軍> ","light_green:piglin_general_name":"將軍","light_green:piglin_girl_dialog":"<赫蘿克> ",
+    
+    "death.attack.agony": "§f%2$s 讓 %1$s §d痛苦§f的死去", "death.attack.agony.item": "§f%2$s 用 %3$s 讓 %1$s §d痛苦§f的死去",
+
+    "light_green:piglin_weapon": "戰意", "light_green:left_click": "橫掃",
+
+    "light_green:hunger": "飽食控制", "light_green:defence": "防禦姿態", "light_green:hurt_projectile": "投射物偵測",
+
+
+
+
+
+    "light_green:hoglin_sword_enchant": "破釜沉舟","light_green:hoglin_sword_item": "困獸之鬥",
+
+    "light_green:hoglin_sword_warn":"§c*此武器技能會清除吸收效果",
+
+    "light_green:when_hotbar":"§7在快捷欄時：",
+    "light_green:hoglin_sword_lore1":"§f將§d盔甲值§f轉換為同等的§d最大生命值§f,當飽食度高於15時§c獲得飢餓§f,在飽食值等於15時§a清除飢餓§f效果",
+    
+    "light_green:when_hit_mob":"§7在擊中生物時：",
+    "light_green:hoglin_sword_lore2":"§f獲得1點§d護盾值§f,每損失1/5的§d最大生命值§f時,獲取量增加1點§7(持續10秒,擊中後刷新時間)",
+    
+    "light_green:hoglin_sword_right":"招架",
+    "light_green:hoglin_sword_right_lore1":"§f將持有的§d護盾值§f轉換為同等的§d吸收值§f,在受到傷害後將§d強化§f下一次攻擊,並且如果§d吸收值§f有餘將觸發§d吼叫",
+
+    "light_green:hoglin_sword_upgrade":"強化攻擊", "light_green:hoglin_sword_upgrade_lore1":"§f將上次受擊時§d吸收值§f所抵擋的傷害§a增幅§f於此次攻擊並造成§d範圍攻擊§f,並且§a回復§f這次攻擊對所有擊中生物造成的總傷害",
+    
+    "light_green:hoglin_sword_roar":"吼叫",
+    "light_green:hoglin_sword_roar_lore1":"造成3次2點攻擊力的範圍攻擊並造成大量擊退",
+
+
+    "light_green:hoglin_sword_iron": "沉重巨劍",
+    "light_green:hoglin_sword_iron_lore": "傳聞沉重的鐵塊沾染上巨獸的鮮血時會被賦予相同的力量",
+
+
+    "light_green:golem_chestplate":"魔像胸甲",
+    "light_green:no_mod":"§7可放入§f模組§7增加效果或者放入§f高級礦物§7來強化屬性",
+    "light_green:no_mod_max":"§7可放入§f模組§7來增加效果",
+    "light_green:mod_empty":"模組[空白]",
+    "light_green:empty_effect":"無效果",
+
+    "light_green:mod_second_life":"模組[二次呼吸]",
+    "light_green:second_life_effect":"§f當生命值第一次為零時,§a立即回復§f等於§d最大生命值§f的血量",
+    "light_green:second_life_effect_warn":"§c*當傷害無視抗性時無法觸發",
+
+    "light_green:mod_saturation":"模組[飽和]",
+    "light_green:saturation_effect_1":"§f當飽食度低於7時,獲得§a飽和I",
+    "light_green:saturation_effect_2":"§f當食用物品時,獲得§a飽和II",
+    "light_green:saturation_effect_3":"§f飽食度高於7時會自動§c消耗§f飽食度,食用物品時將當下飽食度-6§a回復§f生命值",
+    "light_green:saturation_uneffect_2":"§8當食用物品時,獲得§2飽和II",
+    "light_green:saturation_uneffect_3":"§8飽食度高於7時會自動§4消耗§8飽食度,食用物品時將當下飽食度-6§2回復§8生命值",
+
+    "light_green:mod_absorption":"模組[吸收]",
+    "light_green:absorption_effect_1":"§f受擊後10秒獲得§a吸收I",
+    "light_green:absorption_effect_2":"§f獲得為§a吸收III",
+    "light_green:absorption_effect_3":"§f獲得為§a吸收V§f,並在受擊第25次時會立即生效",
+    "light_green:absorption_uneffect_2":"§8獲得為§2吸收III",
+    "light_green:absorption_uneffect_3":"§8獲得為§2吸收V§8,並在受擊第25次時會立即生效",
+    
+
+    "light_green:golem_helmet":"魔像面具",
+
+
+    "light_green:mod_adapt":"模組[適應]",
+    "light_green:adapt_effect":"§f每2秒召喚一個§d輔助裝置§7(最多5個)",
+
+    "light_green:support_device":"輔助裝置",
+    "light_green:support_device.lore":"會飛的怪東西",
+    "light_green:support_device_effect":"在未觸發狀態時跟隨玩家,",
+    "light_green:support_device_effect2":"§f當§d攻擊生物§f2次時令§d一個§f輔助裝置追蹤最近非玩家生物造成3點傷害,",
+    "light_green:support_device_effect3":"§f當§d受到攻擊§f2次時令§d所有§f輔助裝置追蹤使用者,每個裝置§a回復§f1點血量",
+
+    "light_green:support_device_when_hotbar_hoglin":"§7當§f困獸之鬥§7在物品欄時：",
+    "light_green:support_device_when_hoglin":"§f不再自動生成輔助裝置,而在§d生命值變動§f時召喚與§d變動絕對值§f相同的輔助裝置,",
+    "light_green:support_device_when_hoglin2":"輔助裝置自動追蹤對使用者造成傷害者(如果沒有則追蹤最近生物),每個裝置造成1點傷害",
+
+    "light_green:support_device_when_hotbar_piglin":"§7當§f憤怒§7,§f痛苦§7和§f慈悲§7同時在物品欄時：",
+    "light_green:support_device_when_piglin":"§f輔助裝置可以做為§d戰意§f使用",
+
+    
+    "light_green:mod_scout":"模組[偵查]",
+    "light_green:scout_effect_1":"§f獲得§a夜視§f,",
+    "light_green:scout_effect_2":"§f並使§d半徑50格§f內的非隱形生物§d發光",
+
+
+    "light_green:":"：",
+
+
+    "light_green:golem_hand_cannon":"魔像手炮",
+    "light_green:no_mod_hand_cannon":"可放入模組來替換效果",
+
+    "light_green:golem_hand_cannon_right":"脈衝雷射",
+    "light_green:golem_hand_cannon_right_lore":"§f造成§d無視傷害冷卻§f的1點攻擊,發射次數依序為(1,2,3,4)循環",
+    "light_green:golem_hand_cannon_right_lore2":"在視角朝下且命中地板時造成",
+    "light_green:golem_hand_cannon_right_lore3":"在每擊中目標10次時替換下次攻擊為",
+
+    "light_green:golem_hand_cannon_right_low":"能量噴發",
+    "light_green:golem_hand_cannon_right_low_lore":"於離自身最近的非玩家生物位置延遲1秒後召喚一道持續2秒的雷射柱,",
+    "light_green:golem_hand_cannon_right_low_lore2":"目標處於範圍內時每0.05秒造成0.25點傷害",
+
+    "light_green:golem_hand_cannon_right_cut":"聚能切割",
+    "light_green:golem_hand_cannon_right_cut_lore":"發射一道飛行略慢的橫向雷射,目標處於範圍內時每0.05秒受到1.5點傷害",
+
+
+
+    "light_green:golem_hand_cannon_right_water":"水柱",
+    "light_green:golem_hand_cannon_right_water_lore":"§f造成§d無視傷害冷卻§f的0.5點攻擊並造成2秒的§c緩速II§f,發射次數依序為(1,2,3,4)循環",
+    "light_green:golem_hand_cannon_right_water_lore2":"在視角朝下且命中地板時造成",
+    "light_green:golem_hand_cannon_right_water_lore3":"在每擊中目標10次時替換下次攻擊為",
+
+    "light_green:golem_hand_cannon_right_water_low":"激流",
+    "light_green:golem_hand_cannon_right_water_low_lore":"於離自身最近的非玩家生物位置延遲1秒後召喚一道持續2秒的水柱,",
+    "light_green:golem_hand_cannon_right_water_low_lore2":"§f目標處於範圍內時每0.05秒造成0.125點傷害並造成2秒的§c緩速II",
+
+    "light_green:golem_hand_cannon_right_water_cut":"水波",
+    "light_green:golem_hand_cannon_right_water_cut_lore":"§f發射一道飛行略慢的波浪,目標處於範圍內時每0.05秒受到1點傷害並造成2秒的§c緩速IV",
+    "light_green:golem_hand_cannon_right_water_cut_lore2":"§f玩家處於範圍內時造成5秒的§a速度II§f與§a回復I",
+
+
+
+    "light_green:golem_hand_cannon_right_lava":"熱射線",
+    "light_green:golem_hand_cannon_right_lava_lore":"§f造成§d無視傷害冷卻§f的1點攻擊並§c增加§f1秒§d燃燒時間§f,發射次數依序為(1,2,3,4)循環",
+    "light_green:golem_hand_cannon_right_lava_lore2":"在視角朝下且命中地板時造成",
+    "light_green:golem_hand_cannon_right_lava_lore3":"在每擊中目標10次時替換下次攻擊為",
+
+    "light_green:golem_hand_cannon_right_lava_low":"熱浪",
+    "light_green:golem_hand_cannon_right_lava_low_lore":"於離自身最近的非玩家生物位置延遲1秒後召喚一道持續2秒的火柱,",
+    "light_green:golem_hand_cannon_right_lava_low_lore2":"§f目標處於範圍內時每0.05秒§c增加§f0.1秒§d燃燒時間",
+
+    "light_green:golem_hand_cannon_right_lava_cut":"差動切割",
+    "light_green:golem_hand_cannon_right_lava_cut_lore":"發射一道飛行略慢的射線,",
+    "light_green:golem_hand_cannon_right_lava_cut_lore2":"§f目標處於範圍內時將§d依據燃燒時間§f造成傷害並§d清除燃燒時間§7(每0.5秒燃燒時間將造成1點傷害)",
+
+    
+
+
+
+    "light_green:piglin_axe":"憤怒",
+    "light_green:piglin_dagger":"痛苦",
+    "light_green:piglin_spear":"慈悲",
+    "light_green:piglin_weapon_use": "戰意",
+    "light_green:piglin_passive_lore":"共通的技能施放條件","light_green:piglin_passive_lore2":"(最高持有40層)",
+    "light_green:piglin_axe_passive":"當暴擊時給予1層戰意",
+    "light_green:piglin_spear_passive":"當攻擊3格外的目標時給予1層戰意",
+    "light_green:piglin_dagger_passive":"當造成近戰傷害3次給予1層戰意",
+    "light_green:piglin_passive_lore3":"§7(每擊中目標5次§a回復§72點血量)",
+
+
+
+
+    "light_green:when_crit":"在暴擊時：",
+    "light_green:piglin_axe_crit_lore":"造成與攻擊力相等的範圍傷害",
+
+    "light_green:piglin_axe_jump":"震地",
+    "light_green:piglin_axe_jump_lore1":"消耗1層戰意高高跳起",
+    "light_green:piglin_axe_jump_lore2":"§7(期間獲得§a抗性V§7)",
+    "light_green:piglin_axe_jump_lore3":"§f在落地時造成與攻擊力相等的§d範圍傷害§f,並在原地生成1秒後啟動並存在10秒的",
+
+    "light_green:piglin_axe_crack":"裂縫",
+    "light_green:piglin_axe_crack_lore":"§f啟動時造成與攻擊力相等的§d範圍傷害§f,",
+    "light_green:piglin_axe_crack_lore2":"§f啟動後當非玩家生物經過裂縫時造成持續2秒的§c定身§f效果",
+
+    "light_green:piglin_axe_hit_mob_lore":"§f目標在5秒之內§c扣除§f6點§d盔甲值","light_green:piglin_axe_hit_mob_lore2":"(擊中時刷新時間,最多扣除30點盔甲值)",
+
+
+
+    "light_green:piglin_spear_sprint":"衝鋒",
+    "light_green:piglin_spear_sprint_lore1":"消耗2層戰意快速前衝並對路徑上的非玩家生物造成與攻擊力相等的傷害",
+    "light_green:piglin_spear_sprint_lore2":"§7(期間獲得§a抗性V§7)",
+    "light_green:piglin_spear_sprint_lore3":"§f在衝刺結束後§d強化§f下一次攻擊",
+
+    "light_green:piglin_spear_upgrade":"強化攻擊",
+    "light_green:piglin_spear_upgrade_lore":"§f造成與攻擊力相同的§d範圍攻擊§f,並對攻擊到的目標造成持續2秒的§c定身§f效果,",
+    "light_green:piglin_spear_upgrade_lore2":"§f並根據攻擊到目標的數量增加對應的§d戰意§f層數,",
+    "light_green:piglin_spear_upgrade_lore3":"§f在衝刺期間切換到§d憤怒§f或§d痛苦§f會自動觸發,",
+    "light_green:piglin_spear_upgrade_lore6":"(自動觸發時如果擊中目標會立即停止移動)",
+
+
+
+    "light_green:piglin_dagger_lore1":"本武器造成的傷害不受傷害冷卻影響,並且手持時不受虛弱與力量效果影響",
+
+    "light_green:piglin_dagger_hit_mob_lore":"§f目標§c附加§f1層§d痛苦",
+
+    "light_green:piglin_dagger_throw":"投擲",
+    "light_green:piglin_dagger_throw_lore1":"§f快速擲出一把匕首,當儲存數為0時消耗一層戰意§a補充§f3把§7(儲存數量最多18把)",
+    "light_green:piglin_dagger_throw_lore3":"§7(當同時擁有§d憤怒§7,§d痛苦§7與§d慈悲§7,在手中持有任意1把時每2.75秒§a補充§71把§d匕首儲存數§7,當儲存數量大於18時每8.25秒增加一層§d戰意§7)",
+
+    "light_green:piglin_dagger_sprint":"突刺",
+    "light_green:piglin_dagger_sprint_lore1":"§f消耗20層§d戰意§f在原地留下存在20秒的§d殘影§f後快速短衝,並對路徑上的非玩家生物造成與攻擊力相等的傷害並附帶§d痛苦印記",
+    "light_green:piglin_dagger_sprint_lore3":"§7(根據先前使用§d憤怒§7與§d慈悲§7所消耗的§d戰意§7,在這次痛苦結算之前§a減免§7突刺所消耗的§d戰意§7,最低消耗5層)",
+    
+    "light_green:piglin_dagger_shadow":"殘影",
+    "light_green:piglin_dagger_shadow_lore":"在投擲匕首時自動向最後一個攻擊的生物投擲匕首",
+
+    "light_green:agony":"痛苦",
+    "light_green:agony_lore":"§f在切換至§d憤怒§f或§d慈悲§f時根據目標的痛苦層數造成同等的§d真實傷害",
+    "light_green:true_damage":"真實傷害",
+    
+    "light_green:agony_tag":"痛苦印記",
+    "light_green:agony_tag_lore":"§f對目標造成的§d痛苦§f變為2",
+
+
+
+
+    "light_green:golem_core": "魔像核心",
+    "light_green:golem_core.lore": "豬人常用於岩石工藝的能量源",
+    "light_green:golem_core_fragment": "魔像核心碎片",
+    "light_green:golem_core_fragment.lore": "要幾個才能拼成呢?",
+    "light_green:teeth_helmet_blackstone": "黑石牙盔",
+    "light_green:blackstone_helmet": "黑石頭盔",
+    "light_green:blackstone_chestplate": "黑石胸甲",
+    "light_green:blackstone_leggings": "黑石護腿",
+    "light_green:blackstone_boots": "黑石靴子",
+    "light_green:blackstone_axe": "黑石斧",
+    "light_green:blackstone_pickaxe": "黑石鎬",
+    "light_green:blackstone_shovel": "黑石鏟",
+    "light_green:blackstone_hoe": "黑石鋤",
+    "light_green:blackstone_sword": "黑石劍",
+    "light_green:open_sauce": "開啟醬汁(open sauce)",
+    "light_green:wool": "堡壘重要的財產,其實...不重要?",
+    "light_green:teeth": "豬王斷齒",
+    "light_green:teeth_lore": "感覺長得很像號角...",
+    "light_green:horn": "喚豬號角",
+    "light_green:horn_lore": "召喚並騎乘一隻豬布獸,將在移動過程對路徑上的生物造成傷害及擊退",
+
+    "light_green:icecream": "冰淇淋",
+    "light_green:icecream_lore": "清涼降火",
+
+    "light_green:water": "水",
+    "light_green:water_lore": "異常清澈,被稱為生命之水",
+    
+    "light_green:blackstone_shield": "黑石盾牌",
+    "light_green:blackstone_shield_lore": "稱手的圓盾,沒有舉盾延遲,並且十分堅硬無法破壞",
+
+
+    "light_green:tp_door":"傳送",
+    "light_green:join_challenge":"成為挑戰者",
+    "light_green:leave_challenge":"退出挑戰",
+    "light_green:close":"關閉",
+    "light_green:arena_join":"是否要加入挑戰",
+    "light_green:arena_dialog":"選擇挑戰目標",
+    "light_green:arena_difficulty.1":"選擇難度(僅影響傷害)",
+    "light_green:arena_difficulty.2":"(boss戰期間將固定遊戲難度為此選項,於戰鬥結束後恢復)",
+    "light_green:arena_difficulty.hoglin":"本選項不影響札剋麟的掉落獎勵",
+    "light_green:arena_difficulty.piglin_girl":"本選項將會影響赫蘿克的掉落獎勵品質",
+    "light_green:arena_shield":"(接下來盾牌會很有用)",
+    "light_green:arena_piglin_girl.normal_type":"正常模式",
+    "light_green:arena_piglin_girl.skip_1":"略過第一階段",
+    "light_green:area_advence":"冒險模式區域",
+    "light_green:area_advence_leave":"離開冒險模式區域",
+    "light_green:mod_chest":"可用於:胸甲",
+    "light_green:mod_hand_cannon":"可用於:手炮",
+    "light_green:mod_helmet":"可用於:面具",
+    "light_green:mod_wave":"模組[波浪]",
+    "light_green:mod_lava":"模組[高能]",
+
+    "light_green:small_golem":"巡邏魔像",
+    "light_green:piglin_axeman":"豬布林突擊手",
+    "light_green:piglin_axeman_water":"豬布林水行突擊者",
+    "light_green:piglin_warrior":"豬布林戰士",
+    "light_green:piglin_archer":"豬布林射手",
+    "light_green:piglin_farmer":"豬布林農夫",
+    "light_green:piglin_water":"豬布林水行者",
+    "light_green:piglin_guard":"豬布林守衛",
+    "light_green:piglin_shield":"豬布林盾兵",
+    "light_green:piglin_guard_elite":"豬布林禁衛",
+    "light_green:piglin_shaman":"豬布林薩滿",
+    "light_green:piglin_shaman_elite":"豬布林大薩滿",
+
+    "light_green:golem_enchant_table":"魔像附魔台",
+    "light_green:golem_enchant_table_text":"強制讓物品擁有與附魔書相同的附魔",
+    "light_green:golem_enchant_table_warn":"*當附魔書的附魔等級較低時也會取代原本較高等級的附魔",
+
+
+    "light_green:piglin_girl.dialog1":"就是你吧?",
+    "light_green:piglin_girl.dialog2":"我已經見識過那不自然的復活能力了,",
+    "light_green:piglin_girl.dialog3":"為了那個奇怪的羊毛就把我的堡壘搞得不成樣子...",
+    "light_green:piglin_girl.dialog4":"雖然不知道要這個羊毛有甚麼意義,",
+    "light_green:piglin_girl.dialog5":"但這好歹也是我們的財產,",
+    "light_green:piglin_girl.dialog6":"那這樣吧,",
+    "light_green:piglin_girl.dialog7":"來打一架如何?",
+    "light_green:piglin_girl.dialog8":"如果能讓我打得盡興我就把這個羊毛給你。",
+    "light_green:piglin_girl.dialog9":"我會委託競技場那邊,",
+    "light_green:piglin_girl.dialog10":"準備好了就過去吧。",
+
+    "light_green:piglin_girl.dialog11":"算了算了,這樣就好...",
+    "light_green:piglin_girl.dialog12":"這羊毛你等等就來跟我拿吧。",
+    "light_green:piglin_girl.dialog13":"不服的話,就再來吧。",
+
+    "light_green:piglin_girl.dialog14":"很好啊,很不錯",
+    "light_green:piglin_girl.dialog15":"去頂層來跟我拿羊毛吧",
+    "light_green:piglin_girl.dialog16":"還意猶未盡呢",
+
+    
+    "light_green:piglin_girl.dialog_when_summon_1":"來了嗎?",
+    "light_green:piglin_girl.dialog_when_summon_2":"開始吧。",
+
+    "light_green:piglin_girl.dialog_when_level2_1":"很不錯嘛",
+    "light_green:piglin_girl.dialog_when_level2_2":"那麼...",
+    "light_green:piglin_girl.dialog_when_level2_3":"準備應付接下來的攻擊吧!",
+
+    "light_green:piglin_girl.dialog_when_defeated_1":"...",
+    "light_green:piglin_girl.dialog_when_defeated_2":"這不是超強的嗎...",
+    "light_green:piglin_girl.dialog_when_defeated_4":"我宣布!!!",
+    "light_green:piglin_girl.dialog_when_defeated_5":"是我輸了!",
+
+    "light_green:piglin_girl.dialog_when_end":"去頂層與將軍對話",
+    
+    "light_green:piglin_girl.talk":"啊,來了啊",
+    "light_green:piglin_girl.talk2":"想說是客人還打算準備點飲料的,",
+    "light_green:piglin_girl.talk3":"先坐下吧",
+
+    "light_green:piglin_girl.talk_when_lose1":"你已經對這座堡壘造成很大的損失了",
+    "light_green:piglin_girl.talk_when_lose2":"要是你不服我還可以跟你打上幾次",
+    "light_green:piglin_girl.talk_when_lose3":"但你知道的",
+    "light_green:piglin_girl.talk_when_lose4":"像你這種可以復活無數次的人",
+    "light_green:piglin_girl.talk_when_lose5":"我確實沒什麼辦法",
+    "light_green:piglin_girl.talk_when_lose6":"這羊毛拿到了就快點滾吧",
+    "light_green:piglin_girl.talk_when_lose7":"這裡不歡迎你",
+    
+    "light_green:piglin_girl.talk_when_level1":"哎呀哎呀...",
+    "light_green:piglin_girl.talk_when_level2":"你還挺不錯的嘛",
+    "light_green:piglin_girl.talk_when_level3":"上次要費那麼大勁處理的還是那頭大豬吧",
+    "light_green:piglin_girl.talk_when_level4":"你當那頭豬是怎麼被競技場那邊關起來的",
+    "light_green:piglin_girl.talk_when_level5":"好久沒有那麼活動活動了",
+    "light_green:piglin_girl.talk_when_level6":"這羊毛就拿去吧",
+    "light_green:piglin_girl.talk_when_level7":"我打得還挺開心的",
+    "light_green:piglin_girl.talk_when_level8":"你要是還想打就來吧",
+    "light_green:piglin_girl.talk_when_level9":"我還很期待你可不可以再更進一步呢",
+    "light_green:piglin_girl.talk_when_level10":"如果沒事就可以先走了",
+    "light_green:piglin_girl.talk_when_level11":"我能在這待上挺久的",
+    "light_green:piglin_girl.talk_when_level12":"畢竟我身為領導人卻沒有什麼實質工作呢",
+    
+    "light_green:piglin_girl.talk_when_win1":"啊,來了",
+    "light_green:piglin_girl.talk_when_win2":"不是,你超強的啊",
+    "light_green:piglin_girl.talk_when_win3":"我承認我嚇到了",
+    "light_green:piglin_girl.talk_when_win4":"畢竟能打贏我的人還是第一次見到",
+    "light_green:piglin_girl.talk_when_win5":"感覺這將軍的位置給你做也不是不行呢",
+    "light_green:piglin_girl.talk_when_win6":"開玩笑的,",
+    "light_green:piglin_girl.talk_when_win7":"我這3把武器給你用會不會比我用的好啊",
+    "light_green:piglin_girl.talk_when_win8":"反正你也看到了",
+    "light_green:piglin_girl.talk_when_win9":"我這些武器都是量產的",
+    "light_green:piglin_girl.talk_when_win10":"分你幾把也不是問題的",
+    "light_green:piglin_girl.talk_when_win11":"你就拿著吧",
+    "light_green:piglin_girl.talk_when_win12":"還要打的話,哪時候都行",
+    "light_green:piglin_girl.talk_when_win13":"嘿嘿",
+    "light_green:piglin_girl.talk_when_win14":"我不會再輸一次的",
+    "light_green:piglin_girl.talk_when_win15":"啊對了,差點忘記給你羊毛了",
+    "light_green:piglin_girl.talk_when_win16":"拿好了"
+    
+}

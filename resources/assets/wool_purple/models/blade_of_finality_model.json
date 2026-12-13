@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "wool_purple:item/blade_of_finality_texture"
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "mini_light:item/weapons/copper_candle",
+      "layer1": "mini_light:item/weapons/soul_candle"
+    }
+  }

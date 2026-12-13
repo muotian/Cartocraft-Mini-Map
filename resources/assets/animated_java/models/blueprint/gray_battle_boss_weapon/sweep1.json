@@ -1,0 +1,48 @@
+{
+	"textures": {
+		"1": "animated_java:blueprint/gray_battle_boss_weapon/gray_greatsword_sweep",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [8, 1.5, -14],
+			"to": [8, 14.5, 8],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [8, -4.5, 5]
+			},
+			"faces": {
+				"north": {
+					"uv": [0, 0, 11, 6.5],
+					"texture": "#1"
+				},
+				"east": {
+					"uv": [0, 0, 11, 6.5],
+					"texture": "#1"
+				},
+				"south": {
+					"uv": [0, 0, 11, 6.5],
+					"texture": "#1"
+				},
+				"west": {
+					"uv": [11, 0, 0, 6.5],
+					"texture": "#1"
+				},
+				"up": {
+					"uv": [0, 0, 11, 6.5],
+					"texture": "#1"
+				},
+				"down": {
+					"uv": [0, 0, 11, 6.5],
+					"texture": "#1"
+				}
+			}
+		}
+	]
+}

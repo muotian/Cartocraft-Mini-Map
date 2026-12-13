@@ -1,0 +1,242 @@
+{
+    "cookieorange_res.orange_title": "烈風廢都空域",
+    "cookieorange_res.orange_subtitle": "抵禦疾風、穿破重圍",
+
+    "cookieorange_res.orange_mob_info": "新橘色怪物資訊: ",
+
+    "entity.cookieorange_res.orange_wind_charge_zombie": "雲湧亡靈",        
+    "entity.cookieorange_res.orange_wind_charge_zombie_lore_1": "雖然血量低，但是逼近的壓迫感令人畏懼...\n",
+    "entity.cookieorange_res.orange_wind_charge_zombie_lore_2": "§l據說對付它們最好的方式是站著不動",
+
+    "entity.cookieorange_res.orange_wind_charge_skeleton": "雲海骷髏",
+    "entity.cookieorange_res.orange_wind_charge_skeleton_lore_1": "時常成群的出現在場地中...\n",
+    "entity.cookieorange_res.orange_wind_charge_skeleton_lore_2": "如果§l接近他們會有輕飄飄的感受",
+
+
+    "entity.cookieorange_res.orange_wind_charge_stray_sniper": "*☁霧霾狙射手☁*",
+    "entity.cookieorange_res.orange_wind_charge_stray_sniper_lore_1": "以極遠的狙擊半徑為傲，§l12秒射擊一次爆炸煙火...\n",
+    "entity.cookieorange_res.orange_wind_charge_stray_sniper_lore_2": "§l被鎖定時腳下會有火花效果§r，雖然不移動但近戰傷害也很高",
+
+
+    "entity.cookieorange_res.orange_wind_charge_wither_skeleton": "*疾風召喚者*",
+    "entity.cookieorange_res.orange_wind_charge_wither_skeleton_lore_1": "移動速度緩慢，不過自身§l攻擊力很高...\n",
+    "entity.cookieorange_res.orange_wind_charge_wither_skeleton_lore_2": "接近時會§l換出兩個不隱定氣流\n",
+    "entity.cookieorange_res.orange_wind_charge_wither_skeleton_lore_3": "不過他的技術不佳，§l召喚的氣流沒有核心",
+
+    "entity.cookieorange_res.orange_wind_charge_elite_wither_skeleton": "***疾風召喚者EX***",
+    "entity.cookieorange_res.orange_wind_charge_elite_wither_skeleton_lore_1": "§l血量大於一般的疾風召喚者\n",
+    "entity.cookieorange_res.orange_wind_charge_elite_wither_skeleton_lore_2": "並且裝備上§l配上了強力的遠程保護§r的手段\n",
+    "entity.cookieorange_res.orange_wind_charge_elite_wither_skeleton_lore_3": "接近時會§l召喚風、寒、暖§r三種不同的氣流",
+
+
+    "entity.cookieorange_res.orange_wind_charge_phantom": "不穩定氣流",
+    "entity.cookieorange_res.orange_wind_charge_silverfish": "不穩定氣流",
+    "entity.cookieorange_res.orange_wind_charge_phantom_lore_1": "§l接近玩家時會產生風爆§r，並掉下核心...\n",      
+    "entity.cookieorange_res.orange_wind_charge_phantom_lore_2": "核心的攻擊有些許的擊退能力，一段時間後消失，同時產生風爆\n",        
+    "entity.cookieorange_res.orange_wind_charge_phantom_lore_3": "§l提前將其擊散，核心就不會掉落",
+
+
+    "entity.cookieorange_res.orange_warm_wind_phantom": "溫暖氣流",
+    "entity.cookieorange_res.orange_warm_wind_silverfish": "溫暖氣流",
+    "entity.cookieorange_res.orange_warm_wind_phantom_lore_1": "§l接近玩家時會造成燃燒傷害§r，並掉下核心...\n",   
+    "entity.cookieorange_res.orange_warm_wind_phantom_lore_2": "核心在§l一定時間後會在當前位置產生火焰§r，一段時間後消失\n",   
+    "entity.cookieorange_res.orange_warm_wind_phantom_lore_3": "§l提前將其擊散，核心就不會掉落",
+    
+
+    "entity.cookieorange_res.orange_cold_wind_phantom": "寒凍氣流",
+    "entity.cookieorange_res.orange_cold_wind_silverfish": "寒凍氣流",
+    "entity.cookieorange_res.orange_cold_wind_phantom_lore_1": "§l接近玩家時會造成冰凍傷害，同時獲得緩慢§r，並掉下核心...\n",
+    "entity.cookieorange_res.orange_cold_wind_phantom_lore_2": "在核心附近也會有緩慢效果，一段時間後消失\n",
+    "entity.cookieorange_res.orange_cold_wind_phantom_lore_3": "§l提前將其擊散，核心就不會掉落",
+
+
+
+    "entity.cookieorange_res.orange_wind_charge_creeper": "易變氣旋",
+    "entity.cookieorange_res.orange_wind_charge_creeper_lore_1": "爆炸範圍小，但中心的傷害依然危險...\n",
+    "entity.cookieorange_res.orange_wind_charge_creeper_lore_2": "§l可將玩家水平的吸入中心，越近吸力越強",
+
+    "entity.cookieorange_res.orange_wind_charge_falling_creeper": "寒凍氣旋",
+    "entity.cookieorange_res.orange_wind_charge_creeper_falling_lore_1": "寒凍氣旋爆炸傷害、血量都微乎其微\n",
+    "entity.cookieorange_res.orange_wind_charge_creeper_falling_lore_2": "他只會向下降，§l玩家被吸引的期間無法突刺\n",
+    "entity.cookieorange_res.orange_wind_charge_creeper_falling_lore_3": "靠近時§l獲得緩慢效果與冰凍傷害",
+
+    "entity.cookieorange_res.orange_wind_charge_floating_creeper": "溫暖氣旋",
+    "entity.cookieorange_res.orange_wind_charge_creeper_floating_lore_1": "溫暖氣旋爆炸傷害、血量都微乎其微\n",
+    "entity.cookieorange_res.orange_wind_charge_creeper_floating_lore_2": "他只會向上飄，§l玩家被吸引的期間無法突刺\n",
+    "entity.cookieorange_res.orange_wind_charge_creeper_floating_lore_3":"靠近時會§l受到燃燒傷害",
+
+    "entity.cookieorange_res.orange_wind_charge_husk": "*空城強佔者*",
+    "entity.cookieorange_res.orange_wind_charge_husk_lore_1": "在身旁輔佐者的輔助下無人可敵\n",
+    "entity.cookieorange_res.orange_wind_charge_husk_lore_2": "玩家附近4格內如果有其他怪物，§l自身無敵並且獲得力量I\n",
+    "entity.cookieorange_res.orange_wind_charge_husk_lore_3": "隨時環繞四周是否有同夥...",
+
+
+    "entity.cookieorange_res.orange_wind_charge_elite_zombie": "***蒼天亡靈君主***",
+    "entity.cookieorange_res.orange_wind_charge_elite_zombie_lore_1": "殘留於空城中的空殼\n",
+    "entity.cookieorange_res.orange_wind_charge_elite_zombie_lore_2": "實力遠遠不如城堡浮在空中之前\n",
+    "entity.cookieorange_res.orange_wind_charge_elite_zombie_lore_3": "但是依舊持有為了領土背水一戰的意識\n",
+    "entity.cookieorange_res.orange_wind_charge_elite_zombie_lore_4": "§l10秒一次的下墜攻擊可能將敵人一擊刺穿\n",
+    "entity.cookieorange_res.orange_wind_charge_elite_zombie_lore_5": "§7或許有一天，能夠重拾過往的繁盛榮光...",
+
+
+    "item.cookieorange_res.bury_the_light": "--<<埋葬祈光>>--",
+    "item.cookieorange_res.bury_the_light_lore_1": "＞按下右鍵後進入蓄力，§d5秒後釋放技能",
+    "item.cookieorange_res.bury_the_light_lore_2": "＞§d若5秒內不再拿起§r§9§l埋葬祈光§r，§d蓄力會中斷§r，不過不會進入冷卻",
+    "item.cookieorange_res.bury_the_light_lore_3": "＞約5秒後會§d釋放閃電與風爆§r於範圍內其中兩位敵對生物",
+    "item.cookieorange_res.bury_the_light_lore_4": "＞釋放範圍依序為4-8格>8-12格>12-16格",
+    "item.cookieorange_res.bury_the_light_lore_5": "＞釋放同時§d獲得力量II與抗性II§r，持續6秒，冷卻35秒。",
+    "item.cookieorange_res.bury_the_light_lore_6": "＞§d有粒子在身旁代表技能已經可以使用",
+    "item.cookieorange_res.bury_the_light_lore_7": "只有真正的強者才可以坐在§f§l§o白色王座上§r§e§l§o§nＴＨＥ...拋 瓦 ",
+    "item.cookieorange_res.bury_the_light_cd": "§l--<<埋葬祈光>>--§r冷卻結束!!",
+
+    "item.cookieorange_res.steady_tailsman": "健穩護符",
+    "item.cookieorange_res.steady_tailsman_lore_1": "保持冷靜，不要慌張過度",
+
+
+    "item.cookieorange_res.haverst": "*收成者*",
+    "item.cookieorange_res.haverst_lore_1": "以此擊殺怪物§3有機會獲得食物!!",
+    "item.cookieorange_res.haverst_lore_2": "並且在將§6§l收成者§r用壞後會§3獲得4顆金蘋果",
+    "item.cookieorange_res.haverst_lore_3": "沒有努力就沒有收穫",
+    "item.cookieorange_res.haverst_apple": "希望你不是只是砍樹葉而已:D",
+
+
+    "item.cookieorange_res.sky_protector": "*天空守護體*",
+    "item.cookieorange_res.sky_protector_lore_1": "戴在頭上時，6格內的怪物§d會獲得§7緩速",
+    "item.cookieorange_res.sky_protector_lore_2": "在3-5格內若該怪物是§d夜魅§r則額外受到§7凋零傷害",
+    "item.cookieorange_res.sky_protector_lore_3": "每隔8秒§d召喚尖牙§r在8格內其中兩個怪物上",
+    "item.cookieorange_res.sky_protector_lore_4": "驅散絮亂的干擾，不知不覺煙消雲散",
+
+
+    "item.cookieorange_res.orange_coward_critic": "<<** 懦夫批判者 **>>",
+    "item.cookieorange_res.orange_coward_critic_lore_1": "§r如果掉入虛空，可傳回陸地。",
+    "item.cookieorange_res.orange_coward_critic_lore_2": "但§8§l懦夫批判者§r會§3受到大量損害。",
+    "item.cookieorange_res.orange_coward_critic_lore_3": "如果再次掉落時§8§l懦夫批判者§r未處於耐久度的80%%以上",
+    "item.cookieorange_res.orange_coward_critic_lore_4": "它會立刻毀損。若隊友也穿著則會傳到隊友身邊",
+    "item.cookieorange_res.orange_coward_critic_lore_5": "§3傳回來之後，附近的生物會無法攻擊你8秒",
+    "item.cookieorange_res.orange_coward_critic_lore_6": "§r§8真正的pvp玩家不會只是把別人打入虛空中。",
+
+
+    "item.cookieorange_res.sky_claymore": "<<**藍天切割者**>>",
+    "item.cookieorange_res.sky_claymore_lore_1": "點擊右鍵釋放劍氣，劍氣可§b§l造成5點傷害",
+    "item.cookieorange_res.sky_claymore_lore_2": "劍氣釋放當下§b§l若玩家持續蹲下可進行蓄力§r，蓄力時間3秒",   
+    "item.cookieorange_res.sky_claymore_lore_3": "若蓄力成功，劍氣§d§l造成8點傷害§r並擁有§d§l較大範圍，但距離較短",
+    "item.cookieorange_res.sky_claymore_lore_4": "途中站起來或是切換道具皆視為一般揮砍，§d§l蓄力斬擊可穿透牆壁",
+    "item.cookieorange_res.sky_claymore_lore_5": "一般劍氣冷卻5秒，蓄力斬擊冷卻8秒",
+    "item.cookieorange_res.sky_claymore_lore_6": "",
+    "item.cookieorange_res.sky_claymore_lore_7": "幻想或許某一刻能真的割裂天空...",
+    "item.cookieorange_res.sky_claymore_cd": "§l--<<藍天切割者>>--§r冷卻結束!!",
+
+    
+
+    "item.cookieorange_res.orange_tiny_sky_core": "*天空微型核心*",
+    "item.cookieorange_res.orange_tiny_sky_core_lore_1": "蘊含著些許天空之力",
+    "item.cookieorange_res.orange_tiny_sky_core_lore_2": "但這力量帶來一些不適感",
+    "item.cookieorange_res.orange_tiny_sky_core_lore_3": "體型變小§l同時§n§l體力也大量減少",
+
+
+    
+    "item.cookieorange_res.solid_wind": "固態風",
+
+    "item.cookieorange_res.breeze_rod_lore": "這不應該掉的，你作弊！",
+
+    "item.cookieorange_res.orange_cloud_helmet": "雲海皮帽",
+
+    "item.cookieorange_res.orange_cloud_tunic": "雲海大衣",
+
+    "item.cookieorange_res.orange_cloud_leggings": "雲海長褲",
+
+    "item.cookieorange_res.orange_cloud_boots": "雲海長靴",
+    
+    "item.cookieorange_res.orange_wind_hunter": "獵風弓",
+    "item.cookieorange_res.orange_wind_hunter_lore_1": "擊破強風，消散亂流",
+    
+    "item.cookieorange_res.orange_wind_breaker": "破風者",
+    "item.cookieorange_res.orange_wind_breaker_lore_1": "在強風吹襲之前將其擊散",
+    "item.cookieorange_res.orange_wind_breaker_lore_2": "擁有§l極長的攻擊距離",
+    
+    "item.cookieorange_res.orange_sky_rapier": "制空刺劍",
+    "item.cookieorange_res.orange_sky_rapier_lore_1": "以絕對優勢破風而行",
+    "item.cookieorange_res.orange_sky_rapier_lore_2": "比一般劍§l稍長的攻擊距離",
+
+    "item.cookieorange_res.orange_sky_dasher": "蒼穹衝鋒者",
+    "item.cookieorange_res.orange_sky_dasher_lore_1": "...穿梭於狂風吹襲之間...",
+
+    "item.cookieorange_res.orange_heavy_axe": "重斧",
+    "item.cookieorange_res.orange_heavy_axe_lore_1": "穩固身體後給予強力一擊",
+
+
+
+
+    "item.cookieorange_res.orange_sky_helmet": "藍天布雷帽",
+    "item.cookieorange_res.orange_sky_helmet_lore_1": "對於這個帽子的原主人而言，藍天在畫作中最不可或缺",
+    "item.cookieorange_res.orange_sky_helmet_lore_2": "玩家如果§b§l頭上可以看到天空，獲得力量I",
+
+    "item.cookieorange_res.orange_sky_tunic": "藍天大衣",
+
+    "item.cookieorange_res.orange_sky_leggings": "藍天長褲",
+
+    "item.cookieorange_res.orange_sky_boots": "藍天長靴",
+
+
+    "item.cookieorange_res.orange_purple_cheer_baton": "<<**紫色應援棒**>>",
+    "item.cookieorange_res.orange_purple_cheer_baton_lore_1":"放在§3副手時§r，如果§d§l8格內有其他玩家",
+    "item.cookieorange_res.orange_purple_cheer_baton_lore_2":"其他玩家§d§l每30秒會獲得回復I§r，持續8秒",
+    "item.cookieorange_res.orange_purple_cheer_baton_lore_3":"放在§3主手時§r，如果§d§l8格內有其他玩家",
+    "item.cookieorange_res.orange_purple_cheer_baton_lore_4":"其他玩家會§d§l持續獲得力量I",
+    "item.cookieorange_res.orange_purple_cheer_baton_lore_5":"拿起應援棒時，§38格內只要有其他人擊殺任何敵對生物",
+    "item.cookieorange_res.orange_purple_cheer_baton_lore_6":"§3自己會獲得餅乾§r做獎勵(左右手都拿會有兩個餅乾)",
+    "item.cookieorange_res.orange_purple_cheer_baton_lore_7":"",
+    "item.cookieorange_res.orange_purple_cheer_baton_lore_8":"有股奇異的力量在呼喚者你wah",
+
+    
+    "item.cookieorange_res.panic_button": "*恐慌按鈕*",
+    "item.cookieorange_res.panic_button_lore_1": "使用方式:§e拿在副手並且蹲下",
+    "item.cookieorange_res.panic_button_lore_2": "蹲下1秒鐘後§e若4格內有怪物§r，按下右鍵使用",
+    "item.cookieorange_res.panic_button_lore_3": "§b獲得強力漂浮§r效果1秒同時§b獲得6秒緩降，",
+    "item.cookieorange_res.panic_button_lore_4": "技能冷卻40秒",
+    "item.cookieorange_res.panic_button_lore_5": "",
+    "item.cookieorange_res.panic_button_lore_6": "這次不算，下次一定",
+    "item.cookieorange_res.panic_button_cd": "§l*恐慌按鈕* §r冷卻結束!!*",
+
+
+    "item.cookieorange_res.orange_cyclone_potion": "固態易變氣旋",
+    "item.cookieorange_res.orange_cyclone_potion_lore_1": "會丟出一個易變氣旋，§3吸入玩家以外的東西",
+    "item.cookieorange_res.orange_cyclone_potion_lore_2": "三秒後開始旋轉，十秒後會爆炸",
+    "item.cookieorange_res.orange_cyclone_potion_lore_3": "他很友善，§l§3但你依舊會被炸傷!!",
+
+    "item.cookieorange_res.orange_cloud_potion": "瓶裝軟綿雲朵",
+    "item.cookieorange_res.orange_cloud_potion_lore_1": "會在落地位置§d產生一個軟綿雲朵",
+    "item.cookieorange_res.orange_cloud_potion_lore_2": "會§d彈射玩家以外的東西§r，包含投擲物、生物、掉落物等",
+    "item.cookieorange_res.orange_cloud_potion_lore_3": "軟綿雲朵效果在十秒後消失",
+
+    "book.cookieorange_res.orange_dairy_title": "來自此關場地作者的話: \n",
+    "book.cookieorange_res.orange_dairy_lore_1": "原本盡頭是放酷東西的\n",
+    "book.cookieorange_res.orange_dairy_lore_2": "想想還是算了\n",
+    "book.cookieorange_res.orange_dairy_lore_3": "你要的話可走看看\n",
+    "book.cookieorange_res.orange_dairy_lore_4": "畢竟這裡只是因為我發現\n",
+    "book.cookieorange_res.orange_dairy_lore_5": "燈籠可以放在蠟燭下\n",
+    "book.cookieorange_res.orange_dairy_lore_6": "才做的小樓梯>:)\n",
+
+    "book.cookieorange_res.orange_dairy_lore_7": "你可以放東西在箱子裡\n",
+    "book.cookieorange_res.orange_dairy_lore_8": "如果你想走看看:D\n",
+
+    "book.cookieorange_res.orange_dairy_tree_lore_1": "已經玩了很多CTM大型地圖，",
+    "book.cookieorange_res.orange_dairy_tree_lore_2": "但這是我們第一次做地圖，",
+    "book.cookieorange_res.orange_dairy_tree_lore_3": "明明那麼忙但還是做了，",
+    "book.cookieorange_res.orange_dairy_tree_lore_4": "希望你們會喜歡瞜:D",
+
+    "book.cookieorange_res.orange_dairy_tree_lore_5": "不喜歡也沒差，",
+    "book.cookieorange_res.orange_dairy_tree_lore_6": "材質、資源包只學不到一個月，",
+    "book.cookieorange_res.orange_dairy_tree_lore_7": "阿是能多好???? :P\n",
+    "book.cookieorange_res.orange_dairy_tree_lore_8": "大概從2026/1/3號才開始理解材質、資源包",
+    
+    "book.cookieorange_res.orange_dairy_tree_lore_9": "應該還做得還可以吧?\n畢竟少說我們也是從\nTerra Restore 就開始玩的玩家了;) 祝你們有美好的一天 by cookieorange & myself1",
+
+    "book.cookieorange_res.orange_note_1": "看看這",
+    "book.cookieorange_res.orange_note_2": "美好的景色ㄚ!!!",
+
+    "book.cookieorange_res.orange_arrow_1": "个 下個羊毛",
+    "book.cookieorange_res.orange_arrow_2": "<- 橘色羊毛"
+
+
+}

@@ -1,0 +1,26 @@
+{
+    "model": {
+        "type": "select",
+        "cases": [
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wool_purple:demon_left_hand"
+                },
+                "when": "thirdperson_lefthand"
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wool_purple:demon_right_hand"
+                },
+                "when": "thirdperson_righthand"
+            }
+        ],
+        "fallback": {
+            "type": "model",
+            "model": "wool_purple:nomodel"
+        },
+        "property": "display_context"
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "model": {
+        "type": "minecraft:model",
+        "model": "cookieorange_res:item/bury_the_light"
+    },
+    "overrides": [
+		{
+		"predicate": {
+			"custom_model_data": 1
+		},
+		"model": "item/bury_the_light_ready"
+		},
+		{
+		"predicate": {
+			"custom_model_data": 2
+		},
+		"model": "item/bury_the_light_cooldown"
+		}
+	]
+}

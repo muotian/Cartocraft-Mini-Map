@@ -1,0 +1,81 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "pink:mana_bar/1.png",
+            "ascent": 12,
+            "height": 16,
+            "chars": ["\u1001"]
+        },
+        {
+            "type": "bitmap",
+            "file": "pink:mana_bar/1_1.png",
+            "ascent": 12,
+            "height": 16,
+            "chars": ["\u2001"]
+        },
+                {
+            "type": "bitmap",
+            "file": "pink:mana_bar/1_2.png",
+            "ascent": 12,
+            "height": 16,
+            "chars": ["\u3001"]
+        },
+        {
+            "type": "bitmap",
+            "file": "pink:mana_bar/0.png",
+            "ascent": 12,
+            "height": 16,
+            "chars": ["\u1000"]
+        },
+                {
+            "type": "bitmap",
+            "file": "pink:mana_bar/2.png",
+            "ascent": 12,
+            "height": 16,
+            "chars": ["\u1002"]
+        },
+        
+        {
+            "type": "bitmap",
+            "file": "pink:mana_bar/number.png",
+            "ascent": 7,
+            "height": 7,
+            "chars": ["1234567890:-"]
+        },
+                {
+            "type": "bitmap",
+            "file": "pink:mana_bar/icon1.png",
+            "ascent": 9,
+            "height": 10,
+            "chars": ["\u4000"]
+        },
+        {
+            "type": "bitmap",
+            "file": "pink:mana_bar/icon2.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": ["\u4001"]
+        },
+
+        {
+            "type": "space",
+            "advances": {
+                "\u9902" : -2,
+                "\u9907" : -7,
+                "\u9910" : -10,
+                "\u9004" : 4,
+                "\u9005" : 5,
+                "\u9008" : 8,
+                "\u9009" : 9,
+                "\u9007" : 7,
+                "\u9010" : 10,
+                "\u9940" : -40
+
+
+
+            }
+
+        }
+    ]
+}

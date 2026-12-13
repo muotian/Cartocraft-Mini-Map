@@ -1,0 +1,40 @@
+{
+    "model": {
+        "type": "select",
+        "cases": [
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wool_purple:nomodel"
+                },
+                "when": "firstperson_lefthand"
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wool_purple:nomodel"
+                },
+                "when": "firstperson_righthand"
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wool_purple:nomodel"
+                },
+                "when": "thirdperson_lefthand"
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wool_purple:nomodel"
+                },
+                "when": "thirdperson_righthand"
+            }
+        ],
+        "fallback": {
+            "type": "model",
+            "model": "wool_purple:frozen_effect_model"
+        },
+        "property": "display_context"
+    }
+}

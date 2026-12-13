@@ -1,0 +1,107 @@
+{
+    "death.attack.true_explosion" : "%1$s 被 %2$s 以「爆炎｣ 燃盡",
+    "death.attack.true_explosion.player" : "%1$s 被 %2$s 以「爆炎｣ 燃盡",
+    
+    "red_wool.enchantment.enhance_by_xp" : "歷練",
+    "red_wool.enchantment.explosion_for_reg" : "築城",
+    "red_wool.enchantment.speed" : "加速",
+    "red_wool.enchantment.growth" : "生命上限提升",
+    "red_wool.enchantment.tnt_axe" : "砲火",
+    "red_wool.enchantment.shard_sword" : "支離",
+    "red_wool.enchantment.magic_protection" : "魔法保護",
+    "red_wool.enchantment.multishot" : "散射",
+    "red_wool.enchantment.dealt_true_explosion" : "額外造成爆炎傷害",
+    "red_wool.enchantment.tnt_crossbow" : "tnt 弩箭",
+
+    "red_wool.weapon.passive" : "[ 被動效果 ]",
+    "red_wool.weapon.active" : "[ 主動效果 (右鍵) ]",
+
+    "red_wool.weapon.xp_axe" : "歷練之斧",
+    "red_wool.weapon.xp_axe.lore1" : "本武器的攻擊力會隨著使用者的經驗等級改變",
+    "red_wool.weapon.xp_axe.lore2" : "等級越高，攻擊力越高",
+    
+    "red_wool.weapon.tnt_axe" : "砲火之斧",
+    "red_wool.weapon.tnt_axe.lore1" : "攻擊時，消耗 1 個火藥，召喚一個 TNT",
+    "red_wool.weapon.tnt_axe.lore2" : "TNT 會在 2 秒後爆炸",
+    "red_wool.weapon.tnt_axe.lore3" : "對周圍 7 格的所有敵人造成 24 點「爆炎」傷害",
+    
+    "red_wool.weapon.crossbow" : "砲火之弩",
+    "red_wool.weapon.crossbow.lore1" : "發射箭矢時，消耗 2 個火藥，發射一個 TNT",
+    "red_wool.weapon.crossbow.lore2" : "命中目標或兩秒後爆炸",
+    "red_wool.weapon.crossbow.lore3" : "對周圍 7 格的所有敵人造成 24 點「爆炎」傷害",
+    
+    "red_wool.weapon.shard_sword" : "支離劍",
+    "red_wool.weapon.shard_sword.lore1" : "消耗一個火藥，對自己和周圍 12 格內所有敵人造成 20 點「爆炎」傷害",
+    "red_wool.weapon.shard_sword.lore2" : "並且接下來 3 次的普通攻擊強化",
+    "red_wool.weapon.shard_sword.lore3" : "額外對目標造成 20 點的「爆炎」傷害",
+    
+    "red_wool.armor.new_year_cloth" : "劉德華新衣",
+    "red_wool.armor.new_year_cloth.lore1" : "當受到或造成「爆炎」屬性傷害時，獲得 12 點護盾",
+    "red_wool.armor.new_year_cloth.lore2" : "冷卻 15 秒",
+
+    "red_wool.armor.new_year_hat" : "財神暖帽",
+    "red_wool.armor.new_year_hat.lore1" : "擊殺任意敵人後",
+    "red_wool.armor.new_year_hat.lore2" : "獲得 1 個火藥",
+
+    "red_wool.armor.new_year_leg" : "怕你冷秋褲",
+    "red_wool.armor.new_year_leg.lore1" : "蹲下的時候對範圍 5 格以內的所有敵人",
+    "red_wool.armor.new_year_leg.lore2" : "造成 5 點「爆炎」傷害",
+    "red_wool.armor.new_year_leg.lore3" : "冷卻 1 秒",
+
+    "red_wool.armor.new_year_feet" : "給我擦皮鞋",
+    "red_wool.armor.new_year_feet.lore1" : "一次同時攻擊 3 個以上附近的敵人時",
+    "red_wool.armor.new_year_feet.lore2" : "獲得力量 IV 10 秒",
+
+    "red_wool.item.totem_of_peace" : "平安符",
+    "red_wool.item.totem_of_peace.lore1" : "具有不死圖騰效果",
+    "red_wool.item.totem_of_peace.lore2" : "放在非慣用手並消耗時 :",
+    "red_wool.item.totem_of_peace.lore3" : "消耗 16 個火藥使這個物品不被消耗",
+    
+    "red_wool.item.spawner_breaker" : "生怪磚剋星",
+    "red_wool.item.spawner_breaker.lore1" : "破壞生怪磚時，同時破壞 5×5×5 範圍內的生怪磚",
+    "red_wool.item.spawner_breaker.lore2" : "並對附近 5 格的敵人造成 24 點爆炎傷害",
+    
+    "red_wool.item.potion": "吸收藥水",
+
+    "red_wool.wolf.name" : "砲火之狼",
+    "red_wool.wolf.lore.1" : "人類 !",
+    "red_wool.wolf.lore.2" : "我將隨你一起作戰 !",
+    "red_wool.wolf.lore.3" : "我會將受到的傷害的 40%% 以「爆炎」傷害反擊給周圍的所有敵人",
+    "red_wool.wolf.lore.4" : "而且我有幾乎無限的血量，所以盡情的鞭笞我吧 ❤",
+
+    "red_wool.food.cod" : "年年有魚",
+    "red_wool.food.apple" : "蘋蘋安安",
+
+    "red_wool.sign.1" : "⬅ 洞穴",
+    "red_wool.sign.2" : "山頂 ⮕",
+
+    "red_wool.boss" : "原來是傳說中的年獸",
+    "red_wool.boss.lore.1" : "受到傷害倍率 : ",
+    "red_wool.boss.creeper" : "「家庭用豪華版超大量煙火」即將爆炸 !",
+    "red_wool.boss.pet.creeper" : "「家庭用豪華版超大量煙火」",
+
+    "red_wool.villager.1" : "年鎮村長",
+    "red_wool.villager.2" : "請支援收銀",
+    "red_wool.villager.3" : "換了新手機，那舊的手機呢 ?",
+
+    "red_wool.story.1" : "歡迎來到年鎮 !",
+    "red_wool.story.2" : "你是來拿取羊毛的嗎 ?",
+    "red_wool.story.3" : "那請通過年鎮的試煉吧 !",
+    "red_wool.story.4" : "等等走到前方有兩個岔路",
+    "red_wool.story.5" : "先從左邊走，你會走到一個山洞，裡面有喚醒年獸的道具",
+    "red_wool.story.6" : "之後再從右邊去往山頂，把年獸擊敗，羊毛就歸你了 !",
+    "red_wool.story.7" : "祝你好運 !",
+    "red_wool.boss.init" : "有什麼東西出現在山頂上了",
+    "red_wool.kill_boss" : "紅色羊毛箱子已開啟 !",
+
+    "red_wool.zombie" : "已經忘記稱謂的某位親戚",
+    "red_wool.skeleton" : "被紅包燃燒錢包的打工人",
+    "red_wool.slime" : "堵塞的車潮",
+    "red_wool.endermite" : "大掃除意外發現的蟑螂",
+    "red_wool.creeper" : "鄰居家放的爆竹",
+    "red_wool.evoker" : "要求你加班的老闆",
+
+    "red_wool.true_explosion.explain" : "【爆炎】傷害\n在這個區域的武器和怪物均造成【爆炎】傷害\n1.【爆炎】傷害視為爆炸傷害\n2.【爆炎】傷害無視無敵偵",
+
+    "fish_island.rod.description.divider" : "^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$"
+}

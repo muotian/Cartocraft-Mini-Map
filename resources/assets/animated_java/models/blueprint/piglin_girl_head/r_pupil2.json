@@ -1,0 +1,48 @@
+{
+	"textures": {
+		"0": "animated_java:blueprint/piglin_girl_head/texture",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [4.89113, 3.82, 12.12775],
+			"to": [5.67487, 4.865, 12.12775],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [3.84613, 8, 7.94775]
+			},
+			"faces": {
+				"north": {
+					"uv": [9.25, 3.5, 9.5, 3.75],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [0, 0, 0, 0.25],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [9.75, 2.75, 10, 3],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [0, 0, 0, 0.25],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [0.25, 0, 0, 0],
+					"texture": "#0"
+				},
+				"down": {
+					"uv": [0.25, 0, 0, 0],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}

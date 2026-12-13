@@ -1,0 +1,48 @@
+{
+	"textures": {
+		"3": "animated_java:blueprint/piglin_girl/test_stick_cancel",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [8, 7.6, -2.4],
+			"to": [8.8, 8.4, 21.6],
+			"rotation": {
+				"angle": 10,
+				"axis": "x",
+				"origin": [8.4, 8, 9.6]
+			},
+			"faces": {
+				"north": {
+					"uv": [1, 1, 1.5, 1.5],
+					"texture": "#3"
+				},
+				"east": {
+					"uv": [0, 0, 15, 0.5],
+					"texture": "#3"
+				},
+				"south": {
+					"uv": [1, 1.5, 1.5, 2],
+					"texture": "#3"
+				},
+				"west": {
+					"uv": [0, 0.5, 15, 1],
+					"texture": "#3"
+				},
+				"up": {
+					"uv": [0.5, 16, 0, 1],
+					"texture": "#3"
+				},
+				"down": {
+					"uv": [1, 1, 0.5, 16],
+					"texture": "#3"
+				}
+			}
+		}
+	]
+}

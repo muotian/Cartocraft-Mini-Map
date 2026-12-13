@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "wool_purple:item/aspectslayer_longsword_texture"
+  }
+}

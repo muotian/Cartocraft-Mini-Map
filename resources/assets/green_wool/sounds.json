@@ -1,0 +1,67 @@
+{
+ "pipe": {
+  "subtitle":"PIPE",
+  "sounds": [
+   {
+    "name": "green_wool:pipe",
+    "stream": true,
+    "pitch":1.0
+   }
+  ]
+ }
+ ,
+ 
+ "shoot": {
+  "subtitle":"boltgun shoot",
+  "sounds": [
+   {
+    "name": "green_wool:boltgun/shoot",
+    "stream": true,
+    "pitch":1.0
+   }
+  ]
+ },
+ "reload": {
+  "subtitle":"boltgun reload",
+  "sounds": [
+   {
+    "name": "green_wool:boltgun/reload",
+    "stream": true,
+    "pitch":1.0
+   }
+  ]
+ }
+ ,
+ "shoot2": {
+  "subtitle":"shoot",
+  "sounds": [
+   {
+    "name": "green_wool:shoot2",
+    "stream": true,
+    "pitch":1.0
+   }
+  ]
+ }
+ ,
+ "handgun": {
+  "subtitle":"Handgun",
+  "sounds": [
+   {
+    "name": "green_wool:handgun",
+    "stream": true,
+    "pitch":1.0
+   }
+  ]
+ }
+ ,
+ "chain_sword": {
+  "subtitle":"ChainSword",
+  "sounds": [
+   {
+    "name": "green_wool:chain_sword",
+    "stream": true,
+    "pitch":1.0
+   }
+  ]
+ }
+}

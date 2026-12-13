@@ -1,0 +1,48 @@
+{
+	"textures": {
+		"0": "animated_java:blueprint/gray_coffin/gray_coffin",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [-4, 8, 3.63636],
+			"to": [20, 9.09091, 12.36364],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [8, 8.54545, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [0, 6.375, 5.5, 6.625],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [2.125, 6.75, 4.125, 7],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [5.625, 6.625, 11.125, 6.875],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [0, 6.75, 2, 7],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [0, 4.25, 5.5, 6.25],
+					"texture": "#0"
+				},
+				"down": {
+					"uv": [0, 0, 5.5, 2],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}

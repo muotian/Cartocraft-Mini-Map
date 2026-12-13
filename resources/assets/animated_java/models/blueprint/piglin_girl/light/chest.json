@@ -1,0 +1,6 @@
+{
+	"parent": "animated_java:blueprint/piglin_girl/chest",
+	"textures": {
+		"1": "animated_java:blueprint/piglin_girl/armor_2"
+	}
+}

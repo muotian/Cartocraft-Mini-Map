@@ -1,0 +1,107 @@
+{
+  "death.attack.true_explosion" : "%1$sは%2$sの「爆炎」に焼き尽くされた",
+  "death.attack.true_explosion.player" : "%1$sは%2$sの「爆炎」に焼き尽くされた",
+
+  "red_wool.enchantment.enhance_by_xp" : "歴戦",
+  "red_wool.enchantment.explosion_for_reg" : "築城",
+  "red_wool.enchantment.speed" : "加速",
+  "red_wool.enchantment.growth" : "最大体力上昇",
+  "red_wool.enchantment.tnt_axe" : "砲火",
+  "red_wool.enchantment.shard_sword" : "粉砕",
+  "red_wool.enchantment.magic_protection" : "魔法防御",
+  "red_wool.enchantment.multishot" : "拡散",
+  "red_wool.enchantment.dealt_true_explosion" : "「爆炎」ダメージを追加付与",
+  "red_wool.enchantment.tnt_crossbow" : "TNT矢",
+
+  "red_wool.weapon.passive" : "[ パッシブ効果 ]",
+  "red_wool.weapon.active" : "[ アクティブ効果（右クリック）]",
+
+  "red_wool.weapon.xp_axe" : "歴戦の斧",
+  "red_wool.weapon.xp_axe.lore1" : "この武器の攻撃力は使用者の経験値レベルによって変化する",
+  "red_wool.weapon.xp_axe.lore2" : "レベルが高いほど攻撃力も上昇する",
+
+  "red_wool.weapon.tnt_axe" : "砲火の斧",
+  "red_wool.weapon.tnt_axe.lore1" : "攻撃時、火薬を1個消費してTNTを召喚する",
+  "red_wool.weapon.tnt_axe.lore2" : "TNTは2秒後に爆発する",
+  "red_wool.weapon.tnt_axe.lore3" : "周囲7マス以内の敵全員に「爆炎」ダメージ24を与える",
+
+  "red_wool.weapon.crossbow" : "砲火の弩",
+  "red_wool.weapon.crossbow.lore1" : "矢を発射する際、火薬を2個消費してTNTを発射する",
+  "red_wool.weapon.crossbow.lore2" : "命中するか2秒経過すると爆発する",
+  "red_wool.weapon.crossbow.lore3" : "周囲7マス以内の敵全員に「爆炎」ダメージ24を与える",
+
+  "red_wool.weapon.shard_sword" : "粉砕の剣",
+  "red_wool.weapon.shard_sword.lore1" : "火薬を1個消費し、自分と周囲12マス以内の敵全員に「爆炎」ダメージ20を与える",
+  "red_wool.weapon.shard_sword.lore2" : "さらに次の通常攻撃3回が強化される",
+  "red_wool.weapon.shard_sword.lore3" : "対象に「爆炎」ダメージ20を追加で与える",
+
+  "red_wool.armor.new_year_cloth" : "アンディ・ラウの新年服",
+  "red_wool.armor.new_year_cloth.lore1" : "「爆炎」属性のダメージを受ける、または与えたときにシールドを12獲得する",
+  "red_wool.armor.new_year_cloth.lore2" : "クールダウン15秒",
+
+  "red_wool.armor.new_year_hat" : "財神の防寒帽",
+  "red_wool.armor.new_year_hat.lore1" : "敵を1体倒すと",
+  "red_wool.armor.new_year_hat.lore2" : "火薬を1個獲得する",
+
+  "red_wool.armor.new_year_leg" : "風邪ひかないでズボン",
+  "red_wool.armor.new_year_leg.lore1" : "しゃがんでいるとき、周囲5マス以内の敵全員に",
+  "red_wool.armor.new_year_leg.lore2" : "「爆炎」ダメージ5を与える",
+  "red_wool.armor.new_year_leg.lore3" : "クールダウン1秒",
+
+  "red_wool.armor.new_year_feet" : "オレの革靴を磨け",
+  "red_wool.armor.new_year_feet.lore1" : "近くの敵3体以上に同時に攻撃したとき",
+  "red_wool.armor.new_year_feet.lore2" : "攻撃力上昇IVを10秒間獲得する",
+
+  "red_wool.item.totem_of_peace" : "平安のお守り",
+  "red_wool.item.totem_of_peace.lore1" : "不死のトーテムの効果を持つ",
+  "red_wool.item.totem_of_peace.lore2" : "オフハンドに装備し消費されたとき :",
+  "red_wool.item.totem_of_peace.lore3" : "火薬を16個消費することでこのアイテムの消費を防ぐ",
+
+  "red_wool.item.spawner_breaker" : "スポナーキラー",
+  "red_wool.item.spawner_breaker.lore1" : "スポナーを破壊すると、5×5×5範囲内のスポナーも同時に破壊する",
+  "red_wool.item.spawner_breaker.lore2" : "さらに周囲5マス以内の敵に「爆炎」ダメージ24を与える",
+
+  "red_wool.item.potion": "衝撃吸収のポーション",
+
+  "red_wool.wolf.name" : "砲火の狼",
+  "red_wool.wolf.lore.1" : "人間よ！",
+  "red_wool.wolf.lore.2" : "俺はお前と共に戦う！",
+  "red_wool.wolf.lore.3" : "受けたダメージの40%%を「爆炎」ダメージとして周囲の敵全員に反撃する",
+  "red_wool.wolf.lore.4" : "しかも俺はほぼ無限の体力を持っている、だから遠慮なく打ちのめしてくれ ❤",
+
+  "red_wool.food.cod" : "年越しの魚",
+  "red_wool.food.apple" : "平安りんご",
+
+  "red_wool.sign.1" : "⬅ 洞窟",
+  "red_wool.sign.2" : "山頂 ⮕",
+
+  "red_wool.boss" : "これが伝説の年獣だったのか",
+  "red_wool.boss.lore.1" : "被ダメージ倍率 : ",
+  "red_wool.boss.creeper" : "「家庭用豪華版・超大量花火」がまもなく爆発する！",
+  "red_wool.boss.pet.creeper" : "「家庭用豪華版・超大量花火」",
+
+  "red_wool.villager.1" : "年鎮の村長",
+  "red_wool.villager.2" : "レジ応援お願いします",
+  "red_wool.villager.3" : "新しいスマホに変えたけど、古いのはどうしよう ?",
+
+  "red_wool.story.1" : "年鎮へようこそ！",
+  "red_wool.story.2" : "羊毛を取りに来たのか？",
+  "red_wool.story.3" : "それなら年鎮の試練を突破してくれ！",
+  "red_wool.story.4" : "この先に進むと二股の分かれ道がある",
+  "red_wool.story.5" : "まず左へ進むと洞窟に着く、そこに年獣を目覚めさせる道具がある",
+  "red_wool.story.6" : "その後は右から山頂を目指し、年獣を倒せば羊毛は手に入る！",
+  "red_wool.story.7" : "健闘を祈る！",
+  "red_wool.boss.init" : "山頂に何かが現れた",
+  "red_wool.kill_boss" : "赤色の羊毛チェストが開放された！",
+
+  "red_wool.zombie" : "呼び方を忘れてしまった親戚の誰か",
+  "red_wool.skeleton" : "お年玉で財布が燃え尽きたサラリーマン",
+  "red_wool.slime" : "渋滞する車の波",
+  "red_wool.endermite" : "大掃除中に見つけたゴキブリ",
+  "red_wool.creeper" : "隣の家が鳴らした爆竹",
+  "red_wool.evoker" : "残業を命じる上司",
+
+  "red_wool.true_explosion.explain" : "【爆炎】ダメージ\nこのエリア内の武器とモンスターは全て【爆炎】ダメージを与える\n1.【爆炎】ダメージは爆発ダメージとして扱われる\n2.【爆炎】ダメージは無敵時間を無視する",
+
+  "fish_island.rod.description.divider" : "^(.-.-.-.-.-.-.-.-.-.-.-.-.-.-.u.u.)$"
+}

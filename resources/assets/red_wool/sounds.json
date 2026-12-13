@@ -1,0 +1,10 @@
+{	
+	"boss": {
+		"sounds": [
+			{
+				"name": "red_wool:boss",
+				"stream": true
+			}
+		]
+	}
+}

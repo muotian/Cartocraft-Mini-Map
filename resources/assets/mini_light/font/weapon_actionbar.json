@@ -1,0 +1,87 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "mini_light:actionbar/lantern.png",
+            "ascent": 3, "height": 27,
+            "chars": ["0"]
+        },
+        {
+            "type": "bitmap",
+            "file": "mini_light:actionbar/lantern_lit.png",
+            "ascent": 3, "height": 27,
+            "chars": ["1"]
+        },
+        {
+            "type": "bitmap",
+            "file": "mini_light:actionbar/golden_lantern.png",
+            "ascent": 3, "height": 27,
+            "chars": ["2"]
+        },
+        {
+            "type": "bitmap",
+            "file": "mini_light:actionbar/golden_lantern_lit.png",
+            "ascent": 3, "height": 27,
+            "chars": ["3"]
+        },
+        {
+            "type": "bitmap",
+            "file": "mini_light:actionbar/candle.png",
+            "ascent": 3, "height": 27,
+            "chars": ["4"]
+        },
+        {
+            "type": "bitmap",
+            "file": "mini_light:actionbar/candle_lit.png",
+            "ascent": 3, "height": 27,
+            "chars": ["5"]
+        },
+        {
+            "type": "bitmap",
+            "file": "mini_light:actionbar/candle_big_lit.png",
+            "ascent": 3, "height": 27,
+            "chars": ["6"]
+        },
+        {
+            "type": "bitmap",
+            "file": "mini_light:actionbar/candlestick.png",
+            "ascent": 3, "height": 27,
+            "chars": ["7"]
+        },
+        {
+            "type": "bitmap",
+            "file": "mini_light:actionbar/candlestick_lit.png",
+            "ascent": 3, "height": 27,
+            "chars": ["8"]
+        },
+        {
+            "type": "bitmap",
+            "file": "mini_light:actionbar/candlestick_big_lit.png",
+            "ascent": 3, "height": 27,
+            "chars": ["9"]
+        },
+        {
+            "type": "space",
+            "advances": {
+                "a": -1,
+                "b": -10,
+                "W":52,
+                "X":-52,
+                "Y":72,
+                "Z":-72,
+                "C":62,
+                "D":-62,
+                "J":-37,
+                "k":18,
+                "K":-18,
+                "m":-15,
+                "N":-45,
+                "n":45,
+                "E":37,
+                "e":-37,
+                "f":-54
+
+            }
+        }
+    ]
+}           

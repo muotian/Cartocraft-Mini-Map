@@ -1,0 +1,49 @@
+{
+    "weapon.green_wool.pipe": "PIPE",
+
+    "entity.green_wool.security":"Security",
+
+    "item.green_wool.security_head":"§cSecurity Skull",
+    "item.green_wool.security_head1":"§7Right-click to fire §4laser.",
+    "item.green_wool.security_head2":"§8It seems someone has lost their head.",
+
+    "weapon.green_wool.boltgun":"§4Boltgun",
+    "weapon.green_wool.boltgun1":"§7Right-click to shoot.",
+    "weapon.green_wool.boltgun2":"§7Right-click with offhand to reload §8(Hold ammo in main hand).",
+    "weapon.green_wool.boltgun3":"§8A poor-quality counterfeit, heavily nerfed so that humans can handle it",
+    "weapon.green_wool.boltgun4":"§6§lFor the Emperor!",
+    "weapon.green_wool.boltgun_bullet":"§6Standard Bolts",
+    "weapon.green_wool.boltgun_bullet1":"§8.75 Caliber Bolt Shells",
+
+    "weapon.green_wool.steam_sword":"§6Steam Sword",
+    "weapon.green_wool.steam_sword1":"§7",
+    "weapon.green_wool.steam_sword2":"§8Utilize steam to heat the blade, increasing its lethality.",
+
+    "entity.green_wool.steam_robot":"Steam Robot",
+
+    "weapon.green_wool.steam_robot_hand":"§6Steam Cannon",
+    "weapon.green_wool.steam_robot_hand1":"§7Right-click to use.",
+    "weapon.green_wool.steam_robot_hand2":"§7Emits steam to burn enemies.",
+
+    "entity.green_wool.leather":"Leather",
+    "entity.green_wool.string":"String",
+    "item.green_wool.string":"Suspicious String",
+    "item.green_wool.leather":"Suspicious Leather",
+
+    "item.green_wool.helmet_upgrade":"Power Helmet",
+    "item.green_wool.helmet_upgrade1":"§7Mortal version",
+    
+    "weapon.green_wool.spanner":"§d§lSpanner",
+    "weapon.green_wool.spanner1":"§fRight-click to dismantle the disabled machine.",
+    "weapon.green_wool.spanner2":"§fRight-click the material on the Smithing Table to craft",
+    "weapon.green_wool.spanner3":"§8(Please provide the exact amount of materials)",
+
+    "item.green_wool.formula":"worn paper",
+    "item.green_wool.formula1":"§fCopper*3,Components*1,Steam Cannon*1",
+    "item.green_wool.formula2":"§fIron*6,Components*1",
+    "item.green_wool.formula3":"§fComponents*3,Iron*3",
+    "item.green_wool.formula4":"§fCopper*2",
+    "item.green_wool.material":"§8material",
+    "item.green_wool.paper":"§fDismantling the upper and lower torso yields different materials.",
+    "item.green_wool.key":"Suspicious Disc"
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "mini_light:item/weapons/candlestick",
+    "textures": {
+      "0": "mini_light:item/weapons/candlestick"
+    }
+}

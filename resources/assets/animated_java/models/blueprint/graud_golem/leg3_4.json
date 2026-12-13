@@ -1,0 +1,50 @@
+{
+	"textures": {
+		"1": "animated_java:blueprint/graud_golem/normal",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [4, 4, 6],
+			"to": [12, 12, 9],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [8, 8, 19]
+			},
+			"faces": {
+				"north": {
+					"uv": [2, 6.25, 3, 7.25],
+					"texture": "#1"
+				},
+				"east": {
+					"uv": [6.25, 11.5, 6.625, 12.5],
+					"texture": "#1"
+				},
+				"south": {
+					"uv": [6.25, 1, 7.25, 2],
+					"texture": "#1"
+				},
+				"west": {
+					"uv": [6.625, 11.5, 7, 12.5],
+					"texture": "#1"
+				},
+				"up": {
+					"uv": [11.875, 7.625, 11.5, 6.625],
+					"rotation": 90,
+					"texture": "#1"
+				},
+				"down": {
+					"uv": [3.375, 11.625, 3, 12.625],
+					"rotation": 270,
+					"texture": "#1"
+				}
+			}
+		}
+	]
+}

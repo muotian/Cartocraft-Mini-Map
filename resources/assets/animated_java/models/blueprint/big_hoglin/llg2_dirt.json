@@ -1,0 +1,48 @@
+{
+	"textures": {
+		"24": "animated_java:blueprint/big_hoglin/clear",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [1.9, -8.85, 8.4],
+			"to": [14.1, 10.85, 23.6],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [8, -0.5, 17.5]
+			},
+			"faces": {
+				"north": {
+					"uv": [2.25, 11.5, 3.25, 13.125],
+					"texture": "#24"
+				},
+				"east": {
+					"uv": [4.375, 9.875, 5.625, 11.5],
+					"texture": "#24"
+				},
+				"south": {
+					"uv": [3.25, 11.5, 4.25, 13.125],
+					"texture": "#24"
+				},
+				"west": {
+					"uv": [0, 10.125, 1.25, 11.75],
+					"texture": "#24"
+				},
+				"up": {
+					"uv": [13.875, 1.25, 12.875, 0],
+					"texture": "#24"
+				},
+				"down": {
+					"uv": [5.25, 12.875, 4.25, 14.125],
+					"texture": "#24"
+				}
+			}
+		}
+	]
+}

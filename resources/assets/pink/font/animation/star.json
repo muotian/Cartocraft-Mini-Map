@@ -1,0 +1,46 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "pink:item/skill_particle/6.png",
+            "ascent": 40,
+            "height": 80,
+            "chars": ["\u9000"]
+        },
+        {
+            "type": "bitmap",
+            "file": "pink:item/skill_particle/star3/4.png",
+            "ascent": 256,
+            "height": 512,
+            "chars": ["\u9001\u9002\u9003\u9004"]
+        },
+                {
+            "type": "bitmap",
+            "file": "pink:item/skill_particle/star3/5.png",
+            "ascent": 32,
+            "height": 64,
+            "chars": ["\u9005"]
+        },
+                {
+            "type": "bitmap",
+            "file": "pink:item/skill_particle/star3/7.png",
+            "ascent": 64,
+            "height": 128,
+            "chars": ["\u8001\u8002\u8003\u8004\u8005"]
+        },
+        {
+            "type": "bitmap",
+            "file": "pink:item/skill_particle/star1/1.png",
+            "ascent": 32,
+            "height": 64,
+            "chars": ["\u1001\u1002\u1003\u1004\u1005"]
+        },
+                {
+            "type": "bitmap",
+            "file": "pink:item/skill_particle/star3/12.png",
+            "ascent": 64,
+            "height": 128,
+            "chars": ["\u2001\u2002\u2003\u2004\u2005\u2006"]
+        }
+    ]
+}

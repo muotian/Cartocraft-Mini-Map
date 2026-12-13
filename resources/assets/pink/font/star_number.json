@@ -1,0 +1,11 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "pink:star_number/0.png",
+            "ascent": 14,
+            "height": 14,
+            "chars": ["1234567890"]
+        }
+    ]
+}

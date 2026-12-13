@@ -1,0 +1,42 @@
+{
+    "custom.fire_and_thunder": {
+    "sounds": [
+      "brown_wool:custom/fire_and_thunder"
+    ]
+  },    
+    "custom.alex_productions_elite": {
+    "sounds": [
+      "brown_wool:custom/alex_productions_elite"
+    ]
+  },    
+    "custom.jingle_punks_cataclysmic_molten_core": {
+    "sounds": [
+      "brown_wool:custom/jingle_punks_cataclysmic_molten_core"
+    ]
+  },    
+    "custom.kaiji_dance_with_the_devil": {
+    "sounds": [
+      "brown_wool:custom/kaiji_dance_with_the_devil"
+    ]
+  },    
+    "custom.keys_of_moon_thunder_unison": {
+    "sounds": [
+      "brown_wool:custom/keys_of_moon_thunder_unison"
+    ]
+  },    
+    "custom.makai_symphony_dragon_castle": {
+    "sounds": [
+      "brown_wool:custom/makai_symphony_dragon_castle"
+    ]
+  },    
+    "custom.makai_symphony_endless_storm": {
+    "sounds": [
+      "brown_wool:custom/makai_symphony_endless_storm"
+    ]
+  },    
+    "custom.miguel_johnson_good_day_to_die": {
+    "sounds": [
+      "brown_wool:custom/miguel_johnson_good_day_to_die"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+    "layers": {
+        "humanoid": [
+            {
+                "texture": "wool_purple:golem"
+            }
+        ],
+        "humanoid_leggings": [
+            {
+                "texture": "wool_purple:golem_leggings"
+            }
+        ]
+    }
+}
