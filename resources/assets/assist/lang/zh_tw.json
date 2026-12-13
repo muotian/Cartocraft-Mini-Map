@@ -50,6 +50,8 @@
   "assist.text.info.desc_format": "\n[關卡說明]\n\n%s",
   "assist.text.info.note_format": "\n[作者的話]\n\n%s",
 
+  "assist.text.gateway.shift_notice": "按住%s並互動以選擇目的地。",
+  
   "assist.text.monument": "紀念碑",
   "assist.text.area_1": "第1區",
   "assist.text.area_white": "白區 & 紀念碑",

@@ -50,6 +50,8 @@
   "assist.text.info.desc_format": "\n[Descriptions]\n\n%s",
   "assist.text.info.note_format": "\n[Author's Note]\n\n%s",
 
+  "assist.text.gateway.shift_notice": "Interact while pressing %s to choose destination.",
+
   "assist.text.monument": "Monument",
   "assist.text.area_1": "Area 1",
   "assist.text.area_white": "Area White & Monument",
