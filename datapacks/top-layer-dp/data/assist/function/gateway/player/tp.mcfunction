@@ -17,6 +17,6 @@ function assist:gateway/player/tp.marco with storage assist:gateway args
 execute at @s run particle minecraft:portal ~ ~1 ~ 0 0 0 1 50
 execute at @s run playsound minecraft:entity.player.teleport player @a ~ ~ ~ 1 1
 execute at @s if function assist:gateway/player/dest_check run scoreboard players reset @s assist.gateway.dest_id
-scoreboard players reset @s assist.gateway.id
+execute unless score @s assist.gateway.dest_id matches 0.. run scoreboard players reset @s assist.gateway.id
 
 execute as @s[scores={assist.gateway.dest_id=0..}] run schedule function assist:gateway/dest_check 1t
