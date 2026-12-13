@@ -1,7 +1,0 @@
-{
-	"parent": "animated_java:blueprint/big_hoglin/l_arm2",
-	"textures": {
-		"0": "animated_java:blueprint/big_hoglin/hoglin_2_hurt_15_",
-		"1": "animated_java:blueprint/big_hoglin/tail_hurt"
-	}
-}

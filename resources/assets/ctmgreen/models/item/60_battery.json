@@ -1,6 +1,0 @@
-{
-    "parent": "item/handheld",
-    "textures": {
-        "layer0": "ctmgreen:item/60_battery"
-    }
-}

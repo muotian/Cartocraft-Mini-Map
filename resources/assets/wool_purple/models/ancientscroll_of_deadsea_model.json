@@ -1,6 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "wool_purple:item/ancientscroll_of_deadsea_texture"
-  }
-}

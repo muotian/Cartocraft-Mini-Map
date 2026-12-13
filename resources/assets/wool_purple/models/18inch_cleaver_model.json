@@ -1,6 +1,0 @@
-{
-  "parent": "item/handheld",
-  "textures": {
-    "layer0": "wool_purple:item/18inch_cleaver_texture"
-  }
-}

@@ -1,6 +1,0 @@
-{
-	"parent": "animated_java:blueprint/graud_golem/leg4_1",
-	"textures": {
-		"1": "animated_java:blueprint/graud_golem/mage_damage_hurt"
-	}
-}

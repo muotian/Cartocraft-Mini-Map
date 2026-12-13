@@ -1,6 +1,0 @@
-{
-	"parent": "animated_java:blueprint/archdemon/left_hand",
-	"textures": {
-		"0": "animated_java:blueprint/archdemon/archdemon_texture_red"
-	}
-}

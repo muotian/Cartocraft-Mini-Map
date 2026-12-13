@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "light_green:item/black_stone/set/hoe"
-  }
-}

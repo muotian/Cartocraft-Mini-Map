@@ -1,6 +1,0 @@
-{
-	"parent": "animated_java:blueprint/graud_golem/leg3_3",
-	"textures": {
-		"1": "animated_java:blueprint/graud_golem/broken"
-	}
-}

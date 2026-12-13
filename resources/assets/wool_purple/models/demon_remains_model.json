@@ -1,6 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "wool_purple:item/demon_remains_texture"
-  }
-}

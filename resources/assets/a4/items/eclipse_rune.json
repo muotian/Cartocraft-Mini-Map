@@ -1,1 +1,0 @@
-{"model":{"type":"select","property":"display_context","cases":[{"when":["firstperson_lefthand","firstperson_righthand"],"model":{"type":"condition","property":"selected","on_true":{"type":"model","model":"item/flow_armor_trim_smithing_template"},"on_false":{"type":"empty"}}}],"fallback":{"type":"model","model":"item/flow_armor_trim_smithing_template"}}}

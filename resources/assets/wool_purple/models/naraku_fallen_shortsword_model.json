@@ -1,6 +1,0 @@
-{
-  "parent": "item/handheld",
-  "textures": {
-    "layer0": "wool_purple:item/naraku_fallen_shortsword_texture"
-  }
-}

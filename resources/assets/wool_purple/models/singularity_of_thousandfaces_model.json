@@ -1,6 +1,0 @@
-{
-  "parent": "item/handheld",
-  "textures": {
-    "layer0": "wool_purple:item/singularity_of_thousandfaces_texture"
-  }
-}

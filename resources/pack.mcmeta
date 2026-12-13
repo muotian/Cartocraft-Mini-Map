@@ -1,8 +1,0 @@
-{
-	"pack": {
-		"pack_format": 75,
-		"min_format": [75,0],
-		"max_format": [75,0],
-		"description": {"translate":"assist.text.resource_pack_desc","fallback": "Cartocraft Mini Resources"}
-	}
-}

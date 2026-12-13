@@ -1,1 +1,0 @@
-{"model":{"type":"range_dispatch","property":"use_duration","entries":[{"threshold":0,"model":{"type":"model","model":"a4:item/defensive_offhand"}},{"threshold":4,"model":{"type":"model","model":"a4:item/defensive_offhand_active"}}]}}

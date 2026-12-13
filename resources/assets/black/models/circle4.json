@@ -1,6 +1,0 @@
-{
-    "parent": "black:black_2d",
-    "textures": {
-        "layer0": "black:item/circle4"
-    }
-}
