@@ -16,3 +16,5 @@ execute as @e[type=minecraft:marker,tag=assist.jump_pad] at @s positioned ~-30 ~
 execute as @e[type=minecraft:interaction,tag=assist.gateway.core] at @s run function assist:gateway/core/tick
 execute as @e[type=minecraft:interaction,tag=assist.info.note] at @s run function assist:info/tick
 execute as @e[type=minecraft:interaction,tag=assist.button,tag=!assist.button.ignore] at @s run function assist:button/sight_check
+
+execute positioned -54.0 50.0 -404.0 run tp @a[dx=0,dy=0,dz=0] -53.5 45.0 -403.5

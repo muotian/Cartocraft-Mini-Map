@@ -1,6 +1,7 @@
 {
   "assist.text.thing": "%s",
   "assist.text.nothing": "",
+  "assist.text.and": "%s & %s",
   "assist.text.health": "HP",
   "assist.text.map_title": "卡多蘭幻境 Mini",
   "assist.text.resource_pack_desc": "Cartocraft Mini 資源包",
@@ -54,7 +55,7 @@
   
   "assist.text.monument": "紀念碑",
   "assist.text.area_1": "第1區",
-  "assist.text.area_white": "白區 & 紀念碑",
+  "assist.text.area_white": "白區",
   "assist.text.area_2": "第2區",
   "assist.text.area_orange": "橙區",
   "assist.text.area_3": "第3區",

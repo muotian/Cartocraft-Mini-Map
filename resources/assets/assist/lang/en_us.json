@@ -1,6 +1,7 @@
 {
   "assist.text.thing": "%s",
   "assist.text.nothing": "",
+  "assist.text.and": "%s & %s",
   "assist.text.health": "HP",
   "assist.text.map_title": "Cartocraft Mini",
   "assist.text.resource_pack_desc": "Cartocraft Mini Resource Pack",
@@ -54,7 +55,7 @@
 
   "assist.text.monument": "Monument",
   "assist.text.area_1": "Area 1",
-  "assist.text.area_white": "Area White & Monument",
+  "assist.text.area_white": "Area White",
   "assist.text.area_2": "Area 2",
   "assist.text.area_orange": "Area Orange",
   "assist.text.area_3": "Area 3",
