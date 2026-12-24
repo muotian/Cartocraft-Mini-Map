@@ -12,5 +12,3 @@ execute positioned ~ ~ ~1 as @e[type=minecraft:block_display,tag=assist.lobby.do
 data modify entity @s data set from storage assist:lobby door
 
 tag @s remove assist.lobby.door.new
-
-setblock ~ ~ ~ minecraft:barrier

@@ -1,4 +1,4 @@
-#> assist:dialog/setting
+#> assist:dialog/setting.option
 
 data modify storage assist:dialog setting set value {}
 
@@ -31,5 +31,3 @@ execute as @s[scores={assist.dialog.health=0}] run data modify storage assist:di
 execute as @s[scores={assist.dialog.health=1}] run data modify storage assist:dialog setting merge value {health:{translate:"assist.text.setting.sidebar"}}
 execute as @s[scores={assist.dialog.health=2}] run data modify storage assist:dialog setting merge value {health:{translate:"assist.text.setting.list"}}
 execute as @s[scores={assist.dialog.health=3}] run data modify storage assist:dialog setting merge value {health:{translate:"assist.text.setting.below_name"}}
-
-function assist:dialog/setting.dialog with storage assist:dialog setting

@@ -1,5 +1,7 @@
 # 1. 點亮所有該星座的星星
 $execute as @e[type=block_display,tag=$(target)] run data merge entity @s {brightness:{block:15,sky:15}, start_interpolation:0, interpolation_duration:40}
+$execute if entity @e[type=marker,tag=monu_center,tag=monu_inside,limit=1] as @e[type=block_display,tag=$(target)] run data merge entity @s {Glowing:1b}
+$tag @e[type=block_display,tag=$(target)] add star_lit
 
 # 2. 播放音效
 playsound minecraft:entity.player.levelup master @a ~ ~ ~ 10 0.8

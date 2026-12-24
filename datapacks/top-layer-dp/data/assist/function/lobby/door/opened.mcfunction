@@ -1,3 +1,3 @@
 #> assist:lobby/door/opened
 
-setblock ~ ~ ~ minecraft:air
+execute on passengers run data modify entity @s[tag=assist.lobby.door.hitbox] height set value -10.0f
