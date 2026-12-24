@@ -48,10 +48,10 @@
     "cc_mini.cyan.name":"即使不復存在，我仍依舊等待",
     "cc_mini.cyan.author":"ccjerrycc",
     "cc_mini.cyan.level_info":"小心苦力怕掉落！",
-    "cc_mini.cyan.author_words":"我是「苦力怕大教堂」與「別有洞天，水下遺跡」的作者，我想被噴。",
+    "cc_mini.cyan.author_words":"我是「苦力怕教大教堂」與「別有洞天，水下遺跡」的作者，我想被噴。",
 
     "cc_mini.purple.name":"裂衡之境",
-    "cc_mini.purple.author":"𝓟𝓻𝓲𝓷𝓽 & 𝓙𝓽𝓱𝓼𝓾 ",
+    "cc_mini.purple.author":"𝓟𝓻𝓲𝓷𝓽 & 𝓙𝓽𝓱𝓼𝓾",
     "cc_mini.purple.level_info":"歡迎來到「裂衡之境」。\n這裡是格林姆斯比鎮，島嶼唯一的淨土。\n請千萬小心城鎮隱藏的危機，並與居民對話。\n拯救受惡魔支配的島嶼於水火之中，取得紫色羊毛。",
     "cc_mini.purple.author_words":"這是我第一次製作地圖，從中學到了許多寶貴的經驗。\n我學會了繪製材質、撰寫指令、優化效能，也更深入了解原版機制。\n同時，這段過程讓我學會調整面對挫折的心態，並提升了溝通與合作能力。\n遇到困難時，也很感謝許多熱心開發者與專家的協助。\n希望未來能創作出更優秀、更吸引人的作品，感謝大家這次的遊玩與支持！",
 
@@ -83,5 +83,8 @@
     "cc_mini.monument.name":"紀念碑",
     "cc_mini.monument.author":"雪央",
     "cc_mini.monument.level_info":"收集16色羊毛，將玻璃替換成對應的羊毛。",
-    "cc_mini.monument.author_words":"這是我第一次嘗試效果稍微特殊一點的成就盃\n其實我不太會資料包QQ 搞很久\n希望你會喜歡!"
+    "cc_mini.monument.author_words":"這是我第一次嘗試效果稍微特殊一點的成就盃\n其實我不太會資料包QQ 搞很久\n希望你會喜歡!",
+    
+    "cc_mini.organizer":"收音機",
+    "cc_mini.map_merger":"末天"
 }

@@ -34,3 +34,21 @@ execute as @s[scores={assist.dialog.health=3}] run scoreboard objectives setdisp
 scoreboard players operation $system assist.dialog.health = @s assist.dialog.health
 
 dialog show @s assist:main
+
+function assist:dialog/setting.option
+tellraw @a "================================"
+tellraw @a ""
+tellraw @a {translate:"options.generic_value",with:[{translate:"options.difficulty"},{nbt:"setting.difficulty",storage:"assist:dialog",interpret:1b}]}
+tellraw @a {translate:"options.generic_value",with:[{translate:"assist.text.setting.keep_inventory"},{nbt:"setting.keep_inventory",storage:"assist:dialog",interpret:1b}]}
+tellraw @a {translate:"options.generic_value",with:[{translate:"gamerule.minecraft.natural_health_regeneration"},{nbt:"setting.natural_health_regeneration",storage:"assist:dialog",interpret:1b}]}
+tellraw @a {translate:"options.generic_value",with:[{translate:"gamerule.minecraft.immediate_respawn"},{nbt:"setting.immediate_respawn",storage:"assist:dialog",interpret:1b}]}
+tellraw @a {translate:"options.generic_value",with:[{translate:"gamerule.minecraft.pvp"},{nbt:"setting.pvp",storage:"assist:dialog",interpret:1b}]}
+tellraw @a {translate:"options.generic_value",with:[{translate:"assist.text.setting.locator_bar"},{nbt:"setting.locator_bar",storage:"assist:dialog",interpret:1b}]}
+tellraw @a {translate:"options.generic_value",with:[{translate:"assist.text.setting.deaths"},{nbt:"setting.deaths",storage:"assist:dialog",interpret:1b}]}
+tellraw @a {translate:"options.generic_value",with:[{translate:"assist.text.setting.health"},{nbt:"setting.health",storage:"assist:dialog",interpret:1b}]}
+tellraw @a ""
+tellraw @a "================================"
+tellraw @a ""
+tellraw @a {translate:"assist.text.setting.notice"}
+tellraw @a ""
+tellraw @a "================================"

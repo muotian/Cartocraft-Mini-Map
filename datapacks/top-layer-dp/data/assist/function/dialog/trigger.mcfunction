@@ -11,7 +11,8 @@ execute as @s[scores={assist.dialog.trigger=15}] run execute store success score
 execute as @s[scores={assist.dialog.trigger=16}] run execute store success score @s assist.dialog.lbar unless score @s assist.dialog.lbar matches 1
 execute as @s[scores={assist.dialog.trigger=17}] run function assist:dialog/setting.deaths
 execute as @s[scores={assist.dialog.trigger=18}] run function assist:dialog/setting.health
-execute as @s[scores={assist.dialog.trigger=11..18}] run function assist:dialog/setting
+execute as @s[scores={assist.dialog.trigger=11..18}] run function assist:dialog/setting.option
+execute as @s[scores={assist.dialog.trigger=11..18}] run function assist:dialog/setting.dialog with storage assist:dialog setting
 
 execute as @s[scores={assist.dialog.trigger=20}] run playsound assist:music.lau_wu music @s ~ ~ ~
 

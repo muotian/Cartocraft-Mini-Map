@@ -39,9 +39,9 @@
   "cc_mini.cyan.name":"Aunque ya no exista, sigo esperando",
   "cc_mini.cyan.author":"ccjerrycc",
   "cc_mini.cyan.level_info":"¡Cuidado con la caída de creepers!",
-  "cc_mini.cyan.author_words":"Soy el autor de «La Catedral de los Creepers» y «Un Mundo Aparte: Ruinas Submarinas»; quiero que me critiquen.",
+  "cc_mini.cyan.author_words":"Soy el autor de «Ciudadela Creeper» y «Morada diferente, ruina sumergida»; quiero que me critiquen.",
   "cc_mini.purple.name":"Reino del Equilibrio Fracturado",
-  "cc_mini.purple.author":"𝓟𝓻𝓲𝓷𝓽 & 𝓙𝓽𝓱𝓼𝓾 ",
+  "cc_mini.purple.author":"𝓟𝓻𝓲𝓷𝓽 & 𝓙𝓽𝓱𝓼𝓾",
   "cc_mini.purple.level_info":"Bienvenido al «Reino del Equilibrio Fracturado».\nEste es el pueblo de Grimsby, el único refugio puro de la isla.\nTen mucho cuidado con los peligros ocultos del pueblo y habla con sus habitantes.\nRescata de las llamas y el caos a esta isla dominada por demonios, y obtén la lana morada.",
   "cc_mini.purple.author_words":"Este es mi primer mapa, y aprendí muchísimas lecciones valiosas.\nAprendí a diseñar texturas, escribir comandos, optimizar el rendimiento, y comprendí más a fondo la mecánica vanilla.\nAdemás, este proceso me enseñó a manejar mejor la frustración y mejoró mis habilidades de comunicación y colaboración.\nCuando tuve dificultades, agradezco mucho la ayuda de muchos desarrolladores y expertos generosos.\nEspero poder crear obras aún mejores y más atractivas en el futuro. ¡Gracias a todos por jugar y por su apoyo!",
   "cc_mini.blue.name":"Dominio Brumoso de la Peste",
@@ -67,5 +67,8 @@
   "cc_mini.monument.name":"Monumento",
   "cc_mini.monument.author":"雪央",
   "cc_mini.monument.level_info":"Recolecta lana de los 16 colores y reemplaza el vidrio por la lana correspondiente.",
-  "cc_mini.monument.author_words":"Esta es mi primera vez intentando una copa de logros con un efecto un poco especial.\nLa verdad es que no se me da muy bien crear paquetes de datos QQ, me tomó mucho tiempo,\n¡espero que te guste!"
+  "cc_mini.monument.author_words":"Esta es mi primera vez intentando una copa de logros con un efecto un poco especial.\nLa verdad es que no se me da muy bien crear paquetes de datos QQ, me tomó mucho tiempo,\n¡espero que te guste!",
+    
+  "cc_mini.organizer":"Radio",
+  "cc_mini.map_merger":"EndSky"
 }

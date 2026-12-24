@@ -35,6 +35,7 @@
   "assist.text.setting.list": "Tab list",
   "assist.text.setting.below_name": "Below name",
   "assist.text.setting.none": "None",
+  "assist.text.setting.notice": "Game rules updated!",
 
   "assist.sign.lobby.bracket": "[%s]",
   "assist.sign.lobby.menu": "Map Menu",
@@ -87,14 +88,6 @@
   "assist.text.area_16": "Area 16",
   "assist.text.area_black": "Area Black",
 
-  "enchantment.level.11": "XI",
-  "enchantment.level.12": "XII",
-  "enchantment.level.13": "XIII",
-  "enchantment.level.14": "XIV",
-  "enchantment.level.15": "XV",
-  "enchantment.level.16": "XVI",
-  "enchantment.level.17": "XVII",
-  "enchantment.level.18": "XVIII",
-  "enchantment.level.19": "XIX",
-  "enchantment.level.20": "XX"
+  "assist.text.organizer": "Organizer",
+  "assist.text.map_merger": "Map Merger"
 }

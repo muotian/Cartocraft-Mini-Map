@@ -48,10 +48,10 @@
     "cc_mini.cyan.name":"Even if it no longer exists, I still wait.",
     "cc_mini.cyan.author":"ccjerrycc",
     "cc_mini.cyan.level_info":"Watch out for dropping creepers!",
-    "cc_mini.cyan.author_words":"我是「苦力怕大教堂」與「別有洞天，水下遺跡」的作者，我想被噴。",
+    "cc_mini.cyan.author_words":"I am the author of \"Creeper Shitadel\" and \"Differ Abode, Submerged Ruin\"; I want to be criticized.",
 
     "cc_mini.purple.name":"Ordered Splinter",
-    "cc_mini.purple.author":"𝓟𝓻𝓲𝓷𝓽 & 𝓙𝓽𝓱𝓼𝓾 ",
+    "cc_mini.purple.author":"𝓟𝓻𝓲𝓷𝓽 & 𝓙𝓽𝓱𝓼𝓾",
     "cc_mini.purple.level_info":"Welcome to \"Ordered Splinter\"\nHere's Grimsby Town, the only pure land of the island.\nPlease be sure to watch out for the hidden dangers in the town and talk to the residents.\nSave the island from the demon's domination, and obtain the purple wool.",
     "cc_mini.purple.author_words":"This was my first time creating a Minecraft map. By doing it, I learned a lot of valuable lessons.\n\nI learned texture-drawing, command-programming, performance-optimizing, and gained a deeper understanding of the vanilla game mechanics.\n\nAt the same time, this process taught me to adjust my mindset when facing setbacks, and improved my communication and collaboration skills.\n\nWhen I encountered difficulties, I was very grateful for the assistance from many enthusiastic developers and experts.\n\nHoping to create even better and more engaging works in the future. Thank you for playing and supporting.",
 
@@ -83,5 +83,8 @@
     "cc_mini.monument.name":"Monument",
     "cc_mini.monument.author":"BigFrog",
     "cc_mini.monument.level_info":"Collect all 16 colors of wool and replace the glass with the corresponding wool.",
-    "cc_mini.monument.author_words":"This is my first time trying to make a slightly more unique monument area for a map.\nTo be honest, I'm not really great with datapacks... it took me a lot of time to figure out.\nHope you like it!"
+    "cc_mini.monument.author_words":"This is my first time trying to make a slightly more unique monument area for a map.\nTo be honest, I'm not really great with datapacks... it took me a lot of time to figure out.\nHope you like it!",
+    
+    "cc_mini.organizer":"Radio",
+    "cc_mini.map_merger":"EndSky"
 }

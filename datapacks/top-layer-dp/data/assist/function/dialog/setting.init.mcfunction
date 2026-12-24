@@ -9,4 +9,5 @@ execute store result score @s assist.dialog.lbar run gamerule minecraft:locator_
 scoreboard players operation @s assist.dialog.deaths = $system assist.dialog.deaths
 scoreboard players operation @s assist.dialog.health = $system assist.dialog.health
 
-function assist:dialog/setting
+function assist:dialog/setting.option
+function assist:dialog/setting.dialog with storage assist:dialog setting

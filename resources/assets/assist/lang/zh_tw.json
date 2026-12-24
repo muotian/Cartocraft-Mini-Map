@@ -35,6 +35,7 @@
   "assist.text.setting.list": "玩家列表",
   "assist.text.setting.below_name": "玩家頭上",
   "assist.text.setting.none": "不顯示",
+  "assist.text.setting.notice": "遊戲規則已更新！",
 
   "assist.sign.lobby.bracket": "[%s]",
   "assist.sign.lobby.menu": "地圖選單",
@@ -87,14 +88,6 @@
   "assist.text.area_16": "第16區",
   "assist.text.area_black": "黑區",
 
-  "enchantment.level.11": "XI",
-  "enchantment.level.12": "XII",
-  "enchantment.level.13": "XIII",
-  "enchantment.level.14": "XIV",
-  "enchantment.level.15": "XV",
-  "enchantment.level.16": "XVI",
-  "enchantment.level.17": "XVII",
-  "enchantment.level.18": "XVIII",
-  "enchantment.level.19": "XIX",
-  "enchantment.level.20": "XX"
+  "assist.text.organizer": "總召",
+  "assist.text.map_merger": "合併大將軍"
 }
