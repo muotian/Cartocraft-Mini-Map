@@ -52,7 +52,9 @@
   "assist.text.info.desc_format": "\n[关卡说明]\n\n%s",
   "assist.text.info.note_format": "\n[作者的话]\n\n%s",
 
-  "assist.text.gateway.shift_notice": "按住%s并互动，即可选择目的地。",
+  "assist.text.gateway.notice_activate": "点我启动。",
+  "assist.text.gateway.notice_teleport": "点我传送.",
+  "assist.text.gateway.notice_shift": "按住%s并互动，即可选择目的地。",
 
   "assist.text.monument": "纪念碑",
   "assist.text.area_1": "第1区",

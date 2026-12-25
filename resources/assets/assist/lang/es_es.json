@@ -52,7 +52,9 @@
   "assist.text.info.desc_format": "\n[Descripción]\n\n%s",
   "assist.text.info.note_format": "\n[Nota del autor]\n\n%s",
 
-  "assist.text.gateway.shift_notice": "Interactúa mientras mantienes %s para elegir destino.",
+  "assist.text.gateway.notice_activate": "Haz clic para activar.",
+  "assist.text.gateway.notice_teleport": "Haz clic para teletransportarte.",
+  "assist.text.gateway.notice_shift": "Interactúa mientras mantienes %s para elegir destino.",
 
   "assist.text.monument": "Monumento",
   "assist.text.area_1": "Zona 1",

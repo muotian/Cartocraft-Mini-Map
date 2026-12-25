@@ -52,7 +52,9 @@
   "assist.text.info.desc_format": "\n[ステージ説明]\n\n%s",
   "assist.text.info.note_format": "\n[作者コメント]\n\n%s",
 
-  "assist.text.gateway.shift_notice": "%sを押しながら操作すると、行き先を選べます。",
+  "assist.text.gateway.notice_activate": "操作して起動する。",
+  "assist.text.gateway.notice_teleport": "操作してテレポートする。",
+  "assist.text.gateway.notice_shift": "%sを押しながら操作すると、行き先を選べます。",
 
   "assist.text.monument": "モニュメント",
   "assist.text.area_1": "エリア1",

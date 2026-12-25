@@ -12,12 +12,16 @@ data modify storage assist:gateway temp.pos append from storage assist:gateway t
 data modify storage assist:gateway temp.pos append from storage assist:gateway temp.block.y
 data modify storage assist:gateway temp.pos append from storage assist:gateway temp.block.z
 function assist:gateway/core/upload with storage assist:gateway args
+scoreboard players add $count assist.gateway 1
+execute if score $this assist.gateway.id matches 1.. run scoreboard players set $notice_activate assist.gateway 1
+function assist:gateway/core/notice.remove {notice:"activate"}
 
+scoreboard players reset @s assist.gateway.awake
 scoreboard players set @s assist.gateway.active 1
 scoreboard players set @s assist.gateway.dest_id 0
 data modify entity @s data.dep set from storage assist:gateway temp.pos
 data modify entity @s data.dest set from storage assist:gateway data[{id:0}].pos
-data modify block ~ ~ ~ exit_portal set from storage assist:gateway data[{id:0}].pos
+#data modify block ~ ~ ~ exit_portal set from storage assist:gateway data[{id:0}].pos
 
 function assist:gateway/label/layout
 

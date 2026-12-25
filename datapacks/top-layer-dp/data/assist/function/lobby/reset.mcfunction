@@ -2,6 +2,7 @@
 
 function assist:lobby/door/reset_all
 function assist:lobby/set_signs
+function assist:credit/reset
 
 fill -55 45 -401 -53 47 -401 minecraft:tinted_glass strict
 setblock -54 46 -402 minecraft:pale_oak_button[face=wall,facing=north] strict
