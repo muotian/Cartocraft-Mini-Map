@@ -1,5 +1,8 @@
 #> assist:gateway/core/travel
 
+scoreboard players set $notice_teleport assist.gateway 1
+function assist:gateway/core/notice.remove {notice:"teleport"}
+
 execute unless score @s assist.gateway.dest_id matches 0.. run return 0
 execute if score @s assist.gateway.dest_id = @s assist.gateway.id run return 0
 

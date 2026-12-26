@@ -1,6 +1,7 @@
 #> assist:gateway/menu/open
 
-execute if score @s assist.gateway.id matches 0 if score $shift_notice assist.gateway matches 1 run function assist:gateway/core/shift_notice.remove
+scoreboard players set $notice_shift assist.gateway 1
+function assist:gateway/core/notice.remove {notice:"shift"}
 
 scoreboard players set @s assist.gateway.active 2
 scoreboard players set @s assist.gateway.timer 23
