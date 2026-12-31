@@ -2,7 +2,7 @@
 function white:move/temptation/blackhole/use
 
 tag @s add white.self
-data modify storage white:temp dmg set value {value:"4 white:move/temptation",func:"white:move/temptation/frisbee/victim"}
+data modify storage white:temp dmg set value {value:"8 white:move/temptation",func:"white:move/temptation/frisbee/victim"}
 function white:sys/dmg/atker
 tag @s remove white.self
 

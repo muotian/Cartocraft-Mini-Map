@@ -15,6 +15,11 @@
             {
               "function": "set_components",
               "components": {
+                "custom_data": {
+                  "white": {
+                    "is_decorate": true
+                  }
+                },
                 "tooltip_display": {
                   "hide_tooltip": true
                 }
@@ -30,6 +35,11 @@
             {
               "function": "set_components",
               "components": {
+                "custom_data": {
+                  "white": {
+                    "is_decorate": true
+                  }
+                },
                 "tooltip_display": {
                   "hide_tooltip": true
                 }
@@ -45,6 +55,11 @@
             {
               "function": "set_components",
               "components": {
+                "custom_data": {
+                  "white": {
+                    "is_decorate": true
+                  }
+                },
                 "tooltip_display": {
                   "hide_tooltip": true
                 }
@@ -60,6 +75,11 @@
             {
               "function": "set_components",
               "components": {
+                "custom_data": {
+                  "white": {
+                    "is_decorate": true
+                  }
+                },
                 "tooltip_display": {
                   "hide_tooltip": true
                 }

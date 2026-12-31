@@ -2,7 +2,7 @@
 tag @s add white.move.temptation.blackhole.self
 
 tag @e[type=#white:hostile,distance=..5] add white.victim
-data modify storage white:temp dmg set value {value:"8 white:move/temptation",func:"white:move/temptation/blackhole/victim"}
+data modify storage white:temp dmg set value {value:"4 white:move/temptation",func:"white:move/temptation/blackhole/victim"}
 function white:sys/dmg/atker
 
 kill @s

@@ -1,7 +1,10 @@
 
-tp @s ~ ~ ~
+tag @s add white.mob.noodle_chef.tovoid
+execute anchored eyes positioned ^ ^-0.75 ^ run function white:mob/noodle_chef/tovoid/toss {slot:"weapon.mainhand"}
+execute anchored eyes positioned ^ ^-0.75 ^ run function white:mob/noodle_chef/tovoid/toss {slot:"weapon.offhand"}
+item replace entity @s weapon.mainhand with air
+item replace entity @s weapon.offhand with air
 
-execute at @s if predicate {condition:"minecraft:entity_properties",entity:"this",predicate:{location:{position:{y:{max:-63}}}}} run return run function white:mob/noodle_chef/tovoid/3
-execute if block ~ ~-1 ~ #white:transparent positioned ~ ~-1 ~ run return run function white:mob/noodle_chef/tovoid/2
-
-kill @s
+# fx
+playsound white:kirby_fall master @a ~ ~ ~ 0.5 1
+playsound minecraft:entity.item.pickup master @a ~ ~ ~ 0.5 0.75

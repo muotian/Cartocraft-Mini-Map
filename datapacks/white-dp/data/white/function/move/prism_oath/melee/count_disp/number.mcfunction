@@ -6,5 +6,5 @@ execute if score @s white.move.prism_oath.count matches 4 run return run data mo
 execute if score @s white.move.prism_oath.count matches 5 run return run data modify entity @e[tag=summon,type=text_display,limit=1] text set value {color: "#B5FFF5", text: "V"}
 execute if score @s white.move.prism_oath.count matches 6 run return run data modify entity @e[tag=summon,type=text_display,limit=1] text set value {color: "#B5FFF5", text: "VI"}
 execute if score @s white.move.prism_oath.count matches 7 run return run data modify entity @e[tag=summon,type=text_display,limit=1] text set value {color: "#B5FFF5", text: "VII"}
-execute if score @s white.move.prism_oath.count matches 8 run return run data modify entity @e[tag=summon,type=text_display,limit=1] text set value {color: "#B5FFF5", text: "IIX"}
+execute if score @s white.move.prism_oath.count matches 8 run return run data modify entity @e[tag=summon,type=text_display,limit=1] text set value {color: "#B5FFF5", text: "VIII"}
 execute if score @s white.move.prism_oath.count matches 9 run return run data modify entity @e[tag=summon,type=text_display,limit=1] text set value {color: "#B5FFF5", text: "IX"}

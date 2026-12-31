@@ -1,5 +1,5 @@
 
-attribute @s follow_range base set 12
+attribute @s follow_range modifier add white:temptation -0.5 add_multiplied_base
 attribute @s movement_speed modifier remove white:temptation
 attribute @s jump_strength modifier remove white:temptation
 attribute @s attack_damage modifier remove white:temptation
