@@ -71,6 +71,7 @@
     "gray.message.boss.cannotstart.3": "Falta el objeto \"Arena del Eco de la Juventud Perdida\"; no se puede iniciar la historia\n(este objeto se puede encontrar en el oasis cerca del punto de aparición)",
     "gray.message.guide.1": "Esta daga parece guiarme a ir de inmediato a la pirámide; vayamos a echar un vistazo",
     "gray.message.guide.2": "(Hay chispas especiales en las cuatro torres exteriores; usa esta antorcha para llevar esas chispas hasta las almenaras en los cuatro lados de la pirámide y así despertar al jefe)",
+    "gray.message.ritual_torch.refuse":"No puedo levantarlo. No parece ser por el peso; es más bien como si me rechazara. (Solo se puede recoger tras obtener \"Arena del Eco de la Juventud Perdida\".)",
     "gray.mob.dune_recluse": "Ermitaño de las Dunas",
     "gray.mob.desert_ranger": "Jinete Arquero del Desierto Muerto",
     "gray.mob.pyrogrit": "Llama de Arena Ardiente",

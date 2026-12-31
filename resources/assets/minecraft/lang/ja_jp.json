@@ -71,6 +71,7 @@
     "gray.message.boss.cannotstart.3": "アイテム\"追憶回響の砂\"が不足しているため、ストーリーを開始できません\n(このアイテムはスポーン地点付近のオアシスで見つかります)",
     "gray.message.guide.1": "この刀が、今すぐピラミッドへ向かえと導いている気がする。行ってみよう。",
     "gray.message.guide.2": "（外周の四つの塔には特別な火種がある。この松明でその火をピラミッド四方の烽火へ運べば、BOSSを目覚めさせられる）",
+    "gray.message.ritual_torch.refuse":"持ち上がらない。重さのせいではなく、まるで私を拒んでいるかのようだ。(\"追憶回響の砂\"を入手しないと拾えない)",
     "gray.mob.dune_recluse": "砂丘の隠者",
     "gray.mob.desert_ranger": "死漠の弓騎兵",
     "gray.mob.pyrogrit": "灼熱の砂炎",

@@ -71,6 +71,7 @@
     "gray.message.boss.cannotstart.3":"缺失道具\"韶華回響之砂\"，無法開始劇情\n(以上物品可以在出生點附近的綠洲找到)",
     "gray.message.guide.1":"這把刀似乎指引我立刻前往金字塔中，過去看看吧",
     "gray.message.guide.2":"(外圍四座塔上有特殊的火種，以此火炬將火種傳遞至金字塔四方的烽火即可喚醒BOSS)",
+    "gray.message.ritual_torch.refuse":"拿不起來，似乎不是因為重量，更像是它在拒絕著我。(必須取得\"韶華回響之砂\"後才能拿取)",
     "gray.mob.dune_recluse":"沙丘隱者",
     "gray.mob.desert_ranger":"死漠射騎",
     "gray.mob.pyrogrit":"烈砂焰火",
