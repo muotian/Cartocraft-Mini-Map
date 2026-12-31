@@ -139,6 +139,7 @@
   "text.a4.tutorial.puzzle": "这里的羊毛由一道谜题守护。\n找出 6 个线索来解开这道谜题吧！\n第一个线索在你面前。",
   "text.a4.tutorial.lantern": "交互以开关灯笼",
   "text.a4.mimic_trap": "这里的宝箱怪不会咬你",
+  "text.a4.tutorial.catbook":"不知道这些酷炫的附魔有什么效果吗？/n试试看 %s 吧！",
   "text.a4.tutorial.shadow_sniper": "暗影狙击手会对黑暗中的目标提升伤害。\n用光源保护自己吧！",
   "text.a4.wool.eaten": "羊毛的味道还不错，但什么事都没有发生。",
   "text.a4.music_disc_info": "♪ %s\n%s",

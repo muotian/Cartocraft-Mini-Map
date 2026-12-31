@@ -139,6 +139,7 @@
   "text.a4.tutorial.puzzle": "ここの羊毛は謎解きによって守られている。\n6個の手がかりを見つけて謎を解こう！\n最初の手がかりは目の前にある。",
   "text.a4.tutorial.lantern": "インタラクトしてランタンを点灯・消灯",
   "text.a4.mimic_trap": "ここのミミックは噛みついてこない",
+  "text.a4.tutorial.catbook":"これらのファンシーエンチャントが何をするものか分からない？\n「%s」を試してみて！",
   "text.a4.tutorial.shadow_sniper": "シャドウスナイパーは暗闇にいる相手へのダメージが上昇する。\n光源で自分の身を守ろう！",
   "text.a4.wool.eaten": "羊毛の味は悪くなかったが、何も起こらなかった。",
   "text.a4.music_disc_info": "♪ %s\n%s",
