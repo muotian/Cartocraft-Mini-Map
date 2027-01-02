@@ -1,0 +1,67 @@
+{
+  "anvil_cost": 0,
+  "description": "",
+  "effects": {
+    "prevent_equipment_drop": {},
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:explode",
+          "block_interaction": "block",
+          "block_particles": [
+            {
+              "particle": {
+                "type": "minecraft:poof"
+              },
+              "weight": 1
+            }
+          ],
+          "create_fire": true,
+          "damage_type": "assist:game_disign",
+          "large_particle": {
+            "type": "minecraft:explosion_emitter"
+          },
+          "radius": 5.0,
+          "small_particle": {
+            "type": "minecraft:explosion"
+          },
+          "sound": "minecraft:entity.generic.explode"
+        },
+        "requirements": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "nbt": "{Health:0.0f}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "effect": {
+          "type": "minecraft:damage_entity",
+          "damage_type": "minecraft:generic_kill",
+          "max_damage": 3.4e38,
+          "min_damage": 3.4e38
+        }
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "slots": [
+    "any"
+  ],
+  "supported_items": [],
+  "weight": 1
+}

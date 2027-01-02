@@ -1,4 +1,6 @@
 {
+  "death.attack.gameDesign": "%sは[ゲームの仕様]に殺された",
+
   "assist.text.thing": "%s",
   "assist.text.nothing": "",
   "assist.text.and": "%s＆%s",

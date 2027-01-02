@@ -4,6 +4,8 @@ execute as @a unless score @s assist.dialog.trigger matches 0 at @s run function
 
 execute as @a[scores={assist.gateway.timer=1..}] at @s run function assist:gateway/player/tp_timer
 
+execute as @e[type=minecraft:sheep] if predicate {condition:"minecraft:entity_properties",entity:"this",predicate:{type_specific:{type:"minecraft:sheep",sheared:true}}} run item replace entity @s saddle with minecraft:saddle[minecraft:enchantments={"assist:sys/game_design":1}]
+
 tag @a remove assist.lobby.inside
 execute positioned -58.5 45.0 -410.5 as @a[dx=9,dy=3,dz=9] run tag @s add assist.lobby.inside
 execute as @a[tag=assist.lobby.inside,tag=!assist.lobby.adventure,gamemode=survival] run function assist:lobby/adventure.on
