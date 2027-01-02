@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:area_effect_cloud",
+    "minecraft:block_display",
+    "minecraft:glow_item_frame",
+    "minecraft:interaction",
+    "minecraft:item_display",
+    "minecraft:leash_knot",
+    "minecraft:marker",
+    "minecraft:painting",
+    "minecraft:shulker",
+    "minecraft:text_display"
+  ]
+}
